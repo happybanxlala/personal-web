@@ -1,4 +1,4 @@
-import { Article } from "@/Types/article";
+import { Article } from "@/types/article";
 import jsonArticles from "./articles.json";
 import { ASSETS_ARTICLES_COVIMG_PRELOC, ASSETS_PHOTO_NOT_FOUND } from "./constants";
 

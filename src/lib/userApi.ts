@@ -1,4 +1,4 @@
-import { User } from "@/Types/user";
+import { User } from "@/types/user";
 import jsonUsers from "./users.json";
 import { ASSETS_USER_ICON_DEFAULT, ASSETS_USER_ICON_PRELOC } from "./constants";
 
