@@ -1,9 +1,13 @@
 import { ARTICLES_VIEW_TITLE } from "@/lib/constants";
-import { getArticlesByJson } from "@/lib/articleApi";
+import { getArticlesByTopic } from "@/lib/articleApi";
 import ArticlePreview from "./article-preview";
 
-export function ArticlesView() {
-  const articles = getArticlesByJson();
+type Props = {
+  topic_id: number;
+};
+
+export function ArticlesView({topic_id}: Props) {
+  const articles = getArticlesByTopic(topic_id);
   
   return (
     <section>
@@ -20,7 +24,7 @@ export function ArticlesView() {
             date={article.modified_date ?? article.created_date}
             author={article.author}
             slug={article.slug}
-            excerpt={article.content}
+            excerpt={article.body.raw}
           />
         ))}
       </div>

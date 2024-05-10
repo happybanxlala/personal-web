@@ -1,4 +1,4 @@
-import { ASSETS_PHOTO_NOT_FOUND } from "@/lib/constants";
+import { ASSETS_ARTICLES_COVIMG_PRELOC, ASSETS_PHOTO_NOT_FOUND } from "@/lib/constants";
 import cn from "classnames";
 import Image from "next/image";
 import Link from "next/link";
@@ -12,7 +12,7 @@ type Props = {
 const CoverImage = ({ title, src, url }: Props) => {
   const image = (
     <Image
-      src={src ?? ASSETS_PHOTO_NOT_FOUND}
+      src={src ? `${ASSETS_ARTICLES_COVIMG_PRELOC}${src}` : ASSETS_PHOTO_NOT_FOUND}
       alt={`Cover Image for ${title}`}
       className={
         cn(

@@ -1,7 +1,7 @@
 import { defineDocumentType, makeSource } from 'contentlayer/source-files'
 
-export const Post = defineDocumentType(() => ({
-    name: 'Post',
+export const Article = defineDocumentType(() => ({
+    name: 'Article',
     filePathPattern: `**/*.md`,
     fields: {
         id: { type: 'number', required: true },
@@ -15,11 +15,11 @@ export const Post = defineDocumentType(() => ({
         modified_date: { type: 'string' },
         slug: { type: 'string', required: true },
         attributes: { type: 'list', of: { type: 'json' }, default: [] },
-        tag: { type: 'list', of: { type: 'string' }, default: [] }
+        tags: { type: 'list', of: { type: 'string' }, default: [] }
     },
     computedFields: {
-        url: { type: 'string', resolve: (post) => `/posts/${post._raw.flattenedPath}` },
+        url: { type: 'string', resolve: (article) => `/articles/${article._raw.flattenedPath}` },
     },
 }))
 
-export default makeSource({ contentDirPath: 'public/assets/articles/', documentTypes: [Post] })
+export default makeSource({ contentDirPath: 'public/assets/articles/', documentTypes: [Article] })

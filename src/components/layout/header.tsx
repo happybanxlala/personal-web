@@ -3,6 +3,7 @@ import headerNavLinks from "@/lib/headerNavLinks";
 import Image from "next/image";
 import Link from "next/link";
 import ThemeSwitch from "../ui/theme-switch";
+import MobileNav from "../ui/mobile-nav";
 
 type Props = {
   title?: string;
@@ -36,7 +37,7 @@ export default function Header({ title = "" }: Props) {
             </Link>
           ))}
         <ThemeSwitch /> 
-        {/* <MobileNav /> */}
+        <MobileNav />
       </div>
     </header>
   );
