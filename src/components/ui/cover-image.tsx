@@ -12,7 +12,7 @@ type Props = {
 const CoverImage = ({ title, src, url }: Props) => {
   const image = (
     <Image
-      src={src ? `${ASSETS_ARTICLES_COVIMG_PRELOC}${src}` : ASSETS_PHOTO_NOT_FOUND}
+      src={src ?? ASSETS_PHOTO_NOT_FOUND}
       alt={`Cover Image for ${title}`}
       className={
         cn(
