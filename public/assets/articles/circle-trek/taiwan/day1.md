@@ -2,7 +2,7 @@
 id: 1
 title: Day1 新竹交大－湖口
 author: happybanxlala
-coverImg: c-1.jpg
+coverImg: c-1.JPG
 attributes: 
 - {key: 出發日期, date: 2019-07-05}
 - {key: 起點, value: 交大北大門}

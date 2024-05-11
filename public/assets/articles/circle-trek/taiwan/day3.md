@@ -2,7 +2,7 @@
 id: 3
 title: Day3 中壢－板橋
 author: gigi
-coverImg: c-3.jpg
+coverImg: c-3.JPG
 attributes: 
 - {key: 出發日期, date: 2019-07-07}
 - {key: 起點, value: 中壢青旅}

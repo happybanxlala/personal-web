@@ -2,7 +2,7 @@
 id: 4
 title: Day4 板橋－台北
 author: null
-coverImg: c-4.jpg
+coverImg: c-4.JPG
 attributes: 
 - {key: 出發日期, date: 2019-07-08}
 - {key: 起點, value: 板橋徒友家}

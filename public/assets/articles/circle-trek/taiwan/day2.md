@@ -2,7 +2,7 @@
 id: 2
 title: Day2 湖口－中壢
 author: aten0724
-coverImg: c-2.jpg
+coverImg: c-2.JPG
 attributes: 
 - {key: 出發日期, date: 2019-07-06}
 - {key: 起點, value: 湖口鄉某國小}
