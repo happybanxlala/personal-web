@@ -23,21 +23,21 @@ export default function About() {
         <p>
           I watch and read all kinds of stuff.
           <br />
-          You can see what I'm watching or reading recently at{` `}
+          You can see what Im watching or reading recently at{` `}
           <Link href="/library">Library Page.</Link>
         </p>
         <b>Music</b>
         <p>
           I listen to music all the time.
           <br />
-          You can see what I'm listening recently at{` `}
+          You can see what Im listening recently at{` `}
           <Link href="/music">Music Page.</Link>
         </p>
 
         <h2>About This Site</h2>
         <div>
           <div>
-            It's hosted on <a href="https://vercel.com">Vercel</a> and built with{' '}
+            Its hosted on <a href="https://vercel.com">Vercel</a> and built with{' '}
             <a href="https://nextjs.org">
               <i className="inline-block">
               </i>
