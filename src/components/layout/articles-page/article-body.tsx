@@ -1,12 +1,14 @@
+import markdownStyles from "@/components/css/markdown-styles.module.css";
+
 type Props = {
   content: string;
 };
 
 export function ArticleBody({ content }: Props) {
   return (
-    <div className="max-w-2xl mx-auto whitespace-pre-line">
+    <div className="max-w-2xl mx-auto">
       <div
-        // className={markdownStyles["markdown"]}
+        className={markdownStyles["markdown"]}
         dangerouslySetInnerHTML={{ __html: content }}
       />
     </div>

@@ -4,8 +4,8 @@ export const Attribute = defineNestedType(() => ({
     name: 'Attribute',
     fields: {
         key: { type: 'string', required: true },
-        value: { type: 'string'},
-        date: { type: 'date'}
+        value: { type: 'string' },
+        date: { type: 'date' }
     }
 }));
 
@@ -27,9 +27,14 @@ export const Article = defineDocumentType(() => ({
         tags: { type: 'list', of: { type: 'string' }, default: [] }
     },
     computedFields: {
-        coverImg: {type: 'string', resolve: i => i.coverImg ? '/assets/image/' + i.coverImg : null},
+        coverImg: { type: 'string', resolve: i => i.coverImg ? '/assets/image/' + i.coverImg : null },
         url: { type: 'string', resolve: (article) => `/articles/${article._raw.flattenedPath}` },
     },
 }));
 
-export default makeSource({ contentDirPath: 'public/assets/articles/', documentTypes: [Article], date: { timezone: '+08:00' } });
+export default makeSource({
+        contentDirPath: 'public/assets/articles/',
+        documentTypes: [Article],
+        date: { timezone: '+08:00' }
+    }
+); 
