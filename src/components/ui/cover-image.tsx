@@ -1,4 +1,4 @@
-import { ASSETS_ARTICLES_COVIMG_PRELOC, ASSETS_PHOTO_NOT_FOUND } from "@/lib/constants";
+import { ASSETS_PHOTO_NOT_FOUND } from "@/lib/constants";
 import cn from "classnames";
 import Image from "next/image";
 import Link from "next/link";
