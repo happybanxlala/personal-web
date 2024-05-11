@@ -2,7 +2,10 @@
 id: 10
 title: Day10 宜蘭 休息天
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-14"},{"key":"里程","value":"0公里"},{"key":"天氣","value":"快晴"}]
+attributes:
+- {key: 出發日期, date: 2019-07-14}
+- {key: 里程, value: 0公里}
+- {key: 天氣, value: 快晴}
 description: 
 meta_description: 
 topic_id: 1

@@ -2,7 +2,15 @@
 id: 5
 title: Day5 台北－七堵
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-09"},{"key":"起點","value":"台大宿舍"},{"key":"終點","value":"七堵某國小"},{"key":"途經","value":"萬華-西門-巨蛋-大安"},{"key":"主要路線","value":"基隆路2段-市民大道8段-台5-台5甲"},{"key":"里程","value":"24公里"},{"key":"天氣","value":"早上多雲，中午天晴"},{"key":"專輯","value":"不被瞭解的怪人"}]
+attributes: 
+- {key: 出發日期, date: 2019-07-09}
+- {key: 起點, value: 台大宿舍}
+- {key: 終點, value: 七堵某國小}
+- {key: 途經, value: 萬華-西門-巨蛋-大安}
+- {key: 主要路線, value: 基隆路2段-市民大道8段-台5-台5甲}
+- {key: 里程, value: 24公里}
+- {key: 天氣, value: 早上多雲，中午天晴}
+- {key: 專輯, value: 不被瞭解的怪人}
 description: 
 meta_description: 
 topic_id: 1

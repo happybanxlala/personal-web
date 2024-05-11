@@ -2,7 +2,15 @@
 id: 13
 title: Day13 南澳－崇德
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-17"},{"key":"起點","value":"南澳某國小"},{"key":"終點","value":"崇德東痞康青旅"},{"key":"途經","value":"武塔-漢本-和平-清水斷崔"},{"key":"主要路線","value":"台9 蘇花公路"},{"key":"里程","value":"50公里"},{"key":"天氣","value":"天晴，白雲遮大太陽"},{"key":"專輯","value":"What a Folk?"}]
+attributes:
+- {key: 出發日期, date: 2019-07-17}
+- {key: 起點, value: 南澳某國小}
+- {key: 終點, value: 崇德東痞康青旅}
+- {key: 途經, value: 武塔-漢本-和平-清水斷崔}
+- {key: 主要路線, value: 台9 蘇花公路}
+- {key: 里程, value: 50公里}
+- {key: 天氣, value: 天晴，白雲遮大太陽}
+- {key: 專輯, value: What a Folk?}
 description: 
 meta_description: 
 topic_id: 1

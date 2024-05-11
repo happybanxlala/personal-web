@@ -2,11 +2,16 @@
 id: 45
 title: Day45 新竹－新竹交大（上）
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-11-06"},{"key":"起點","value":"新竹江山藝改所"},{"key":"終點","value":"交大北大門"},{"key":"里程","value":"6.4公里"},{"key":"天氣","value":"沒有下雨"}]
+attributes:
+- {key: 出發日期, date: 2019-11-06}
+- {key: 起點, value: 新竹江山藝改所}
+- {key: 終點, value: 交大北大門}
+- {key: 里程, value: 6.4公里}
+- {key: 天氣, value: 沒有下雨}
 description: 
 meta_description: 
 topic_id: 1
-created_date: 2019-11－14
+created_date: 2019-11-14
 modified_date: null
 slug: day45
 

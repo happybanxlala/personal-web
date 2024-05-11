@@ -2,7 +2,14 @@
 id: 20
 title: Day20 寧埔－都歷
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-24"},{"key":"起點","value":"寧埔某國小"},{"key":"終點","value":"都歷Pahanhan 青旅"},{"key":"主要路線","value":"台11 花東海岸"},{"key":"里程","value":"29公里"},{"key":"天氣","value":"天晴"},{"key":"專輯","value":"幸運兒"}]
+attributes:
+- {key: 出發日期, date: 2019-07-24}
+- {key: 起點, value: 寧埔某國小}
+- {key: 終點, value: 都歷Pahanhan 青旅}
+- {key: 主要路線, value: 台11 花東海岸}
+- {key: 里程, value: 29公里}
+- {key: 天氣, value: 天晴}
+- {key: 專輯, value: 幸運兒}
 description: 
 meta_description: 
 topic_id: 1

@@ -2,7 +2,15 @@
 id: 9
 title: Day9 外澳－宜蘭
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-13"},{"key":"起點","value":"外澳旅客中心廁所外"},{"key":"終點","value":"宜蘭 走走停停青旅"},{"key":"途經","value":"頭城-礁溪"},{"key":"主要路線","value":"台2-台2庚-台9"},{"key":"里程","value":"18公里"},{"key":"天氣","value":"快晴"},{"key":"專輯","value":"巴斯特耳朵"}]
+attributes:
+- {key: 出發日期, date: 2019-07-13}
+- {key: 起點, value: 外澳旅客中心廁所外}
+- {key: 終點, value: 宜蘭 走走停停青旅}
+- {key: 途經, value: 頭城-礁溪}
+- {key: 主要路線, value: 台2-台2庚-台9}
+- {key: 里程, value: 18公里}
+- {key: 天氣, value: 快晴}
+- {key: 專輯, value: 巴斯特耳朵}
 description: 
 meta_description: 
 topic_id: 1

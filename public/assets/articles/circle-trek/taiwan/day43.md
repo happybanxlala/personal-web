@@ -2,11 +2,18 @@
 id: 43
 title: Day43 台中－苗栗
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-11-04"},{"key":"起點","value":"台中背包41青年旅館"},{"key":"終點","value":"苗栗全家便利商中山店"},{"key":"途經","value":"豐原-后里-三義-銅鑼"},{"key":"主要路線","value":"台3-台13"},{"key":"里程","value":"50.2公里"},{"key":"天氣","value":"晴天風大"}]
+attributes:
+- {key: 出發日期, date: 2019-11-04}
+- {key: 起點, value: 台中背包41青年旅館}
+- {key: 終點, value: 苗栗全家便利商中山店}
+- {key: 途經, value: 豐原-后里-三義-銅鑼}
+- {key: 主要路線, value: 台3-台13}
+- {key: 里程, value: 50.2公里}
+- {key: 天氣, value: 晴天風大}
 description: 
 meta_description: 
 topic_id: 1
-created_date: 2019-11－10
+created_date: 2019-11-10
 modified_date: null
 slug: day43
 ---

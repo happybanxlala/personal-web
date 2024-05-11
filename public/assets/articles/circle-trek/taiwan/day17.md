@@ -2,7 +2,15 @@
 id: 17
 title: Day17 鳳林－紅葉新村
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-21"},{"key":"起點","value":"鳳林某國小"},{"key":"終點","value":"紅葉新村椰子林瑞穗溫泉"},{"key":"途經","value":"光復-大富"},{"key":"主要路線","value":"台9 花東縱谷"},{"key":"里程","value":"33公里"},{"key":"天氣","value":"陰天有雨，一時大雨"},{"key":"專輯","value":"慢靈魂"}]
+attributes:
+- {key: 出發日期, date: 2019-07-21}
+- {key: 起點, value: 鳳林某國小}
+- {key: 終點, value: 紅葉新村椰子林瑞穗溫泉}
+- {key: 途經, value: 光復-大富}
+- {key: 主要路線, value: 台9 花東縱谷}
+- {key: 里程, value: 33公里}
+- {key: 天氣, value: 陰天有雨，一時大雨}
+- {key: 專輯, value: 慢靈魂}
 description: 
 meta_description: 
 topic_id: 1

@@ -2,7 +2,15 @@
 id: 23
 title: Day23 台東－金崙
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-27"},{"key":"起點","value":"台東享睡國際背包客棧"},{"key":"終點","value":"田園單車背包客民宿"},{"key":"途經","value":"知本-太麻里"},{"key":"主要路線","value":"中華路三段-台11-台9"},{"key":"里程","value":"34公里"},{"key":"天氣","value":"天晴"},{"key":"專輯","value":"星之所向, 巴斯特耳朵"}]
+attributes:
+- {key: 出發日期, date: 2019-07-27}
+- {key: 起點, value: 台東享睡國際背包客棧}
+- {key: 終點, value: 田園單車背包客民宿}
+- {key: 途經, value: 知本-太麻里}
+- {key: 主要路線, value: 中華路三段-台11-台9}
+- {key: 里程, value: 34公里}
+- {key: 天氣, value: 天晴}
+- {key: 專輯, value: 星之所向, 巴斯特耳朵}
 description: 
 meta_description: 
 topic_id: 1

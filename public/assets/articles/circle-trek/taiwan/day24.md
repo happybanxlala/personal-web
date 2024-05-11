@@ -2,7 +2,14 @@
 id: 24
 title: Day24 金崙－尚武
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-28"},{"key":"起點","value":"金崙田園單車背包客民宿"},{"key":"終點","value":"尚武華園大旅社"},{"key":"途經","value":"多良-大武"},{"key":"主要路線","value":"台9 南迴公路"},{"key":"里程","value":"24公里"},{"key":"天氣","value":"多雲"}]
+attributes:
+- {key: 出發日期, date: 2019-07-28}
+- {key: 起點, value: 金崙田園單車背包客民宿}
+- {key: 終點, value: 尚武華園大旅社}
+- {key: 途經, value: 多良-大武}
+- {key: 主要路線, value: 台9 南迴公路}
+- {key: 里程, value: 24公里}
+- {key: 天氣, value: 多雲}
 description: 
 meta_description: 
 topic_id: 1

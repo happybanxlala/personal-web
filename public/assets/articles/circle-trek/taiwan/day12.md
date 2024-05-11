@@ -2,7 +2,15 @@
 id: 12
 title: Day12 蘇澳－南澳
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-16"},{"key":"起點","value":"蘇澳某國小"},{"key":"終點","value":"南澳某國小"},{"key":"途經","value":"東澳"},{"key":"主要路線","value":"台9丁 蘇花公路"},{"key":"里程","value":"28公里"},{"key":"天氣","value":"天晴"},{"key":"專輯","value":"慢靈魂"}]
+attributes:
+- {key: 出發日期, date: 2019-07-16}
+- {key: 起點, value: 蘇澳某國小}
+- {key: 終點, value: 南澳某國小}
+- {key: 途經, value: 東澳}
+- {key: 主要路線, value: 台9丁 蘇花公路}
+- {key: 里程, value: 28公里}
+- {key: 天氣, value: 天晴}
+- {key: 專輯, value: 慢靈魂}
 description: 
 meta_description: 
 topic_id: 1

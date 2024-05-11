@@ -2,11 +2,18 @@
 id: 39
 title: Day39 下營－嘉義
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-10-31"},{"key":"起點","value":"下營一畝田香草花園"},{"key":"終點","value":"嘉義小青旅"},{"key":"途經","value":"下營-新營-後壁-南靖-北回歸線"},{"key":"主要路線","value":"台19甲-南69-台1"},{"key":"里程","value":"38.6公里"},{"key":"天氣","value":"晴天，空氣差"}]
+attributes:
+- {key: 出發日期, date: 2019-10-31}
+- {key: 起點, value: 下營一畝田香草花園}
+- {key: 終點, value: 嘉義小青旅}
+- {key: 途經, value: 下營-新營-後壁-南靖-北回歸線}
+- {key: 主要路線, value: 台19甲-南69-台1}
+- {key: 里程, value: 38.6公里}
+- {key: 天氣, value: 晴天，空氣差}
 description: 
 meta_description: 
 topic_id: 1
-created_date: 2019-11－02
+created_date: 2019-11-02
 modified_date: null
 slug: day39
 ---

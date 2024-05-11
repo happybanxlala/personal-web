@@ -1,6 +1,13 @@
-import CoverImage from '@/components/ui/cover-image';
-import { ASSETS_ARTICLES_COVIMG_PRELOC } from '@/lib/constants';
 import { defineDocumentType, defineNestedType, makeSource } from 'contentlayer/source-files'
+
+export const Attribute = defineNestedType(() => ({
+    name: 'Attribute',
+    fields: {
+        key: { type: 'string', required: true },
+        value: { type: 'string'},
+        date: { type: 'date'}
+    }
+}));
 
 export const Article = defineDocumentType(() => ({
     name: 'Article',
@@ -20,17 +27,9 @@ export const Article = defineDocumentType(() => ({
         tags: { type: 'list', of: { type: 'string' }, default: [] }
     },
     computedFields: {
-        coverImg: {type: 'string', resolve: i => i ? ASSETS_ARTICLES_COVIMG_PRELOC + i : null},
+        coverImg: {type: 'string', resolve: i => i.coverImg ? '/assets/image/' + i.coverImg : null},
         url: { type: 'string', resolve: (article) => `/articles/${article._raw.flattenedPath}` },
     },
 }));
 
-export const Attribute = defineNestedType(() => ({
-    name: 'Attribute',
-    fields: {
-        key: { type: 'string', required: true },
-        value: { type: 'string', required: true }
-    }
-}));
-
-export default makeSource({ contentDirPath: 'public/assets/articles/', documentTypes: [Article] });
+export default makeSource({ contentDirPath: 'public/assets/articles/', documentTypes: [Article], date: { timezone: '+08:00' } });

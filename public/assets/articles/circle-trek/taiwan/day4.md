@@ -3,7 +3,14 @@ id: 4
 title: Day4 板橋－台北
 author: null
 coverImg: c-4.jpg
-attributes: [{"key":"出發日期","value":"2019-07-08"},{"key":"起點","value":"板橋徒友家"},{"key":"終點","value":"台大宿舍"},{"key":"途經","value":"萬華-西門-巨蛋-大安"},{"key":"主要路線","value":"中山1段-光復大橋-西園"},{"key":"里程","value":"17.5公里"},{"key":"天氣","value":"多雲"}]
+attributes: 
+- {key: 出發日期, date: 2019-07-08}
+- {key: 起點, value: 板橋徒友家}
+- {key: 終點, value: 台大宿舍}
+- {key: 途經, value: 萬華-西門-巨蛋-大安}
+- {key: 主要路線, value: 中山1段-光復大橋-西園}
+- {key: 里程, value: 17.5公里}
+- {key: 天氣, value: 多雲}
 description: 
 meta_description: 
 topic_id: 1

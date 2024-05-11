@@ -2,11 +2,18 @@
 id: 40
 title: Day40 嘉義－西螺
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-11-01"},{"key":"起點","value":"嘉義小青旅"},{"key":"終點","value":"西螺背包客棧"},{"key":"途經","value":"民雄-大林-斗南-虎尾"},{"key":"主要路線","value":"台1-158乙-雲71-廣興路-文昌路"},{"key":"里程","value":"40.4公里"},{"key":"天氣","value":"晴天"}]
+attributes:
+- {key: 出發日期, date: 2019-11-01}
+- {key: 起點, value: 嘉義小青旅}
+- {key: 終點, value: 西螺背包客棧}
+- {key: 途經, value: 民雄-大林-斗南-虎尾}
+- {key: 主要路線, value: 台1-158乙-雲71-廣興路-文昌路}
+- {key: 里程, value: 40.4公里}
+- {key: 天氣, value: 晴天}
 description: 
 meta_description: 
 topic_id: 1
-created_date: 2019-11－02
+created_date: 2019-11-02
 modified_date: null
 slug: day40
 ---

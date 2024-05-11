@@ -2,7 +2,14 @@
 id: 31
 title: Day31 車城－枋山
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-10-23"},{"key":"起點","value":"車城某國小"},{"key":"終點","value":"枋山三個傻瓜咖啡廳"},{"key":"途經","value":"楓港-枋山村"},{"key":"主要路線","value":"台26-台1"},{"key":"里程","value":"29.4公里"},{"key":"天氣","value":"多雲"}]
+attributes:
+- {key: 出發日期, date: 2019-10-23}
+- {key: 起點, value: 車城某國小}
+- {key: 終點, value: 枋山三個傻瓜咖啡廳}
+- {key: 途經, value: 楓港-枋山村}
+- {key: 主要路線, value: 台26-台1}
+- {key: 里程, value: 29.4公里}
+- {key: 天氣, value: 多雲}
 description: 
 meta_description: 
 topic_id: 1

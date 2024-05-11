@@ -2,7 +2,15 @@
 id: 14
 title: Day14 崇德－花蓮
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-18"},{"key":"起點","value":"崇德東痞康青旅"},{"key":"終點","value":"花蓮遐窩青年旅舍"},{"key":"途經","value":"新城"},{"key":"主要路線","value":"台9 蘇花公路"},{"key":"里程","value":"22公里"},{"key":"天氣","value":"陰天，下午大雨"},{"key":"專輯","value":"100種生活"}]
+attributes:
+- {key: 出發日期, date: 2019-07-18}
+- {key: 起點, value: 崇德東痞康青旅}
+- {key: 終點, value: 花蓮遐窩青年旅舍}
+- {key: 途經, value: 新城}
+- {key: 主要路線, value: 台9 蘇花公路}
+- {key: 里程, value: 22公里}
+- {key: 天氣, value: 陰天，下午大雨}
+- {key: 專輯, value: 100種生活}
 description: 
 meta_description: 
 topic_id: 1

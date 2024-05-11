@@ -2,7 +2,15 @@
 id: 8
 title: Day8 福隆－外澳
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-12"},{"key":"起點","value":"福隆某國小"},{"key":"終點","value":"外澳旅客中心廁所外"},{"key":"途經","value":"石城-大里-大溪-梗枋"},{"key":"主要路線","value":"龜壽谷街-舊草嶺隧道-台2濱海公路"},{"key":"里程","value":"24公里"},{"key":"天氣","value":"快晴、下午一陣驟雨"},{"key":"專輯","value":"七天"}]
+attributes:
+- {key: 出發日期, date: 2019-07-12}
+- {key: 起點, value: 福隆某國小}
+- {key: 終點, value: 外澳旅客中心廁所外}
+- {key: 途經, value: 石城-大里-大溪-梗枋}
+- {key: 主要路線, value: 龜壽谷街-舊草嶺隧道-台2濱海公路}
+- {key: 里程, value: 24公里}
+- {key: 天氣, value: 快晴、下午一陣驟雨}
+- {key: 專輯, value: 七天}
 description: 
 meta_description: 
 topic_id: 1

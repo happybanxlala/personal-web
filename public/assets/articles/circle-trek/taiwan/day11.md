@@ -2,7 +2,15 @@
 id: 11
 title: Day11 宜蘭－蘇澳
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-15"},{"key":"起點","value":"宜蘭 走走停停青旅"},{"key":"終點","value":"蘇澳某國小"},{"key":"途經","value":"壯圍鄉-五結鄉"},{"key":"主要路線","value":"台7-台2-店山"},{"key":"里程","value":"26公里"},{"key":"天氣","value":"多雲"},{"key":"專輯","value":"幸福兒（下）"}]
+attributes:
+- {key: 出發日期, date: 2019-07-15}
+- {key: 起點, value: 宜蘭 走走停停青旅}
+- {key: 終點, value: 蘇澳某國小}
+- {key: 途經, value: 壯圍鄉-五結鄉}
+- {key: 主要路線, value: 台7-台2-店山}
+- {key: 里程, value: 26公里}
+- {key: 天氣, value: 多雲}
+- {key: 專輯, value: 幸福兒（下）}
 description: 
 meta_description: 
 topic_id: 1

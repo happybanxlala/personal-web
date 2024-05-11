@@ -2,7 +2,14 @@
 id: 37
 title: Day37 台南－七股
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-10-29"},{"key":"起點","value":"台南福憩背包客棧"},{"key":"終點","value":"台南七股區十份某家庭"},{"key":"途經","value":"土城"},{"key":"主要路線","value":"台17-南38"},{"key":"里程","value":"34.7公里"},{"key":"天氣","value":"晴天風大"}]
+attributes:
+- {key: 出發日期, date: 2019-10-29}
+- {key: 起點, value: 台南福憩背包客棧}
+- {key: 終點, value: 台南七股區十份某家庭}
+- {key: 途經, value: 土城}
+- {key: 主要路線, value: 台17-南38}
+- {key: 里程, value: 34.7公里}
+- {key: 天氣, value: 晴天風大}
 description: 
 meta_description: 
 topic_id: 1

@@ -2,7 +2,14 @@
 id: 26
 title: Day26 大武－旭海
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-10-18"},{"key":"起點","value":"大武車站"},{"key":"終點","value":"旭海大學堂"},{"key":"途經","value":"尚武-達仁-壽卡"},{"key":"主要路線","value":"台9-199縣-秘道88公路"},{"key":"里程","value":"36.6公里"},{"key":"天氣","value":"多雲風大"}]
+attributes:
+- {key: 出發日期, date: 2019-10-18}
+- {key: 起點, value: 大武車站}
+- {key: 終點, value: 旭海大學堂}
+- {key: 途經, value: 尚武-達仁-壽卡}
+- {key: 主要路線, value: 台9-199縣-秘道88公路}
+- {key: 里程, value: 36.6公里}
+- {key: 天氣, value: 多雲風大}
 description: 
 meta_description: 
 topic_id: 1

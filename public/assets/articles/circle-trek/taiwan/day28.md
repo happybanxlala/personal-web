@@ -2,7 +2,14 @@
 id: 28
 title: Day28 滿州－墾丁
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-10-20"},{"key":"起點","value":"滿州照靈宮"},{"key":"終點","value":"墾丁My home背包客棧"},{"key":"途經","value":"港仔-八瑤-長樂"},{"key":"主要路線","value":"台26-200縣"},{"key":"里程","value":"29.4公里"},{"key":"天氣","value":"快晴"}]
+attributes:
+- {key: 出發日期, date: 2019-10-20}
+- {key: 起點, value: 滿州照靈宮}
+- {key: 終點, value: 墾丁My home背包客棧}
+- {key: 途經, value: 港仔-八瑤-長樂}
+- {key: 主要路線, value: 台26-200縣}
+- {key: 里程, value: 29.4公里}
+- {key: 天氣, value: 快晴}
 description: 
 meta_description: 
 topic_id: 1

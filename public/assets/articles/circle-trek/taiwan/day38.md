@@ -2,11 +2,18 @@
 id: 38
 title: Day38 七股－下營
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-10-30"},{"key":"起點","value":"七股區十份某家庭"},{"key":"終點","value":"下營一畝田香草花園"},{"key":"途經","value":"西港-麻豆"},{"key":"主要路線","value":"173縣"},{"key":"里程","value":"23.6公里"},{"key":"天氣","value":"晴天風大"}]
+attributes:
+- {key: 出發日期, date: 2019-10-30}
+- {key: 起點, value: 七股區十份某家庭}
+- {key: 終點, value: 下營一畝田香草花園}
+- {key: 途經, value: 西港-麻豆}
+- {key: 主要路線, value: 173縣}
+- {key: 里程, value: 23.6公里}
+- {key: 天氣, value: 晴天風大}
 description: 
 meta_description: 
 topic_id: 1
-created_date: 2019-11－02
+created_date: 2019-11-02
 modified_date: null
 slug: day38
 ---

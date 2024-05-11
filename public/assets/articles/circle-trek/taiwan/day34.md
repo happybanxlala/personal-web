@@ -2,11 +2,18 @@
 id: 34
 title: Day34 鳳山－高雄
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-10-26"},{"key":"起點","value":"鳳山朋友家"},{"key":"終點","value":"高雄新興貝殼窩港都青旅"},{"key":"途經","value":"衛武營"},{"key":"主要路線","value":"三多路-中山路"},{"key":"里程","value":"8.7公里"},{"key":"天氣","value":"晴天"}]
+attributes:
+- {key: 出發日期, date: 2019-10-26}
+- {key: 起點, value: 鳳山朋友家}
+- {key: 終點, value: 高雄新興貝殼窩港都青旅}
+- {key: 途經, value: 衛武營}
+- {key: 主要路線, value: 三多路-中山路}
+- {key: 里程, value: 8.7公里}
+- {key: 天氣, value: 晴天}
 description: 
 meta_description: 
 topic_id: 1
-created_date: 2019-10-287
+created_date: 2019-10-28
 modified_date: null
 slug: day34
 ---

@@ -2,7 +2,15 @@
 id: 7
 title: Day7 九份－福隆
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-11"},{"key":"起點","value":"途中·九份青旅"},{"key":"終點","value":"福隆某國小"},{"key":"途經","value":"牡丹山-不厭亭-牡丹-雙溪-貢尞"},{"key":"主要路線","value":"102縣瑞雙公路-百二嵌步道-北38-台2"},{"key":"里程","value":"25.3公里"},{"key":"天氣","value":"天晴，中午有雨"},{"key":"專輯","value":"幸運兒（上）"}]
+attributes:
+- {key: 出發日期, date: 2019-07-11}
+- {key: 起點, value: 途中·九份青旅}
+- {key: 終點, value: 福隆某國小}
+- {key: 途經, value: 牡丹山-不厭亭-牡丹-雙溪-貢尞}
+- {key: 主要路線, value: 102縣瑞雙公路-百二嵌步道-北38-台2}
+- {key: 里程, value: 25.3公里}
+- {key: 天氣, value: 天晴，中午有雨}
+- {key: 專輯, value: 幸運兒（上）}
 description: 
 meta_description: 
 topic_id: 1

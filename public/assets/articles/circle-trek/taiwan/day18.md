@@ -2,7 +2,15 @@
 id: 18
 title: Day18 紅葉新村－玉里
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-23"},{"key":"起點","value":"紅葉新村椰子林瑞穗溫泉"},{"key":"終點","value":"玉里一齊一宿青年旅舍"},{"key":"途經","value":"舞鶴-三民"},{"key":"主要路線","value":"台9 花東縱谷"},{"key":"里程","value":"24公里"},{"key":"天氣","value":"天晴"},{"key":"專輯","value":"有吉他的流行歌曲"}]
+attributes:
+- {key: 出發日期, date: 2019-07-23}
+- {key: 起點, value: 紅葉新村椰子林瑞穗溫泉}
+- {key: 終點, value: 玉里一齊一宿青年旅舍}
+- {key: 途經, value: 舞鶴-三民}
+- {key: 主要路線, value: 台9 花東縱谷}
+- {key: 里程, value: 24公里}
+- {key: 天氣, value: 天晴}
+- {key: 專輯, value: 有吉他的流行歌曲}
 description: 
 meta_description: 
 topic_id: 1

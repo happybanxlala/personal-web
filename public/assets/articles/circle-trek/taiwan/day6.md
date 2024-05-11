@@ -2,7 +2,15 @@
 id: 6
 title: Day6 七堵－九份
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-10"},{"key":"起點","value":"七堵某國小"},{"key":"終點","value":"途中·九份青旅"},{"key":"途經","value":"八堵-四腳亭-瑞芳"},{"key":"主要路線","value":"過港街-興隆街-四腳亭埔路-瑞芳街-102縣-琉榔路觀光步道"},{"key":"里程","value":"17.8公里"},{"key":"天氣","value":"快晴"},{"key":"專輯","value":"有吉他的流行歌曲"}]
+attributes:
+- {key: 出發日期, date: 2019-07-10}
+- {key: 起點, value: 七堵某國小}
+- {key: 終點, value: 途中·九份青旅}
+- {key: 途經, value: 八堵-四腳亭-瑞芳}
+- {key: 主要路線, value: 過港街-興隆街-四腳亭埔路-瑞芳街-102縣-琉榔路觀光步道}
+- {key: 里程, value: 17.8公里}
+- {key: 天氣, value: 快晴}
+- {key: 專輯, value: 有吉他的流行歌曲}
 description: 
 meta_description: 
 topic_id: 1

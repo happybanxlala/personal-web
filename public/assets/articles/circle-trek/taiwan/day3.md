@@ -3,7 +3,15 @@ id: 3
 title: Day3 中壢－板橋
 author: gigi
 coverImg: c-3.jpg
-attributes: [{"key":"出發日期","value":"2019-07-07"},{"key":"起點","value":"中壢青旅"},{"key":"終點","value":"板橋徒友家"},{"key":"途經","value":"內壢-桃園-龜山-新莊"},{"key":"主要路線","value":"元化路-台1-中山路-台1-台1甲-新月橋"},{"key":"里程","value":"32公里"},{"key":"天氣","value":"快晴"},{"key":"專輯","value":"星之所向"}]
+attributes: 
+- {key: 出發日期, date: 2019-07-07}
+- {key: 起點, value: 中壢青旅}
+- {key: 終點, value: 板橋徒友家}
+- {key: 途經, value: 內壢-桃園-龜山-新莊}
+- {key: 主要路線, value: 元化路-台1-中山路-台1-台1甲-新月橋}
+- {key: 里程, value: 32公里}
+- {key: 天氣, value: 快晴}
+- {key: 專輯, value: 星之所向}
 description: 
 meta_description: 
 topic_id: 1

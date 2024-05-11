@@ -2,7 +2,14 @@
 id: 33
 title: Day33 潮州－鳳山
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-10-25"},{"key":"起點","value":"潮州米風兒青年旅宿"},{"key":"終點","value":"鳳山朋友家"},{"key":"途經","value":"萬丹-大寮"},{"key":"主要路線","value":"189縣-惠崙路-過橋-上寮路-台25-台1戍"},{"key":"里程","value":"22.8公里"},{"key":"天氣","value":"陰天"}]
+attributes:
+- {key: 出發日期, date: 2019-10-25}
+- {key: 起點, value: 潮州米風兒青年旅宿}
+- {key: 終點, value: 鳳山朋友家}
+- {key: 途經, value: 萬丹-大寮}
+- {key: 主要路線, value: 189縣-惠崙路-過橋-上寮路-台25-台1戍}
+- {key: 里程, value: 22.8公里}
+- {key: 天氣, value: 陰天}
 description: 
 meta_description: 
 topic_id: 1

@@ -2,7 +2,15 @@
 id: 21
 title: Day21 都歷－台東
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-25"},{"key":"起點","value":"都歷Pahanhan 青旅"},{"key":"終點","value":"台東享睡國際背包客棧"},{"key":"主要路線","value":"東河-都蘭"},{"key":"里程","value":"40公里"},{"key":"途經","value":"舞鶴-三民"},{"key":"天氣","value":"有雲"},{"key":"專輯","value":"不被瞭解的怪人"}]
+attributes:
+- {key: 出發日期, date: 2019-07-25}
+- {key: 起點, value: 都歷Pahanhan 青旅}
+- {key: 終點, value: 台東享睡國際背包客棧}
+- {key: 主要路線, value: 東河-都蘭}
+- {key: 里程, value: 40公里}
+- {key: 途經, value: 舞鶴-三民}
+- {key: 天氣, value: 有雲}
+- {key: 專輯, value: 不被瞭解的怪人}
 description: 
 meta_description: 
 topic_id: 1

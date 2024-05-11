@@ -3,7 +3,15 @@ id: 2
 title: Day2 湖口－中壢
 author: aten0724
 coverImg: c-2.jpg
-attributes: [{"key":"出發日期","value":"2019-07-06"},{"key":"起點","value":"湖口鄉某國小"},{"key":"終點","value":"中壢here backpacker青旅"},{"key":"途經","value":"楊梅-埔心-平鎮"},{"key":"主要路線","value":"台1線"},{"key":"里程","value":"25.2公里"},{"key":"天氣","value":"天晴，下午微雨"},{"key":"專輯","value":"世界變了樣"}]
+attributes: 
+- {key: 出發日期, date: 2019-07-06}
+- {key: 起點, value: 湖口鄉某國小}
+- {key: 終點, value: 中壢here backpacker青旅}
+- {key: 途經, value: 楊梅-埔心-平鎮}
+- {key: 主要路線, value: 台1線}
+- {key: 里程, value: 25.2公里}
+- {key: 天氣, value: 天晴，下午微雨}
+- {key: 專輯, value: 世界變了樣}
 description: 
 meta_description: 
 topic_id: 1

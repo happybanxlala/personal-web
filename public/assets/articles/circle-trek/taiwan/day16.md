@@ -2,7 +2,15 @@
 id: 16
 title: Day16 花蓮－鳳林
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-20"},{"key":"起點","value":"花蓮遐窩青年旅舍"},{"key":"終點","value":"鳳林某國小"},{"key":"途經","value":"壽豐"},{"key":"主要路線","value":"台9 花東縱谷"},{"key":"里程","value":"34公里"},{"key":"天氣","value":"多雲"},{"key":"專輯","value":"七天"}]
+attributes:
+- {key: 出發日期, date: 2019-07-20}
+- {key: 起點, value: 花蓮遐窩青年旅舍}
+- {key: 終點, value: 鳳林某國小}
+- {key: 途經, value: 壽豐}
+- {key: 主要路線, value: 台9 花東縱谷}
+- {key: 里程, value: 34公里}
+- {key: 天氣, value: 多雲}
+- {key: 專輯, value: 七天}
 description: 
 meta_description: 
 topic_id: 1

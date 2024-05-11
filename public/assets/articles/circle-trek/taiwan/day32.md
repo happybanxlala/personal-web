@@ -2,7 +2,14 @@
 id: 32
 title: Day32 枋山－潮州
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-10-24"},{"key":"起點","value":"枋山三個傻瓜咖啡廳"},{"key":"終點","value":"潮州米風兒青年旅宿"},{"key":"途經","value":"佳冬-新埤"},{"key":"主要路線","value":"台1-189縣"},{"key":"里程","value":"30.1公里"},{"key":"天氣","value":"超級多雲"}]
+attributes:
+- {key: 出發日期, date: 2019-10-24}
+- {key: 起點, value: 枋山三個傻瓜咖啡廳}
+- {key: 終點, value: 潮州米風兒青年旅宿}
+- {key: 途經, value: 佳冬-新埤}
+- {key: 主要路線, value: 台1-189縣}
+- {key: 里程, value: 30.1公里}
+- {key: 天氣, value: 超級多雲}
 description: 
 meta_description: 
 topic_id: 1

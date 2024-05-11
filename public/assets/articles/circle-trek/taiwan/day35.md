@@ -2,7 +2,14 @@
 id: 35
 title: Day35 高雄－橋頭
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-10-27"},{"key":"起點","value":"高雄新興貝殼窩港都青旅"},{"key":"終點","value":"橋頭某國小"},{"key":"途經","value":"左營-楠梓"},{"key":"主要路線","value":"台17-中庸路-美都路-美術路-台17-楠梓加工區-橋新路-隆豐路"},{"key":"里程","value":"19.7公里"},{"key":"天氣","value":"晴天"}]
+attributes:
+- {key: 出發日期, date: 2019-10-27}
+- {key: 起點, value: 高雄新興貝殼窩港都青旅}
+- {key: 終點, value: 橋頭某國小}
+- {key: 途經, value: 左營-楠梓}
+- {key: 主要路線, value: 台17-中庸路-美都路-美術路-台17-楠梓加工區-橋新路-隆豐路}
+- {key: 里程, value: 19.7公里}
+- {key: 天氣, value: 晴天}
 description: 
 meta_description: 
 topic_id: 1

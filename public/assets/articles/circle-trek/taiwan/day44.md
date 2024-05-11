@@ -2,11 +2,18 @@
 id: 44
 title: Day44 苗栗－新竹
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-11-05"},{"key":"起點","value":"苗栗全家便利商中山店"},{"key":"終點","value":"新竹江山藝改所"},{"key":"途經","value":"造橋-竹南-香山"},{"key":"主要路線","value":"台13-台1"},{"key":"里程","value":"36.3公里"},{"key":"天氣","value":"晴天風大"}]
+attributes:
+- {key: 出發日期, date: 2019-11-05}
+- {key: 起點, value: 苗栗全家便利商中山店}
+- {key: 終點, value: 新竹江山藝改所}
+- {key: 途經, value: 造橋-竹南-香山}
+- {key: 主要路線, value: 台13-台1}
+- {key: 里程, value: 36.3公里}
+- {key: 天氣, value: 晴天風大}
 description: 
 meta_description: 
 topic_id: 1
-created_date: 2019-11－10
+created_date: 2019-11-10
 modified_date: null
 slug: day44
 ---

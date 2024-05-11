@@ -2,7 +2,14 @@
 id: 25
 title: Day25 尚武－大武
 author: happybanxlala
-attributes: [{"key":"出發日期","value":"2019-07-29"},{"key":"起點","value":"尚武華園大旅社"},{"key":"終點","value":"大武車站"},{"key":"途經","value":"在離別的日出"},{"key":"主要路線","value":"台9 南迴公路"},{"key":"里程","value":"5.4公里"},{"key":"天氣","value":"多雲"}]
+attributes:
+- {key: 出發日期, date: 2019-07-29}
+- {key: 起點, value: 尚武華園大旅社}
+- {key: 終點, value: 大武車站}
+- {key: 途經, value: 在離別的日出}
+- {key: 主要路線, value: 台9 南迴公路}
+- {key: 里程, value: 5.4公里}
+- {key: 天氣, value: 多雲}
 description: 
 meta_description: 
 topic_id: 1
