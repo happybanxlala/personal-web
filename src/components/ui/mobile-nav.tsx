@@ -1,6 +1,6 @@
 'use client'
 
-import headerNavLinks from "@/lib/headerNavLinks"
+import { headerNavLinks } from "@/lib/headerNavMapping";
 import Link from "next/link"
 import { useState } from "react"
 

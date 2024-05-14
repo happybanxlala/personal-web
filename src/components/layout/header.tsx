@@ -1,15 +1,24 @@
+"use client";
+
 import { ASSETS_META_LOGO } from "@/lib/constants";
-import headerNavLinks from "@/lib/headerNavLinks";
 import Image from "next/image";
 import Link from "next/link";
 import ThemeSwitch from "../ui/theme-switch";
 import MobileNav from "../ui/mobile-nav";
+import { usePathname } from "next/navigation";
+import { headerNavLinks, headerNavTitles } from "@/lib/headerNavMapping";
 
-type Props = {
-  title?: string;
-};
+export default function Header() {
 
-export default function Header({ title = "" }: Props) {
+  const pathname = usePathname();
+
+  const getTitle = () => {
+    if(pathname === '/')
+      return 'Home';
+
+    return headerNavTitles.find(item => pathname.includes(item.href))?.title ?? '';
+  }
+
   return (
     <header className="flex items-center justify-between py-10">
       <div>
@@ -19,7 +28,7 @@ export default function Header({ title = "" }: Props) {
               <Image src={ASSETS_META_LOGO} alt={"logo"} width={100} height={100} />
             </div>
             <div className="hidden h-6 text-2xl font-semibold sm:block">
-              {title}
+              {getTitle()}
             </div>
           </div>
         </Link>
