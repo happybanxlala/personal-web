@@ -24,7 +24,7 @@ export function ArticlesView({topic_id}: Props) {
             date={article.modified_date ?? article.created_date}
             author={article.author}
             slug={article.slug}
-            excerpt={article.body.raw}
+            excerpt={article.description}
           />
         ))}
       </div>
