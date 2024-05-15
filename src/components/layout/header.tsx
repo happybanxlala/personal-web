@@ -9,20 +9,18 @@ import { usePathname } from "next/navigation";
 import { headerNavLinks, headerNavTitles } from "@/lib/headerNavMapping";
 
 export default function Header() {
-
   const pathname = usePathname();
 
   const getTitle = () => {
-    if(pathname === '/')
-      return 'Home';
+    if (pathname === "/") return "Home";
 
-    return headerNavTitles.find(item => pathname.includes(item.href))?.title ?? '';
-  }
+    return headerNavTitles.find((item) => pathname.includes(item.href))?.title ?? "";
+  };
 
   return (
     <header className="flex items-center justify-between py-10">
       <div>
-        <Link href="/" >
+        <Link href="/">
           <div className="flex items-center justify-between">
             <div className="mr-3">
               <Image src={ASSETS_META_LOGO} alt={"logo"} width={100} height={100} />
@@ -35,7 +33,7 @@ export default function Header() {
       </div>
       <div className="flex items-center space-x-4 leading-5 sm:space-x-6">
         {headerNavLinks
-          .filter((link) => link.href !== '/')
+          .filter((link) => link.href !== "/")
           .map((link) => (
             <Link
               key={link.title}
@@ -45,7 +43,7 @@ export default function Header() {
               {link.title}
             </Link>
           ))}
-        <ThemeSwitch /> 
+        <ThemeSwitch />
         <MobileNav />
       </div>
     </header>
