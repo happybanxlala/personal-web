@@ -17,7 +17,7 @@ export const Article = defineDocumentType(() => ({
         title: { type: 'string', required: true },
         author: { type: 'string' },
         coverImg: { type: 'string' },
-        description: { type: 'markdown', default: '' },
+        description: { type: 'string', default: 'To be written' },
         meta_description: { type: 'string', default: '' },
         topic_id: { type: 'number', required: true },
         created_date: { type: 'date', required: true },
@@ -35,6 +35,7 @@ export const Article = defineDocumentType(() => ({
 export default makeSource({
         contentDirPath: 'public/assets/articles/',
         documentTypes: [Article],
+        fieldOptions:{bodyFieldName: 'content'},
         date: { timezone: '+08:00' }
     }
 ); 

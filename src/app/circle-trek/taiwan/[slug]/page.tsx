@@ -21,7 +21,7 @@ export default function Blog({ params }: Params) {
               date={article.modified_date ?? article.created_date}
               author={article.author}
             />
-            <ArticleBody content={article.body.html} />
+            <ArticleBody content={article.content.html} />
           </article>
       </main>
     );
