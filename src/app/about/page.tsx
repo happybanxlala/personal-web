@@ -84,7 +84,7 @@ export default function About() {
             <div key={job.period}>
               <h4>
                 <div className="font-extrabold">{job.company}</div>
-                <div className="text-gray-500">{job.title} {job.period}</div>
+                <div className="text-gray-500 font-light">{job.title} {job.period}</div>
               </h4>
               <ul>
                 {job.description.map((point) => (
