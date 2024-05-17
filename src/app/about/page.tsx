@@ -1,71 +1,102 @@
 // TODO
 import Link from "next/link";
+import Image from "next/image";
 
 export default function About() {
+
+  const FrameworksNToolsIcons = [
+    { src: '/nextjs.svg', alt: 'NextJs Icon' },
+    { src: '/react.svg', alt: 'React Icon' },
+    { src: '/typescript.svg', alt: 'Typescript Icon' },
+    { src: '/tailwindcss.svg', alt: 'Tailwind CSS Icon' }
+  ];
+
+  const jobExps = [
+    {
+      company: 'CoolTech Solution Limited',
+      title: 'Analyst Programmer',
+      period: '2022/10 - 2023/10',
+      description: [
+        'Constructed adjacency lists describing the music influence network topology of musicians, establishing relationships between influencers and followers through weighted directed paths. Computed the music influence value for each musician using DFS recursion',
+        'Combined graph networks with mathematical modeling to calculate musician similarity using cosine similarity and music feature influence using Pearson correlation coefficient',
+      ],
+    },
+    {
+      company: 'Solar-Med Limited',
+      title: 'Software Engineer',
+      period: '2021/06 - 2022/05',
+      description: [
+        'Central Monitoring Development includes developing for ESP32 with arduino, acquiring data through Sensor and broadcasting BLE, and developing mobile Apps and central monitoring applications with Flutter.',
+        'Developing an API with Visual C#, get data from the client through TCP/IP, and send requests to the machine. Convert JSON data format to HL7 data format.',
+        'Integrating android Apps for machines with three functions, including RFID, NFC, and ARM.',
+        'Developing IoT-device for ESP32 to provide functional additions to off-the-shelf products.',
+        'Dissecting BLE Signal'
+      ],
+    },
+    {
+      company: 'CoolTech Solution Limited',
+      title: 'Junior Programmer',
+      period: '2020/07 - 2021/04',
+      description: [
+        'Developing back-end development of E-Commerce System with C++ builder, and processing data through MSSQL.',
+        'The modules that are mainly responsible are the management systems such as Product, Settings, Inventory and Shipping'
+      ],
+    }
+
+  ]
+
   return (
     <>
-      <div className="prose max-w-none dark:prose-dark lg:prose-lg">
-        {/*<p>*/}
-        {/*  Hi, my name is <b>Zhou Zihang</b>. I'm a computer science student now.*/}
-        {/*</p>*/}
+      <div className="prose dark:prose-dark max-w-none lg:prose-lg">
+        <h1 className="text-center font-extrabold">Professional Field</h1>
 
-        <h2>Travel Journey</h2>
-        <p>
-          I love traveling.
-          <br />
-          You can find my photo travelogues, as well as VLOGs, under my
-          {` `}
-          <Link href="/circel-trek/taiwan">Travel Tag.</Link>
-        </p>
-
-        <h2>My Shelf</h2>
-        <b>Books & Movies</b>
-        <p>
-          I watch and read all kinds of stuff.
-          <br />
-          You can see what Im watching or reading recently at{` `}
-          <Link href="/library">Library Page.</Link>
-        </p>
-        <b>Music</b>
-        <p>
-          I listen to music all the time.
-          <br />
-          You can see what Im listening recently at{` `}
-          <Link href="/music">Music Page.</Link>
-        </p>
-
-        <h2>About This Site</h2>
-        <div>
+        <h2>Education</h2>
+        <div className="flex flex-row gap-5">
           <div>
-            Its hosted on <a href="https://vercel.com">Vercel</a> and built with{' '}
-            <a href="https://nextjs.org">
-              <i className="inline-block">
-              </i>
-            </a>{' '}
-            and{' '}
-            <a href="https://tailwindcss.com">
-              <i className="inline-block">
-              </i>
-            </a>
-            <br />I started it with my previous{' '}
-            <a href="https://github.com/acsoto/soto-blog-gatsby">Gatsby version</a> and{' '}
-            <a href="https://github.com/timlrx/tailwind-nextjs-starter-blog">
-              Tailwind Nextjs Starter Blog
-            </a>
-            .
-            <br />
-            If you are finding inspiration, you can see my these 2 posts about this site.
-            <ul>
-              <li>
-                <Link href="posts/202301/front-end-learning-and-gatsby">About Gatsby</Link>
-              </li>
-              <li>
-                <Link href="posts/202301/moving-to-nextjs">About NextJS</Link>
-              </li>
-            </ul>
+            <div className="text-2xl font-extrabold">National Chiao Tung University</div>
+            <div className="text-lg">Bachelor | Electrical ＆ Computer Engineering</div>
+            <div className="text-lg text-gray-500">2015 - 2019</div>
           </div>
+        </div>
+
+        <hr />
+
+        <h2>Skills</h2>
+        <div>
+          <p>
+            <b>Programming Languages:</b> C, C++, C#, Python, JavaScript, Dark
+          </p>
+          <p>
+            <b>Frameworks & Tools:</b>
+            <span className="ml-2 space-x-2">
+              {FrameworksNToolsIcons.map(i =>
+                <Image className="inline-block" key={i.alt} src={i.src} alt={i.alt} width={20} height={20} />
+              )}
+            </span>
+          </p>
+        </div>
+
+        <hr />
+
+        <h2>Job Experience</h2>
+        <div>
+          {jobExps.map(job =>
+            <div key={job.period}>
+              <h4>
+                <div className="font-extrabold">{job.company}</div>
+                <div className="text-gray-500">{job.title} {job.period}</div>
+              </h4>
+              <ul>
+                {job.description.map((point) => (
+                  <li key={point} className="text-sm">
+                    {point}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </div>
     </>
-  )
+  );
 }
