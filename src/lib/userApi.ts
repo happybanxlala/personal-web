@@ -1,6 +1,6 @@
 import jsonUsers from "./users.json";
 import { ASSETS_USER_ICON_DEFAULT, ASSETS_USER_ICON_PRELOC } from "./constants";
-import { User } from "@/types/user";
+import User from "@/types/user";
 
 export const getUser = (username?: string | null) => {
     let user: User = {
