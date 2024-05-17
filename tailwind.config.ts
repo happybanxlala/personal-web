@@ -8,7 +8,6 @@ const config: Config = {
   ],
   darkMode: 'class',
   theme: {
-<<<<<<< HEAD
     extend: {
       typography: (theme: any) => ({
         DEFAULT: {
@@ -142,9 +141,6 @@ const config: Config = {
         },
       }),
     },
-=======
-    extend: {},
->>>>>>> vercel
   },
   plugins: [require('@tailwindcss/typography')],
 };
