@@ -8,7 +8,7 @@ import Providers from "@/components/provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Wellcome to happybanxlala's Page",
+  title: "Welcome to happybanxlala's Page",
   description: "Personal webseit",
 };
 

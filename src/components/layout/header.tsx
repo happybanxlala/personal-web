@@ -43,7 +43,7 @@ export default function Header() {
               {link.title}
             </Link>
           ))}
-        <ThemeSwitch />
+        {/* <ThemeSwitch /> */}
         <MobileNav />
       </div>
     </header>
