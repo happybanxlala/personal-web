@@ -1,4 +1,4 @@
-[
+const Users = [
     {
         "name": "happybanxlala",
         "iconImg": "001.jpg"
@@ -8,3 +8,4 @@
         "iconImg": "002.jpeg"
     }
 ]
+export default Users;

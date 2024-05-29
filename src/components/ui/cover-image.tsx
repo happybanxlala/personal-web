@@ -1,5 +1,5 @@
 import { ASSETS_PHOTO_NOT_FOUND } from "@/lib/constants";
-import cn from "classnames";
+import clsx from "clsx";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -15,7 +15,7 @@ const CoverImage = ({ title, src, url }: Props) => {
       src={src ?? ASSETS_PHOTO_NOT_FOUND}
       alt={`Cover Image for ${title}`}
       className={
-        cn(
+        clsx(
           "shadow-sm w-full",
           { "hover:shadow-lg transition-shadow duration-200": url }
         )
