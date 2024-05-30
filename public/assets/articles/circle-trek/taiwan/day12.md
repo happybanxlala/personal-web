@@ -13,7 +13,7 @@ attributes:
 - {key: 專輯, value: 慢靈魂}
 description: 
 meta_description: 
-topic_id: 1
+tags: [徒步環島, 台灣]
 created_date: 2019-07-16
 modified_date: 2023-05-18
 slug: day12

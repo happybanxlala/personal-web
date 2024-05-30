@@ -19,7 +19,6 @@ export const Article = defineDocumentType(() => ({
         coverImg: { type: 'string' },
         description: { type: 'string', default: '-- To be written --' },
         meta_description: { type: 'string', default: '' },
-        topic_id: { type: 'number', required: true },
         created_date: { type: 'date', required: true },
         modified_date: { type: 'date' },
         slug: { type: 'string', required: true },

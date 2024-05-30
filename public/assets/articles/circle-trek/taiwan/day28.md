@@ -12,7 +12,7 @@ attributes:
 - {key: 天氣, value: 快晴}
 description: 
 meta_description: 
-topic_id: 1
+tags: [徒步環島, 台灣]
 created_date: 2019-10-21
 modified_date: null
 slug: day28

@@ -13,7 +13,7 @@ attributes:
 - {key: 專輯, value: 星之所向, 巴斯特耳朵}
 description: 
 meta_description: 
-topic_id: 1
+tags: [徒步環島, 台灣]
 created_date: 2019-07-28
 modified_date: null
 slug: day23

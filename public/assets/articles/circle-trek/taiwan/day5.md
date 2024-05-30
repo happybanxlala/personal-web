@@ -13,7 +13,7 @@ attributes:
 - {key: 專輯, value: 不被瞭解的怪人}
 description: 
 meta_description: 
-topic_id: 1
+tags: [徒步環島, 台灣]
 created_date: 2019-07-09
 modified_date: null
 slug: day5

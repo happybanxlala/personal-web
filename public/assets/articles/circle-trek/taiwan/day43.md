@@ -12,7 +12,7 @@ attributes:
 - {key: 天氣, value: 晴天風大}
 description: 
 meta_description: 
-topic_id: 1
+tags: [徒步環島, 台灣]
 created_date: 2019-11-10
 modified_date: null
 slug: day43
