@@ -17,10 +17,8 @@ export default function RootLayout({children,}: Readonly<{children: React.ReactN
     <html lang="en">
       <body className={inter.className}>
         <Providers>
-          <MainContainer>
-            <Header />
-            {children}
-          </MainContainer>
+          <Header />
+          <MainContainer>{children}</MainContainer>
         </Providers>
       </body>
     </html>

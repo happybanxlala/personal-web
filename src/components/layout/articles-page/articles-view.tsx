@@ -1,13 +1,13 @@
-import { ARTICLES_VIEW_TITLE } from "@/lib/constants";
-import { getArticlesByTopic } from "@/lib/articleApi";
+import { ARTICLES_VIEW_TITLE, TAGS_TREK_TW } from "@/lib/constants";
 import ArticlePreview from "./article-preview";
+import { getArticles } from "@/lib/articleApi";
 
 type Props = {
   topic_id: number;
 };
 
 export function ArticlesView({topic_id}: Props) {
-  const articles = getArticlesByTopic(topic_id);
+  const articles = getArticles(TAGS_TREK_TW);
   
   return (
     <section>
@@ -31,3 +31,7 @@ export function ArticlesView({topic_id}: Props) {
     </section>
   );
 }
+function getArticlesByTags(TAGS_TREK_TW: string[]) {
+  throw new Error("Function not implemented.");
+}
+

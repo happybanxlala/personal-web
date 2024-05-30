@@ -3,5 +3,11 @@ type Props = {
 };
 
 export default function MainContainer({ children }: Props) {
-    return <div className="container mx-auto px-5">{children}</div>;
+    return (
+        <div className="bg-gradient-to-b from-white from-5% via-sky-200 via-30% to-emerald-200 to-90% bg-opacity-50">
+            <div className="container mx-auto px-5 py-5">
+                {children}
+            </div>
+        </div>
+    );
 };
