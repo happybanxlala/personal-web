@@ -1,8 +1,8 @@
-import { TrekTaiwanBlogContext } from "@/app/circle-trek/taiwan2/page";
-import { useContext, useEffect, useState } from "react";
+import { useContext, useEffect } from "react";
 import { getAttrValue } from "@/lib/articleApi";
 import Image from "next/image";
 import { ASSETS_PHOTO_NOT_FOUND } from "@/lib/constants";
+import { TrekTaiwanBlogContext } from "@/lib/context";
 
 export default function TrekBlogView() {
   const { blog } = useContext(TrekTaiwanBlogContext);
@@ -10,6 +10,7 @@ export default function TrekBlogView() {
   useEffect(() => { }, [blog]);
 
   return (
+    blog &&
     <article className="p-5 bg-gray-100">
       <div className="flex">
         <div className="prose">
@@ -21,7 +22,7 @@ export default function TrekBlogView() {
               blog.attributes.map(i => {
                 if (i.key != '出發日期')
                   return <li key={i.key}>
-                    <span className="font-b">{i.key}:  </span>:
+                    <span className="font-b">{i.key}:  </span>
                     {i.value}
                   </li>
               })
