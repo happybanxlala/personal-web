@@ -3,9 +3,8 @@ import { useContext, useEffect, useState } from "react";
 import { getAttrValue } from "@/lib/articleApi";
 import Image from "next/image";
 import { ASSETS_PHOTO_NOT_FOUND } from "@/lib/constants";
-import clsx from "clsx";
 
-export default function TrekArticleView() {
+export default function TrekBlogView() {
   const { blog } = useContext(TrekTaiwanBlogContext);
 
   useEffect(() => { }, [blog]);

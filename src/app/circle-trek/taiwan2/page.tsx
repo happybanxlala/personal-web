@@ -1,7 +1,8 @@
 'use client'
 
-import ArticlesAside from "@/components/layout/articles-aside";
-import TrekArticleView from "@/components/layout/trek-article-view";
+
+import BlogsNav from "@/components/layout/blogs-nav";
+import TrekBlogView from "@/components/layout/trek-blog-view";
 import TrekTaiwanMap from "@/components/layout/trek-taiwan-page/trek-taiwan-map";
 import { getArticlesFirst } from "@/lib/articleApi";
 import { TAGS_TREK_TW } from "@/lib/constants";
@@ -21,10 +22,10 @@ export default function Taiwan() {
   return (
     <TrekTaiwanBlogContext.Provider value={{ blog, setBlog }}>
       <main>
-        <div>
-          <TrekArticleView/>
+        <div className="flex gap-10">
+          <TrekBlogView/>
           <TrekTaiwanMap/>
-          <ArticlesAside/>
+          <BlogsNav tags={TAGS_TREK_TW}/>
         </div>
       </main>
     </TrekTaiwanBlogContext.Provider>
