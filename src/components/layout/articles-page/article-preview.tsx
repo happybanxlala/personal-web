@@ -9,13 +9,11 @@ type Props = {
   date: string;
   excerpt: string;
   author?: string;
-  topic_id: number;
   slug: string;
 };
 
 export default function ArticlePreview({
   title,
-  topic_id,
   coverImage,
   date,
   author,
@@ -24,7 +22,7 @@ export default function ArticlePreview({
 }: Props) {
 
   const user = getUser(author); //avatar
-  const url = (topic_id == 1 ? 'taiwan/' : 'articles/') + slug; // HARD
+  const url = 'taiwan/' + slug; // HARD
 
   return (
     <div>

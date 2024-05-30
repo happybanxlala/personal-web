@@ -19,7 +19,6 @@ export function ArticlesView({topic_id}: Props) {
           <ArticlePreview
             key={article.id}
             title={article.title}
-            topic_id={article.topic_id}
             coverImage={article.coverImg}
             date={article.modified_date ?? article.created_date}
             author={article.author}
@@ -31,7 +30,3 @@ export function ArticlesView({topic_id}: Props) {
     </section>
   );
 }
-function getArticlesByTags(TAGS_TREK_TW: string[]) {
-  throw new Error("Function not implemented.");
-}
-
