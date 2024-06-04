@@ -15,6 +15,7 @@ meta_description:
 tags: [徒步環島, 台灣]
 created_date: 2019-11-04
 modified_date: null
+order_index: 42
 slug: day42
 ---
 
