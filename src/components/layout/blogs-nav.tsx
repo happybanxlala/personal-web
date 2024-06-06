@@ -17,8 +17,8 @@ export default function BlogsNav({ tags }: Props) {
     const click = (target: Article) => {
         setBlog(target);
     }
-
-    return <nav className="p-2 rounded-lg bg-gray-50">
+    
+    return <nav className="flex-none z-20 w-[16rem] max-h-[87vh] overflow-y-auto">
         {
             blogs.length != 0 &&
                 blogs.map(i => {

@@ -14,7 +14,7 @@ export function ArticlesView({topic_id}: Props) {
       <h2 className="mb-8 text-5xl md:text-7xl font-bold tracking-tighter leading-tight">
         {ARTICLES_VIEW_TITLE}
       </h2>
-      <div className="grid grid-cols-1 md:grid-cols-2 md:gap-x-16 lg:gap-x-32 gap-y-20 md:gap-y-32 mb-32">
+      <div className=" max-h-screen overflow-auto px-5 grid grid-cols-1 md:grid-cols-2 md:gap-x-16 lg:gap-x-32 gap-y-20 md:gap-y-32 mb-32">
         {articles.map((article) => (
           <ArticlePreview
             key={article.id}

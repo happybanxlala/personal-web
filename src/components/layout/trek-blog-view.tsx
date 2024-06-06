@@ -11,22 +11,19 @@ export default function TrekBlogView() {
 
   return (
     blog &&
-    <article className="p-5 bg-gray-100">
-      <div className="flex">
+    <article className="flex-initial p-5 w-[40rem] max-h-[87vh]">
+      <div className="flex h-[34vh]">
         <div className="prose">
-
           <h1>{blog.title}</h1>
           <p>出發日期:  {getAttrValue(blog, '出發日期')}</p>
           <ul className="grid grid-cols-2">
-            {
-              blog.attributes.map(i => {
-                if (i.key != '出發日期')
-                  return <li key={i.key}>
-                    <span className="font-b">{i.key}:  </span>
-                    {i.value}
-                  </li>
-              })
-            }
+            {blog.attributes.map(i => {
+              if (i.key != '出發日期')
+                return <li key={i.key}>
+                  <span className="font-b">{i.key}:  </span>
+                  {i.value}
+                </li>
+            })}
           </ul>
         </div>
         <div className="p-5">
@@ -38,13 +35,13 @@ export default function TrekBlogView() {
             height={100}
           />
         </div>
-
       </div>
-      <section className="p-5 bg-gray-200">
+
+      <section className="p-5 h-[50vh] overflow-y-auto">
         <div className="prose"
-          dangerouslySetInnerHTML={{ __html: blog.content.html }}
-        />
+          dangerouslySetInnerHTML={{ __html: blog.content.html }}/>
       </section>
+
     </article>
   );
 }
