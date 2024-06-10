@@ -12,15 +12,15 @@ export const metadata: Metadata = {
   description: "Personal webseit",
 };
 
-export default function RootLayout({children,}: Readonly<{children: React.ReactNode;}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode; }>) {
   return (
     <html lang="en">
       <body className={inter.className}>
         <Providers>
-          <Header/>
+          <Header />
           <MainContainer>
             {children}
-            </MainContainer>
+          </MainContainer>
         </Providers>
       </body>
     </html>

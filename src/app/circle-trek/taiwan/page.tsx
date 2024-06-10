@@ -1,21 +1,50 @@
 'use client'
 
-import BlogsNav from "@/components/layout/blogs-nav";
-import TrekBlogView from "@/components/layout/trek-blog-view";
-import TrekTaiwanMapSvg from "@/components/layout/trek-taiwan-page/trek-taiwan-map-svg";
-import { getArticlesFirst } from "@/lib/articleApi";
-import { TAGS_TREK_TW } from "@/lib/constants";
-import { TrekTaiwanBlogContext } from "@/lib/context";
-import { useState } from "react";
+import TrekTwAlbum from "@/components/layout/trek/taiwan/trek-tw-album";
+import TrekTwBlogs from "@/components/layout/trek/taiwan/trek-tw-blogs";
+import TrekTwDaily from "@/components/layout/trek/taiwan/trek-tw-daily";
+import TrekTwPretrip from "@/components/layout/trek/taiwan/trek-tw-pretrip";
+import TrekTwProjects from "@/components/layout/trek/taiwan/trek-tw-projects";
+import clsx from "clsx";
+import { useEffect, useState } from "react";
+
+
+const trekTWTabs = [
+  { title: 'Daily', panel: <TrekTwDaily /> },
+  { title: 'Album', panel: <TrekTwAlbum /> },
+  { title: 'Pre-Trip', panel: <TrekTwPretrip /> },
+  { title: 'Project', panel: <TrekTwProjects /> },
+  { title: 'Blogs', panel: <TrekTwBlogs /> }
+]
+
 
 export default function Taiwan() {
-  const [blog, setBlog] = useState(getArticlesFirst(TAGS_TREK_TW));
+  const [activeTab, setActiveTab] = useState(trekTWTabs[0].title);
+
+  useEffect(() => { }, [activeTab]);
 
   return (
-    <TrekTaiwanBlogContext.Provider value={{ blog, setBlog }}>
-      <main>
-      </main>
-    </TrekTaiwanBlogContext.Provider>
+    <div>
+      <div className="flex">
+        {trekTWTabs.map(({ title }) => (
+            <button key={title}
+              className={clsx(
+                'mx-1 px-1 py-2 w-28 justify-center rounded-full',
+                (title === activeTab) ? 'bg-blue-600 text-white' : 'text-blue-600 border-blue-600 border-2'
+              )}
+              onClick={() => (setActiveTab(title))}>
+              {title}
+            </button>
+        ))}
+      </div>
 
-  );
+
+      {/* TODO */}
+      <div>
+        {trekTWTabs.find(({ title }) => title === activeTab)?.panel}
+      </div>
+
+
+    </div>
+  )
 }

@@ -22,8 +22,8 @@ export default function Header() {
       <div>
         <Link href="/">
           <div className="flex items-center justify-between">
-            <div className="mr-3">
-              <Image src={ASSETS_META_LOGO} alt={"logo"} width={100} height={100} />
+            <div className="mx-5">
+              <Image src={ASSETS_META_LOGO} alt={"logo"} width={60} height={60} />
             </div>
             <div className="hidden h-6 text-2xl font-semibold sm:block">
               {getTitle()}
