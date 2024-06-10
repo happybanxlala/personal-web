@@ -1,9 +1,9 @@
 import React from 'react'
 
-export default function TrekTwPretrip() {
+export default function TrekTwAlbum() {
   return (
     <div>
-      
+      album
     </div>
   )
 }

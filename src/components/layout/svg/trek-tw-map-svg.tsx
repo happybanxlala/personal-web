@@ -3,7 +3,7 @@ import { TrekTaiwanBlogContext } from "@/lib/context";
 import SvgPath from "@/types/svg-tag";
 import { useContext, useEffect } from "react";
 
-export default function TrekTaiwanMapSvg() {
+export default function TrekTwMapSvg() {
     const { blog, setBlog } = useContext(TrekTaiwanBlogContext);
 
     const checkPointClick = (slug: string) => {

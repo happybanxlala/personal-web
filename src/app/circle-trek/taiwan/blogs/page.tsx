@@ -1,9 +1,9 @@
 import React from 'react'
 
-export default function TrekTwAlbum() {
+export default function TrekTwBlogs() {
   return (
     <div>
-      
+      blogs
     </div>
   )
 }
