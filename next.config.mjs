@@ -4,13 +4,7 @@ import { withContentlayer } from 'next-contentlayer';
 const nextConfig = {
     reactStrictMode: true,
     swcMinify: true,
-    redirects: () => [
-        {
-            source: '/circle-trek/taiwan/daily',
-            destination: '/circle-trek/taiwan',
-            permanent: true,
-        },
-    ]
+    redirects: () => []
 };
 
 export default withContentlayer(nextConfig);

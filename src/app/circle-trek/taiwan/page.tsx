@@ -13,7 +13,7 @@ export default function TrekTwDaily() {
   useEffect(() => { }, [blog]);
 
   return (
-    blog && <div className="flex items-start">
+    <div className="flex">
       <div className="w-2/3">
         {/* TODO: Parallel Router for Image */}
         <div className="p-5">

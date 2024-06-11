@@ -3,9 +3,9 @@
 import { getArticlesFirst } from '@/lib/articleApi';
 import { TAGS_TREK_TW } from '@/lib/constants';
 import { TrekTaiwanBlogContext } from '@/lib/context';
+import clsx from 'clsx';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
-import clsx from 'clsx';
 
 const trekTWTabs = [
   'Daily',
@@ -43,11 +43,11 @@ export default function TrekTwLayout({ children }: Readonly<{ children: React.Re
   useEffect(() => { }, [activeTab]);
 
   return (
-    <TrekTaiwanBlogContext.Provider value={{ blog, setBlog }}>
-      <div>
-        <TabList/>
-        {children}
-      </div>
-    </TrekTaiwanBlogContext.Provider>
+      <TrekTaiwanBlogContext.Provider value={{ blog, setBlog }}>
+        <div>
+          <TabList />
+          {children}
+        </div>
+      </TrekTaiwanBlogContext.Provider>
   );
 }
