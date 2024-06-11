@@ -1,4 +1,4 @@
-class SvgPath {
+export default class SvgPath {
     key: string;
     x1: number;
     y1: number;
@@ -11,5 +11,3 @@ class SvgPath {
         this.isOrigin = this.x1 == this.x2 && this.y1 == this.y2;
     }
 }
-
-export default SvgPath;

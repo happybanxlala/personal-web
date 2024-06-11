@@ -1,24 +1,25 @@
 'use client';
 
 import { TrekTaiwanBlogContext } from '@/lib/context';
-import { useContext, useEffect } from 'react'
-import { getArticles } from '@/lib/articleApi';
-import { TAGS_TREK_TW } from '@/lib/constants';
+import { useContext, useEffect, useMemo } from 'react'
 import { useRouter } from "next/navigation";
-
+import { Journal } from '@/types/journal';
+import { TAGS_TREK_TW } from '@/lib/constants';
 
 type Params = {
   params: { slug: string;};
 };
 
 export default function TrekTwDailySlug({ params }: Params) {
-  const { blog, setBlog } = useContext(TrekTaiwanBlogContext);
+  const { page, setPage } = useContext(TrekTaiwanBlogContext);
+  const journal = useMemo(() => new Journal(TAGS_TREK_TW), []);
+
   const router = useRouter();
 
   useEffect(() => {
-    const article = getArticles(TAGS_TREK_TW).find(article => article.slug === params.slug);
-    if (article)
-      setBlog(article);
+    const newPage = journal.findIndexBySlug(params.slug);
+    if (newPage >= 0)
+      setPage(newPage);
     else
       router.push('/circle-trek/taiwan');
 
@@ -26,7 +27,7 @@ export default function TrekTwDailySlug({ params }: Params) {
 
   useEffect(() => {
     router.push('/circle-trek/taiwan');
-  }, [blog]);
+  }, [page]);
 
   return null;
 }
