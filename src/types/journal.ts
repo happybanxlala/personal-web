@@ -1,46 +1,40 @@
-import { allArticles } from "contentlayer/generated";
-import { MyArticle } from "./MyArticle";
+import { Article, allArticles } from "contentlayer/generated";
 
 export class Journal{
-    public articles: MyArticle[];
-    public length: number;
-    public tags: string[];
+    articles: Article[];
+    count: number;
+    tags: string[];
 
-    public static fullArticles: MyArticle[] = [];
-
-    public constructor(tags: string[] = []) {
+    constructor(tags: string[] = []) {
         this.articles = Journal.getArticles(tags) || [];
-        this.length = this.articles.length;
+        this.count = this.articles.length;
         this.tags = tags;
     }
 
-    public get = (index: number) => this.articles[index];
-    public first = () => this.articles[0];
-    public last = () => this.articles[this.length - 1];
-    public findIndexBySlug = (slug: string) => this.articles.findIndex((article) => article.slug === slug);
+    get = (index: number) => this.articles[index];
+    first = () => this.articles[0];
+    last = () => this.articles[this.count - 1];
+    findIndexBySlug = (slug: string) => this.articles.findIndex((article) => article.slug === slug);
 
-    public static getArticles(tags: string[], sortInfunc?: (a: MyArticle, b: MyArticle) => number): MyArticle[] {
-        if(this.fullArticles.length === 0) 
-            this.fullArticles = allArticles.map(i => new MyArticle(i));
-
+    static getArticles(tags: string[], sortInfunc?: (a: Article, b: Article) => number): Article[] {
         if (tags.length === 0)
-            return this.fullArticles;
+            return allArticles;
 
-        const articles = this.fullArticles.filter((article) => tags.every((tag) => article.tags.includes(tag)))
+        const articles = allArticles.filter((article) => tags.every((tag) => article.tags.includes(tag)))
             .sort(sortInfunc || this.defaultSortInfunc);
 
         return articles;
     }
 
-    public static getFullJournal() {
+    static getFullJournal() {
         return new Journal([]);
     }
 
-    public static getArticleBySlug(slug: string): MyArticle | undefined {
-        return this.fullArticles.find((article) => article.slug === slug) as MyArticle; 
+    static getArticleBySlug(slug: string): Article | undefined {
+        return allArticles.find((article) => article.slug === slug); 
     }
 
-    private static defaultSortInfunc(a: MyArticle, b: MyArticle): number {
+    private static defaultSortInfunc(a: Article, b: Article): number {
         if (a.order_index && b.order_index)
             return a.order_index - b.order_index;
 
