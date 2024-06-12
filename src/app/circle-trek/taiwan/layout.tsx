@@ -1,6 +1,6 @@
 'use client';
 
-import { TrekTaiwanBlogContext } from '@/lib/context';
+import { TrekTwArticleProvider } from '@/lib/hooks/TrekTwArticleHook';
 import clsx from 'clsx';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
@@ -14,7 +14,6 @@ const trekTWTabs = [
 ]
 
 export default function TrekTwLayout({ children }: Readonly<{ children: React.ReactNode; }>) {
-  const [page, setPage] = useState(0); //start from 0
   const [activeTab, setActiveTab] = useState(trekTWTabs[0]);
   const router = useRouter();
 
@@ -41,11 +40,11 @@ export default function TrekTwLayout({ children }: Readonly<{ children: React.Re
   useEffect(() => { }, [activeTab]);
 
   return (
-      <TrekTaiwanBlogContext.Provider value={{ page, setPage }}>
-        <div>
+      <TrekTwArticleProvider>
+        <div className="w-full">
           <TabList />
           {children}
         </div>
-      </TrekTaiwanBlogContext.Provider>
+      </TrekTwArticleProvider>
   );
 }

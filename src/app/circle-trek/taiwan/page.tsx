@@ -1,34 +1,31 @@
 'use client';
 
 import Image from "next/image";
-import { TrekTaiwanBlogContext } from '@/lib/context';
 import { useContext, useEffect, useMemo } from 'react'
 import { ASSETS_PHOTO_NOT_FOUND, TAGS_TREK_TW } from '@/lib/constants';
-import { ArticleList } from "@/types/ArticleList";
+import ArticleList from "@/types/ArticleList";
 import ArticleHelper from "@/lib/ArticleHelper";
+import { useTrekTwArticle } from "@/lib/hooks/TrekTwArticleHook";
 
 export default function TrekTwDaily() {
-  const { page, setPage } = useContext(TrekTaiwanBlogContext);
-
-  const articles = useMemo(() => new ArticleList(TAGS_TREK_TW), []);
-  const article = articles.get(page);
+  const { article, index, setIndex, articles} = useTrekTwArticle();
   const { title, attributes, coverImg, content } = article;
 
   const handlePageChange = (action: string) => {
     const newPage = {
-      next: page + 1,
-      prev: page - 1,
+      next: index + 1,
+      prev: index - 1,
       first: 0,
       last: articles.count - 1,
     }[action]; //dict
 
     if (newPage != undefined && articles.get(newPage))
-      setPage(newPage);
+      setIndex(newPage);
     else if (articles.get(+action + 1))
-      setPage(+action + 1);
+      setIndex(+action + 1);
   };
 
-  useEffect(() => { }, [page]);
+  useEffect(() => { }, [article]);
 
   return (
     <main>
@@ -37,7 +34,7 @@ export default function TrekTwDaily() {
         <p>Demo: </p>
         <button className="px-2 w-15 border-2 rounded-md" onClick={() => handlePageChange('first')}>First</button>
         <button className="px-2 w-15 border-2 rounded-md" onClick={() => handlePageChange('prev')}>Prev</button>
-        <input className="px-2 w-15 border-2 rounded-md" type="number" value={page + 1} onChange={(e) => handlePageChange(e.target.value)} />
+        <input className="px-2 w-15 border-2 rounded-md" type="number" value={index + 1} onChange={(e) => handlePageChange(e.target.value)} />
         <button className="px-2 w-15 border-2 rounded-md" onClick={() => handlePageChange('next')}>Next</button>
         <button className="px-2 w-15 border-2 rounded-md" onClick={() => handlePageChange('last')}>Last</button>
       </div>

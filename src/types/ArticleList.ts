@@ -1,43 +1,47 @@
 import { Article, allArticles } from "contentlayer/generated";
 
-export class ArticleList{
-    articles: Article[];
-    count: number;
-    tags: string[];
+export default class ArticleList {
+  articles: Article[];
+  count: number;
+  tags: string[];
 
-    constructor(tags: string[] = []) {
-        this.articles = ArticleList.getArticles(tags) || [];
-        this.count = this.articles.length;
-        this.tags = tags;
-    }
+  constructor(tags: string[] = []) {
+    this.articles = ArticleList.getArticles(tags) || [];
+    this.count = this.articles.length;
+    this.tags = tags;
+  }
 
-    get = (index: number) => this.articles[index];
-    first = () => this.articles[0];
-    last = () => this.articles[this.count - 1];
-    findIndexBySlug = (slug: string) => this.articles.findIndex((article) => article.slug === slug);
+  get = (index: number) => this.articles[index];
+  first = () => this.articles[0];
+  last = () => this.articles[this.count - 1];
 
-    static getArticles(tags: string[], sortInfunc?: (a: Article, b: Article) => number): Article[] {
-        if (tags.length === 0)
-            return allArticles;
+  findBySlug(slug: string) {
+    return this.articles.find((article) => article.slug === slug);
+  }
 
-        const articles = allArticles.filter((article) => tags.every((tag) => article.tags.includes(tag)))
-            .sort(sortInfunc || this.defaultSortInfunc);
+  findIndexBySlug(slug: string) {
+    return this.articles.findIndex((article) => article.slug === slug);
+  }
 
-        return articles;
-    }
 
-    static getArticleBySlug(slug: string): Article | undefined {
-        return allArticles.find((article) => article.slug === slug); 
-    }
+  static getArticles(
+    tags: string[],
+    sortInfunc?: (a: Article, b: Article) => number
+  ): Article[] {
+    if (tags.length === 0) return allArticles;
 
-    private static defaultSortInfunc(a: Article, b: Article): number {
-        if (a.order_index && b.order_index)
-            return a.order_index - b.order_index;
+    const articles = allArticles
+      .filter((article) => tags.every((tag) => article.tags.includes(tag)))
+      .sort(sortInfunc || this.defaultSortInfunc);
 
-        if (a.order_index)
-            return 1;
+    return articles;
+  }
 
-        return a.created_date > b.created_date ? 1 : -1;
-    }
+  private static defaultSortInfunc(a: Article, b: Article): number {
+    if (a.order_index && b.order_index) return a.order_index - b.order_index;
+
+    if (a.order_index) return 1;
+
+    return a.created_date > b.created_date ? 1 : -1;
+  }
 }
-
