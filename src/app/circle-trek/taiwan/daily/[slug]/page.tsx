@@ -3,7 +3,7 @@
 import { TrekTaiwanBlogContext } from '@/lib/context';
 import { useContext, useEffect, useMemo } from 'react'
 import { useRouter } from "next/navigation";
-import { Journal } from '@/types/journal';
+import { ArticleList } from '@/types/ArticleList';
 import { TAGS_TREK_TW } from '@/lib/constants';
 
 type Params = {

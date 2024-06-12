@@ -4,14 +4,14 @@ import Image from "next/image";
 import { TrekTaiwanBlogContext } from '@/lib/context';
 import { useContext, useEffect, useMemo } from 'react'
 import { ASSETS_PHOTO_NOT_FOUND, TAGS_TREK_TW } from '@/lib/constants';
-import { Journal } from "@/types/journal";
+import { ArticleList } from "@/types/ArticleList";
 import ArticleHelper from "@/lib/ArticleHelper";
 
 export default function TrekTwDaily() {
   const { page, setPage } = useContext(TrekTaiwanBlogContext);
 
-  const journal = useMemo(() => new Journal(TAGS_TREK_TW), []);
-  const article = journal.get(page);
+  const articles = useMemo(() => new ArticleList(TAGS_TREK_TW), []);
+  const article = articles.get(page);
   const { title, attributes, coverImg, content } = article;
 
   const handlePageChange = (action: string) => {
@@ -19,12 +19,12 @@ export default function TrekTwDaily() {
       next: page + 1,
       prev: page - 1,
       first: 0,
-      last: journal.count - 1,
+      last: articles.count - 1,
     }[action]; //dict
 
-    if (newPage != undefined && journal.get(newPage))
+    if (newPage != undefined && articles.get(newPage))
       setPage(newPage);
-    else if (journal.get(+action + 1))
+    else if (articles.get(+action + 1))
       setPage(+action + 1);
   };
 

@@ -1,12 +1,12 @@
 import { Article, allArticles } from "contentlayer/generated";
 
-export class Journal{
+export class ArticleList{
     articles: Article[];
     count: number;
     tags: string[];
 
     constructor(tags: string[] = []) {
-        this.articles = Journal.getArticles(tags) || [];
+        this.articles = ArticleList.getArticles(tags) || [];
         this.count = this.articles.length;
         this.tags = tags;
     }
@@ -24,10 +24,6 @@ export class Journal{
             .sort(sortInfunc || this.defaultSortInfunc);
 
         return articles;
-    }
-
-    static getFullJournal() {
-        return new Journal([]);
     }
 
     static getArticleBySlug(slug: string): Article | undefined {
