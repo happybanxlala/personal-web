@@ -12,12 +12,12 @@ type Params = {
 
 export default function TrekTwDailySlug({ params }: Params) {
   const { page, setPage } = useContext(TrekTaiwanBlogContext);
-  const journal = useMemo(() => new Journal(TAGS_TREK_TW), []);
+  const articles = useMemo(() => new ArticleList(TAGS_TREK_TW), []);
 
   const router = useRouter();
 
   useEffect(() => {
-    const newPage = journal.findIndexBySlug(params.slug);
+    const newPage = articles.findIndexBySlug(params.slug);
     if (newPage >= 0)
       setPage(newPage);
     else
