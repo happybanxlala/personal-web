@@ -10,14 +10,7 @@ import ArticleHelper from "@/lib/ArticleHelper";
 export default function TrekTwDaily() {
   const { article } = useTrekTwArticle();
   const { title, attributes, coverImg, content } = article;
-  const { departureDay } = useMemo(() => {
-    console.log('useMemo');
-    return {
-      departureDay: formatDate(ArticleHelper.getAttrValue(article, '出發日期')),
-    }
-  }, [article]);
-
-  useEffect(() => {console.log('useEffect'); }, [article]);
+  const departureDay = formatDate(ArticleHelper.getAttrValue(article, '出發日期'));
 
   return (
     <main className="px-10">

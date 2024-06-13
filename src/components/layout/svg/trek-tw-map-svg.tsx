@@ -1,20 +1,20 @@
-import { getArticleBySlug } from "@/lib/articleApi";
-import { TrekTaiwanBlogContext } from "@/lib/context";
-import SvgPath from "@/types/svg-tag";
-import { useContext, useEffect } from "react";
+import { useTrekTwArticle } from "@/lib/hooks/TrekTwArticleHook";
+import SvgPath from "@/types/SvgPath";
+import { useEffect } from "react";
 
 export default function TrekTwMapSvg() {
-    const { blog, setBlog } = useContext(TrekTaiwanBlogContext);
+    const { article, setIndex, articles } = useTrekTwArticle();
+    const { order_index } = article;
 
     const checkPointClick = (slug: string) => {
-        let newTarget = getArticleBySlug(slug);
-        if (newTarget)
-            setBlog(newTarget);
+        const index = articles.findIndexBySlug(slug);
+        if (index)
+            setIndex(index);
     }
 
     const featuresPathClass = "hover:z-50 hover:stroke-yellow-400 hover:stroke-2 hover:fill-blue-300"
 
-    useEffect(() => { }, [blog]);
+    useEffect(() => { }, [article]);
 
     return (
         <svg className="w-full h-full"
@@ -66,9 +66,9 @@ export default function TrekTwMapSvg() {
 
             <g key="path" className="stroke-yellow-900 stroke-linecap-round stroke-linejoin-round stroke-wkeyth-2">
                 {trekPath.map((p, i) => {
-                    if (!p.isOrigin && blog.order_index) {
+                    if (!p.isOrigin && order_index) {
                         const day = i + 1;
-                        return <line className={day <= blog.order_index ? "" : "hidden"}
+                        return <line className={day <= order_index ? "" : "hidden"}
                             key={p.key} x1={p.x1} y1={p.y1} x2={p.x2} y2={p.y2} />;
                     }
                 })}
@@ -77,7 +77,7 @@ export default function TrekTwMapSvg() {
             <g key='ckp' className="fill-gray-200">
                 {trekPath.map((p, i) => {
                     if (!p.isOrigin) {
-                        const targetClass = (...days: number[]) => blog.order_index && days.includes(blog.order_index) ?
+                        const targetClass = (...days: number[]) => order_index && days.includes(order_index) ?
                             "fill-orange-500" : "hover:fill-yellow-400";
 
                         const day = i + 1;
