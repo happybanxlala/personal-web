@@ -1,12 +1,12 @@
+/* eslint-disable react-hooks/exhaustive-deps */
 import ArticleList from "@/types/ArticleList";
 import { TAGS_TREK_TW } from "../constants";
-import { Article } from "contentlayer/generated";
+import { Article, allArticles } from "contentlayer/generated";
 import { Dispatch, SetStateAction, createContext, useContext, useEffect, useMemo, useState } from "react";
 
 const TrekTwArticleContext = createContext(
   {} as {
     article: Article,
-    setArticle: Dispatch<SetStateAction<Article>>,
     index: number,
     setIndex: Dispatch<SetStateAction<number>>,
     articles: ArticleList
@@ -14,20 +14,12 @@ const TrekTwArticleContext = createContext(
 );
 
 export const TrekTwArticleProvider = ({ children }: { children: React.ReactNode}) => {
-  const articles = useMemo(() => new ArticleList(TAGS_TREK_TW), []);
-  const [article, setArticle] = useState(articles.first());
+  const articles = useMemo(() => new ArticleList(TAGS_TREK_TW), [allArticles]);
   const [index, setIndex] = useState(0);
-
-  useEffect(() => {
-    setArticle(articles.get(index));
-  }, [articles, index]);
-
-  useEffect(() => {
-    setIndex(articles.findIndexBySlug(article.slug));
-  }, [article]);
+  const article = useMemo(() => articles.get(index), [index]);
 
   return (
-    <TrekTwArticleContext.Provider value={{ article, setArticle, index, setIndex, articles }}>
+    <TrekTwArticleContext.Provider value={{ article, index, setIndex, articles }}>
       {children}
     </TrekTwArticleContext.Provider>
   );

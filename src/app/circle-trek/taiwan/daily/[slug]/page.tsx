@@ -1,31 +1,28 @@
+/* eslint-disable react-hooks/exhaustive-deps */
 'use client';
 
 import { useEffect, useMemo } from 'react'
 import { useRouter } from "next/navigation";
-import { TAGS_TREK_TW } from '@/lib/constants';
 import { useTrekTwArticle } from '@/lib/hooks/TrekTwArticleHook';
 
 type Params = {
   params: { slug: string;};
 };
 
+// FIXME: router push to redirect to the same page is bad practice
 export default function TrekTwDailySlug({ params }: Params) {
-  const { article, setArticle, index, articles} = useTrekTwArticle();
+  const { setIndex, articles} = useTrekTwArticle();
 
   const router = useRouter();
-
   useEffect(() => {
-    const article = articles.findBySlug(params.slug);
-    if (article)
-      setArticle(article);
-    else
-      router.push('/circle-trek/taiwan');
+    const index = articles.findIndexBySlug(params.slug);
+
+    if (index >= 0)
+      setIndex(index);
+    
+    router.push('/circle-trek/taiwan');
 
   }, []);
-
-  useEffect(() => {
-    router.push('/circle-trek/taiwan');
-  }, [article]);
 
   return null;
 }

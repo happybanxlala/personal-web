@@ -91,17 +91,14 @@ const DemoButton = () => {
   const { index, setIndex, articles } = useTrekTwArticle();
 
   const handlePageChange = (action: string) => {
-    const newPage = {
+    const newIndex = {
       next: index + 1,
       prev: index - 1,
       first: 0,
       last: articles.count - 1,
-    }[action]; //dict
+    }[action] ?? (+action - 1); //dict
 
-    if (newPage != undefined && articles.get(newPage))
-      setIndex(newPage);
-    else if (articles.get(+action + 1))
-      setIndex(+action + 1);
+    setIndex(newIndex);
   };
 
   const inputCss = "px-2 w-15 border-2 rounded-md hover:border-gray-400"
