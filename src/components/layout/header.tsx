@@ -18,14 +18,14 @@ export default function Header() {
   };
 
   return (
-    <header className="flex items-center justify-between py-10">
+    <header className="flex px-40 py-3 mb-1 items-center justify-between shadow">
       <div>
         <Link href="/">
           <div className="flex items-center justify-between">
-            <div className="mx-5 w-[60px] h-[60px] relative">
+            <div className="mx-5 w-[50px] h-[50px] relative">
               <Image src={ASSETS_META_LOGO} alt={"logo"} fill className="object-contain"/>
             </div>
-            <div className="hidden h-6 text-2xl font-semibold sm:block">
+            <div className="hidden h-6 text-xl font-semibold sm:block">
               {getTitle()}
             </div>
           </div>
@@ -33,8 +33,8 @@ export default function Header() {
       </div>
       <div className="flex items-center space-x-4 leading-5 sm:space-x-6">
         {headerNavLinks
-          .filter((link) => link.href !== "/")
-          .map((link) => (
+          .filter( link => link.href !== "/")
+          .map( link => (
             <Link
               key={link.title}
               href={link.href}

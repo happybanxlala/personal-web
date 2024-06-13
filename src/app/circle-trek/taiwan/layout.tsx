@@ -23,12 +23,12 @@ export default function TrekTwLayout({ children }: Readonly<{ children: React.Re
   };
 
   const TabList = () => (
-    <div className="flex">
+    <div className="flex justify-center">
       {trekTWTabs.map(title => (
         <button key={title}
           className={clsx(
-            'mx-1 px-1 py-2 w-28 justify-center rounded-full',
-            (title === activeTab) ? 'bg-blue-600 text-white' : 'text-blue-600 border-blue-600 border-2'
+            'mx-1 px-1 py-2 w-28 rounded-full',
+            (title === activeTab) ? 'bg-blue-600 text-white' : 'text-blue-600 border-blue-600 border-2 hover:bg-blue-400 hover:text-white'
           )}
           onClick={() => title === activeTab || handleTabClick(title)}>
           {title}
@@ -41,8 +41,9 @@ export default function TrekTwLayout({ children }: Readonly<{ children: React.Re
 
   return (
       <TrekTwArticleProvider>
-        <div className="w-full">
+        <div className="w-full ">
           <TabList />
+          <hr className='my-5 w-1/6 mx-auto'/>
           {children}
         </div>
       </TrekTwArticleProvider>
