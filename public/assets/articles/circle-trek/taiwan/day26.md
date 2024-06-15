@@ -1,15 +1,17 @@
 ---
 id: 26
 title: Day26 大武－旭海
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-10-18}
-- {key: 起點, value: 大武車站}
-- {key: 終點, value: 旭海大學堂}
+- {key: 出發日期, date: 2019-10-18, icon: calendar}
+- {key: 出發點, value: 大武車站, icon: location}
+- {key: 目的地, value: 屏東旭海, icon: flag}
+- {key: 落腳處, value: 旭海大學堂, icon: house}
 - {key: 途經, value: 尚武-達仁-壽卡}
 - {key: 主要路線, value: 台9-199縣-秘道88公路}
-- {key: 里程, value: 36.6公里}
-- {key: 天氣, value: 多雲風大}
+- {key: 里程, value: "36.6", unit: km, icon: distance}
+- {key: 天氣, value: 多雲風大, icon: cloudy}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]
@@ -45,7 +47,7 @@ slug: day26
 
 我心無雜念，一直走走走，黑暗蟲子狗狗車子古靈精怪都沒放在心。直到走出88公路才鬆一個氣。
 
-走到徒友介紹的往宿點，姐姐們雖然很忙也不忘請我飯菜自便。回想今天也遭遇到多情困，且今天是我的生日，非常感謝姐姐跟徒友阿倫的照顧，讓我到終點就安心定下來，是旅行的大幸。
+走到徒友介紹的往宿點，姐姐們雖然很忙也不忘請我飯菜自便。回想今天也遭遇到多情困，且今天是我的生日，非常感謝姐姐跟徒友阿倫的照顧，讓我到落腳處就安心定下來，是旅行的大幸。
 #我還不要臉乞生日快樂😂😂
 
 幻想小劇場：跟韓國人講英文

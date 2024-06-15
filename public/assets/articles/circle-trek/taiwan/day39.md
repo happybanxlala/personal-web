@@ -1,15 +1,17 @@
 ---
 id: 39
 title: Day39 下營－嘉義
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-10-31}
-- {key: 起點, value: 下營一畝田香草花園}
-- {key: 終點, value: 嘉義小青旅}
+- {key: 出發日期, date: 2019-10-31, icon: calendar}
+- {key: 出發點, value: 下營一畝田香草花園, icon: location}
+- {key: 目的地, value: 嘉義嘉義, icon: flag}
+- {key: 落腳處, value: 嘉義小青旅, icon: bedroom}
 - {key: 途經, value: 下營-新營-後壁-南靖-北回歸線}
 - {key: 主要路線, value: 台19甲-南69-台1}
-- {key: 里程, value: 38.6公里}
-- {key: 天氣, value: 晴天，空氣差}
+- {key: 里程, value: "38.6", unit: km, icon: distance}
+- {key: 天氣, value: 晴天，空氣差, icon: clear}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

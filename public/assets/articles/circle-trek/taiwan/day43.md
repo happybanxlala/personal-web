@@ -1,15 +1,17 @@
 ---
 id: 43
 title: Day43 台中－苗栗
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-11-04}
-- {key: 起點, value: 台中背包41青年旅館}
-- {key: 終點, value: 苗栗全家便利商中山店}
+- {key: 出發日期, date: 2019-11-04, icon: calendar}
+- {key: 出發點, value: 台中背包41青年旅館, icon: location}
+- {key: 目的地, value: 苗栗苗栗, icon: flag}
+- {key: 落腳處, value: 全家便利商 苗栗中山店, icon: flagg}
 - {key: 途經, value: 豐原-后里-三義-銅鑼}
 - {key: 主要路線, value: 台3-台13}
-- {key: 里程, value: 50.2公里}
-- {key: 天氣, value: 晴天風大}
+- {key: 里程, value: "50.2", unit: km, icon: distance}
+- {key: 天氣, value: 晴天風大, icon: clear}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

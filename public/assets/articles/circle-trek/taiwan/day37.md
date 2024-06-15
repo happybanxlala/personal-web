@@ -1,15 +1,17 @@
 ---
 id: 37
 title: Day37 台南－七股
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-10-29}
-- {key: 起點, value: 台南福憩背包客棧}
-- {key: 終點, value: 台南七股區十份某家庭}
+- {key: 出發日期, date: 2019-10-29, icon: calendar}
+- {key: 出發點, value: 福憩背包客棧, icon: location}
+- {key: 目的地, value: 台南七股, icon: flag}
+- {key: 落腳處, value: 七股區十份村某家庭, icon: house}
 - {key: 途經, value: 土城}
 - {key: 主要路線, value: 台17-南38}
-- {key: 里程, value: 34.7公里}
-- {key: 天氣, value: 晴天風大}
+- {key: 里程, value: "34.7", unit: km, icon: distance}
+- {key: 天氣, value: 晴天風大, icon: clear}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

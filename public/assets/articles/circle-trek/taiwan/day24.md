@@ -1,15 +1,17 @@
 ---
 id: 24
 title: Day24 金崙－尚武
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-28}
-- {key: 起點, value: 金崙田園單車背包客民宿}
-- {key: 終點, value: 尚武華園大旅社}
+- {key: 出發日期, date: 2019-07-28, icon: calendar}
+- {key: 出發點, value: 田園單車背包客民宿, icon: location}
+- {key: 目的地, value: 台東尚武, icon: flag}
+- {key: 落腳處, value: 華園大旅社, icon: bedroom}
 - {key: 途經, value: 多良-大武}
 - {key: 主要路線, value: 台9 南迴公路}
-- {key: 里程, value: 24公里}
-- {key: 天氣, value: 多雲}
+- {key: 里程, value: "24", unit: km, icon: distance}
+- {key: 天氣, value: 多雲, icon: cloudy}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

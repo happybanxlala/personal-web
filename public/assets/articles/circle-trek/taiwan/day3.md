@@ -1,17 +1,19 @@
 ---
 id: 3
 title: Day3 中壢－板橋
+subtitle: 
 author: gigi
 coverImg: c-3.JPG
 attributes: 
-- {key: 出發日期, date: 2019-07-07}
-- {key: 起點, value: 中壢青旅}
-- {key: 終點, value: 板橋徒友家}
+- {key: 出發日期, date: 2019-07-07, icon: calendar}
+- {key: 出發點, value: 中壢 HeRE backpacker青旅, icon: location}
+- {key: 目的地, value: 新北板橋, icon: flag}
+- {key: 落腳處, value: 板橋徒友家, icon: house}
 - {key: 途經, value: 內壢-桃園-龜山-新莊}
 - {key: 主要路線, value: 元化路-台1-中山路-台1-台1甲-新月橋}
-- {key: 里程, value: 32公里}
-- {key: 天氣, value: 快晴}
-- {key: 專輯, value: 星之所向}
+- {key: 里程, value: "32", unit: km, icon: distance}
+- {key: 天氣, value: 快晴, icon: sunny}
+- {key: 專輯, value: 星之所向, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

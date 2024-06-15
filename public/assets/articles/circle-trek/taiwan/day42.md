@@ -1,15 +1,17 @@
 ---
 id: 42
 title: Day42 彰化－台中
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-11-03}
-- {key: 起點, value: 彰化朝天堂}
-- {key: 終點, value: 台中背包41青年旅館}
+- {key: 出發日期, date: 2019-11-03, icon: calendar}
+- {key: 出發點, value: 朝天堂, icon: location}
+- {key: 目的地, value: 台中台中, icon: flag}
+- {key: 落腳處, value: 背包41青年旅館, icon: bedroom}
 - {key: 途經, value: 成功-南屯}
 - {key: 主要路線, value: 台1-125縣-永春路-永春東路-五權七街-柳春東路-民族路}
-- {key: 里程, value: 17.7公里}
-- {key: 天氣, value: 晴天}
+- {key: 里程, value: "17.7", unit: km, icon: distance}
+- {key: 天氣, value: 晴天, icon: clear}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

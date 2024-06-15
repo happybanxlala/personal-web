@@ -1,17 +1,19 @@
 ---
 id: 1
-title: Day1 新竹交大－湖口
+title: Day1 交大－湖口
+subtitle: 匆匆出發！！感激陪伴成長的師友們
 author: happybanxlala
 coverImg: c-1.JPG
 attributes: 
-- {key: 出發日期, date: 2019-07-05}
-- {key: 起點, value: 交大北大門}
-- {key: 終點, value: 湖口鄉某國小}
+- {key: 出發日期, date: 2019-07-05, icon: calendar}
+- {key: 出發點, value: 交大北大門, icon: location}
+- {key: 目的地, value: 新竹湖口鄉, icon: flag}
+- {key: 落腳處, value: 湖口國小, icon: tent}
 - {key: 途經, value: 巨城-竹北-明科大-新豐}
 - {key: 主要路線, value: 光復路-台1線}
-- {key: 里程, value: 23.5公里}
-- {key: 天氣, value: 天晴有雲}
-- {key: 專輯, value: 100種生活}
+- {key: 里程, value: "23.5", unit: km, icon: distance}
+- {key: 天氣, value: 天晴有雲, icon: clear}
+- {key: 專輯, value: 100種生活, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

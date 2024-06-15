@@ -1,15 +1,17 @@
 ---
 id: 38
 title: Day38 七股－下營
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-10-30}
-- {key: 起點, value: 七股區十份某家庭}
-- {key: 終點, value: 下營一畝田香草花園}
+- {key: 出發日期, date: 2019-10-30, icon: calendar}
+- {key: 出發點, value: 七股區十份某家庭, icon: location}
+- {key: 目的地, value: 台南下營, icon: flag}
+- {key: 落腳處, value: 下營一畝田香草花園, icon: house}
 - {key: 途經, value: 西港-麻豆}
 - {key: 主要路線, value: 173縣}
-- {key: 里程, value: 23.6公里}
-- {key: 天氣, value: 晴天風大}
+- {key: 里程, value: "23.6", unit: km, icon: distance}
+- {key: 天氣, value: 晴天風大, icon: clear}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

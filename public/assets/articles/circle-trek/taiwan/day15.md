@@ -1,11 +1,13 @@
 ---
 id: 15
 title: Day15 花蓮 休息天
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-19}
-- {key: 里程, value: 0公里}
-- {key: 天氣, value: 天晴，下午多雲，有時微雨}
+- {key: 出發日期, date: 2019-07-19, icon: calendar}
+- {key: 休息天, value: 花蓮 遐窩青年旅舍, icon: bedroom}
+- {key: 里程, value: "0", unit: km, icon: distance}
+- {key: 天氣, value: 天晴，下午多雲，有時微雨, icon: partly_cloudy}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

@@ -1,15 +1,17 @@
 ---
 id: 36
 title: Day36 橋頭－台南
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-10-28}
-- {key: 起點, value: 橋頭某國小}
-- {key: 終點, value: 台南福憩背包客棧}
+- {key: 出發日期, date: 2019-10-28, icon: calendar}
+- {key: 出發點, value: 橋頭某國小, icon: location}
+- {key: 目的地, value: 台南台南, icon: flag}
+- {key: 落腳處, value: 福憩背包客棧, icon: bedroom}
 - {key: 途經, value: 岡山-路竹-仁德-奇美博物館}
 - {key: 主要路線, value: 台1-大同路-開山路-民生路}
-- {key: 里程, value: 31.1公里}
-- {key: 天氣, value: 快晴}
+- {key: 里程, value: "31.1", unit: km, icon: distance}
+- {key: 天氣, value: 快晴, icon: sunny}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

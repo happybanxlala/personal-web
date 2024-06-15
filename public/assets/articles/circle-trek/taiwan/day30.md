@@ -1,15 +1,17 @@
 ---
 id: 30
 title: Day30 墾丁－車城
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-10-22}
-- {key: 起點, value: 墾丁My home背包客棧}
-- {key: 終點, value: 車城某國小}
+- {key: 出發日期, date: 2019-10-22, icon: calendar}
+- {key: 出發點, value: My home背包客棧, icon: location}
+- {key: 目的地, value: 屏東車城, icon: flag}
+- {key: 落腳處, value: 車城國小, icon: tent}
 - {key: 途經, value: 南灣-恆春}
 - {key: 主要路線, value: 台26-200縣-台26}
-- {key: 里程, value: 19.8公里}
-- {key: 天氣, value: 晴天}
+- {key: 里程, value: "19.8", unit: km, icon: distance}
+- {key: 天氣, value: 晴天, icon: clear}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

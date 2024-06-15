@@ -1,16 +1,18 @@
 ---
 id: 12
 title: Day12 蘇澳－南澳
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-16}
-- {key: 起點, value: 蘇澳某國小}
-- {key: 終點, value: 南澳某國小}
+- {key: 出發日期, date: 2019-07-16, icon: calendar}
+- {key: 出發點, value: 蘇澳國小, icon: location}
+- {key: 目的地, value: 蘇澳 南澳, icon: flag}
+- {key: 落腳處, value: 南澳國小, icon: tent}
 - {key: 途經, value: 東澳}
 - {key: 主要路線, value: 台9丁 蘇花公路}
-- {key: 里程, value: 28公里}
-- {key: 天氣, value: 天晴}
-- {key: 專輯, value: 慢靈魂}
+- {key: 里程, value: "28", unit: km, icon: distance}
+- {key: 天氣, value: 天晴, icon: clear}
+- {key: 專輯, value: 慢靈魂, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

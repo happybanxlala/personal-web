@@ -1,16 +1,18 @@
 ---
 id: 13
 title: Day13 南澳－崇德
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-17}
-- {key: 起點, value: 南澳某國小}
-- {key: 終點, value: 崇德東痞康青旅}
+- {key: 出發日期, date: 2019-07-17, icon: calendar}
+- {key: 出發點, value: 南澳國小, icon: location}
+- {key: 目的地, value: 南澳崇德, icon: flag}
+- {key: 落腳處, value: 東痞康青旅, icon: bedroom}
 - {key: 途經, value: 武塔-漢本-和平-清水斷崔}
 - {key: 主要路線, value: 台9 蘇花公路}
-- {key: 里程, value: 50公里}
-- {key: 天氣, value: 天晴，白雲遮大太陽}
-- {key: 專輯, value: What a Folk?}
+- {key: 里程, value: "50", unit: km, icon: distance}
+- {key: 天氣, value: 天晴，白雲遮大太陽, icon: clear}
+- {key: 專輯, value: What a Folk?, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

@@ -1,16 +1,18 @@
 ---
 id: 21
 title: Day21 都歷－台東
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-25}
-- {key: 起點, value: 都歷Pahanhan 青旅}
-- {key: 終點, value: 台東享睡國際背包客棧}
+- {key: 出發日期, date: 2019-07-25, icon: calendar}
+- {key: 出發點, value: Pahanhan 青年旅舍, icon: location}
+- {key: 目的地, value: 台東台東, icon: flag}
+- {key: 落腳處, value: 享睡背包客棧, icon: bedroom}
 - {key: 主要路線, value: 東河-都蘭}
-- {key: 里程, value: 40公里}
 - {key: 途經, value: 舞鶴-三民}
-- {key: 天氣, value: 有雲}
-- {key: 專輯, value: 不被瞭解的怪人}
+- {key: 里程, value: "40", unit: km, icon: distance}
+- {key: 天氣, value: 有雲, icon: cloudy}
+- {key: 專輯, value: 不被瞭解的怪人, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]
@@ -63,7 +65,7 @@ slug: day21
 沒關係，我很安全。我只是有點寂莫。
 中華大橋，寂寂地走過去了。
 
-進入台東市，終於有到達終點的感覺，我奮力去跑，一直跑！一直跑！隱約聽到一把聲音！
+進入台東市，終於有到達落腳處的感覺，我奮力去跑，一直跑！一直跑！隱約聽到一把聲音！
 「阿餅！阿餅！...」天啊，我是不是走到產生幻覺？
 「阿餅！...」聲音好像是真的。
 「...」我停下了，雖然她在騎機車，但我感覺她比我喘得還要厲害！！

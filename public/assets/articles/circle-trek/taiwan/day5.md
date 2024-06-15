@@ -1,16 +1,18 @@
 ---
 id: 5
 title: Day5 台北－七堵
+subtitle: 
 author: happybanxlala
 attributes: 
-- {key: 出發日期, date: 2019-07-09}
-- {key: 起點, value: 台大宿舍}
-- {key: 終點, value: 七堵某國小}
+- {key: 出發日期, date: 2019-07-09, icon: calendar}
+- {key: 出發點, value: 台大朋友宿舍, icon: location}
+- {key: 目的地, value: 基隆七堵, icon: flag}
+- {key: 落腳處, value: 長興國小, icon: tent}
 - {key: 途經, value: 萬華-西門-巨蛋-大安}
 - {key: 主要路線, value: 基隆路2段-市民大道8段-台5-台5甲}
-- {key: 里程, value: 24公里}
-- {key: 天氣, value: 早上多雲，中午天晴}
-- {key: 專輯, value: 不被瞭解的怪人}
+- {key: 里程, value: "24", unit: km, icon: distance}
+- {key: 天氣, value: 早上多雲，中午天晴, icon: clear}
+- {key: 專輯, value: 不被瞭解的怪人, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

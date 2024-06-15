@@ -1,13 +1,14 @@
 ---
 id: 45
 title: Day45 新竹－新竹交大（上）
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-11-06}
-- {key: 起點, value: 新竹江山藝改所}
-- {key: 終點, value: 交大北大門}
-- {key: 里程, value: 6.4公里}
-- {key: 天氣, value: 沒有下雨}
+- {key: 出發日期, date: 2019-11-06, icon: calendar}
+- {key: 出發點, value: 江山藝改所, icon: location}
+- {key: 目的地, value: 交大北大門, icon: flag}
+- {key: 里程, value: "6.4", unit: km, icon: distance}
+- {key: 天氣, value: 沒有下雨, icon: cloudy}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]
@@ -37,7 +38,7 @@ slug: day45
 好久不見！宗翰和晉維你好！
 從大一開始，我就有去咖啡店掛網的習慣，咖啡廳換了又換，最後有緣來到這一家。因為人與人之間連結，卻把我留住了。
 拿鐵．檸檬塔．盧廣仲．時間
-我坐在bar枱，一邊寫著紀錄，一邊聊著我旅行與未來的事情。
+我坐在bar桌，一邊寫著紀錄，一邊聊著我旅行與未來的事情。
 不小心坐了有點久，還是匆匆忙忙離開。
 #我會回來的！
 

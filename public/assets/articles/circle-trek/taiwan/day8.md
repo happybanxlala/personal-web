@@ -1,16 +1,18 @@
 ---
 id: 8
 title: Day8 福隆－外澳
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-12}
-- {key: 起點, value: 福隆某國小}
-- {key: 終點, value: 外澳旅客中心廁所外}
+- {key: 出發日期, date: 2019-07-12, icon: calendar}
+- {key: 出發點, value: 福隆國小, icon: location}
+- {key: 目的地, value: 宜蘭外澳, icon: flag}
+- {key: 落腳處, value: 外澳旅客中心, icon: tent}
 - {key: 途經, value: 石城-大里-大溪-梗枋}
 - {key: 主要路線, value: 龜壽谷街-舊草嶺隧道-台2濱海公路}
-- {key: 里程, value: 24公里}
-- {key: 天氣, value: 快晴、下午一陣驟雨}
-- {key: 專輯, value: 七天}
+- {key: 里程, value: "24", unit: km, icon: distance}
+- {key: 天氣, value: 快晴、下午一陣驟雨, icon: sunny}
+- {key: 專輯, value: 七天, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]
@@ -24,7 +26,7 @@ slug: day8
 
 從google map得知附近有福隆沙雕，所以我回頭走到海水浴場。沙雕的精緻度讓人嘆為觀止，100塊門票價超值的 👍🏻
 
-看完沙雕後，回到熟悉的路線-舊草嶺隧道，它是我3月練習的起點。隧道全長2.17公里，隧道裡很清涼，我懷著興奮的心再度走過這條路。到了隧道的另一端入口，我支持一下當地的石花凍，後來有個阿姨注意到我的行裝，問我是不是環島，還對我環全島感到不可思議。
+看完沙雕後，回到熟悉的路線-舊草嶺隧道，它是我3月練習的出發點。隧道全長2.17公里，隧道裡很清涼，我懷著興奮的心再度走過這條路。到了隧道的另一端入口，我支持一下當地的石花凍，後來有個阿姨注意到我的行裝，問我是不是環島，還對我環全島感到不可思議。
 「你要環到那裡？」「就新竹啊！」
 「環全島？」「對啊！」
 「有病」

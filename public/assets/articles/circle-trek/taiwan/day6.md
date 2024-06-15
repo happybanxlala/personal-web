@@ -1,16 +1,18 @@
 ---
 id: 6
 title: Day6 七堵－九份
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-10}
-- {key: 起點, value: 七堵某國小}
-- {key: 終點, value: 途中·九份青旅}
+- {key: 出發日期, date: 2019-07-10, icon: calendar}
+- {key: 出發點, value: 長興國小, icon: location}
+- {key: 目的地, value: 新北九份, icon: flag}
+- {key: 落腳處, value: 途中·九份青年旅舍, icon: bedroom}
 - {key: 途經, value: 八堵-四腳亭-瑞芳}
 - {key: 主要路線, value: 過港街-興隆街-四腳亭埔路-瑞芳街-102縣-琉榔路觀光步道}
-- {key: 里程, value: 17.8公里}
-- {key: 天氣, value: 快晴}
-- {key: 專輯, value: 有吉他的流行歌曲}
+- {key: 里程, value: "17.8", unit: km, icon: distance}
+- {key: 天氣, value: 快晴, icon: sunny}
+- {key: 專輯, value: 有吉他的流行歌曲, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]
@@ -39,4 +41,4 @@ slug: day6
 
 離開步道的路是機車都可以進來的，它接駁到九份老街，路上遇到有一個阿姨，聊到興起之際，不知不覺就到了青旅，只好分別了。完成手續與講解後，馬上洗澡曬衣服，然後小休片刻，然後去買買吃的帶回青旅吃，脫離旅行區的煩囂，做一下行程的準備。
 
-明天是場硬仗，練習的起點-福隆，我來了。
+明天是場硬仗，練習的出發點-福隆，我來了。

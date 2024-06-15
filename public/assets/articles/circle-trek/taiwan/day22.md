@@ -1,11 +1,13 @@
 ---
 id: 22
 title: Day22 台東 休息天
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-26}
-- {key: 里程, value: 0公里}
-- {key: 天氣, value: 天晴}
+- {key: 出發日期, date: 2019-07-26, icon: calendar}
+- {key: 休息天, value: 台東 享睡背包客棧, icon: bedroom}
+- {key: 里程, value: "0", unit: km, icon: distance}
+- {key: 天氣, value: 晴天, icon: clear}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

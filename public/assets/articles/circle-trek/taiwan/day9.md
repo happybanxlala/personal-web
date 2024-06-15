@@ -1,16 +1,18 @@
 ---
 id: 9
 title: Day9 外澳－宜蘭
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-13}
-- {key: 起點, value: 外澳旅客中心廁所外}
-- {key: 終點, value: 宜蘭 走走停停青旅}
+- {key: 出發日期, date: 2019-07-13, icon: calendar}
+- {key: 出發點, value: 外澳旅客中心廁所外, icon: location}
+- {key: 目的地, value: 宜蘭宜蘭, icon: flag}
+- {key: 落腳處, value: 走走停停青年旅舍, icon: bedroom}
 - {key: 途經, value: 頭城-礁溪}
 - {key: 主要路線, value: 台2-台2庚-台9}
-- {key: 里程, value: 18公里}
-- {key: 天氣, value: 快晴}
-- {key: 專輯, value: 巴斯特耳朵}
+- {key: 里程, value: "18", unit: km, icon: distance}
+- {key: 天氣, value: 快晴, icon: sunny}
+- {key: 專輯, value: 巴斯特耳朵, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]
@@ -27,7 +29,7 @@ slug: day9
 原來蘭陽博物館就是宜蘭的歷史博物館，後面的「生態想想」主題讓我玩得很開心🤣快樂看展不知時日過，出來已經快11點了，外面的太陽毒得要命！
 
 一路上播著巴斯特耳朵，左手撐開折傘，慢慢穿越毒辣的陽海，沿著台2線轉台2庚，再轉台9，終於到了礁溪吃午餐。我沿路看到很多家甕窯雞，突然想不開就走進去了。靠腰！進去後才發現沒有辦法點1人份。在難過之制，我決定要跳出舒適圈！！
-「Hello!我是一個人出來旅行，因為我看到那支雞想吃所以就進來，可是沒有一人份，請問你們願意一起點，然後分一點點給我嗎？」
+「Hello!我是一個人出來旅行，因為我看到那支雞想吃所以就進來，可是沒有一人份，請問你們願意一出發點，然後分一點點給我嗎？」
 第一組人拒絕，第二組人接受，他們是一個家庭，我主動給他們錢，但他們都不願意收，還擔心我吃不夠，再多給我一點。非常感謝他們！
 ＊我有自己點餐啦！
 

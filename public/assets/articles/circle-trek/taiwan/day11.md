@@ -1,16 +1,18 @@
 ---
 id: 11
 title: Day11 宜蘭－蘇澳
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-15}
-- {key: 起點, value: 宜蘭 走走停停青旅}
-- {key: 終點, value: 蘇澳某國小}
+- {key: 出發日期, date: 2019-07-15, icon: calendar}
+- {key: 出發點, value: 宜蘭 走走停停青年旅舍, icon: location}
+- {key: 目的地, value: 宜蘭蘇澳, icon: flag}
+- {key: 落腳處, value: 蘇澳國小, icon: tent}
 - {key: 途經, value: 壯圍鄉-五結鄉}
 - {key: 主要路線, value: 台7-台2-店山}
-- {key: 里程, value: 26公里}
-- {key: 天氣, value: 多雲}
-- {key: 專輯, value: 幸福兒（下）}
+- {key: 里程, value: "26", unit: km, icon: distance}
+- {key: 天氣, value: 多雲, icon: cloudy}
+- {key: 專輯, value: 幸福兒（下）, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

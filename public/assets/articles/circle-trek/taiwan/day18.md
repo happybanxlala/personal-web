@@ -1,16 +1,18 @@
 ---
 id: 18
 title: Day18 紅葉新村－玉里
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-22}
-- {key: 起點, value: 紅葉新村椰子林瑞穗溫泉}
-- {key: 終點, value: 玉里一齊一宿青年旅舍}
+- {key: 出發日期, date: 2019-07-22, icon: calendar}
+- {key: 出發點, value: 椰子林瑞穗溫泉, icon: location}
+- {key: 目的地, value: 花蓮玉里, icon: flag}
+- {key: 落腳處, value: 一齊一宿青年旅舍, icon: bedroom}
 - {key: 途經, value: 舞鶴-三民}
 - {key: 主要路線, value: 台9 花東縱谷}
-- {key: 里程, value: 24公里}
-- {key: 天氣, value: 天晴}
-- {key: 專輯, value: 有吉他的流行歌曲}
+- {key: 里程, value: "24", unit: km, icon: distance}
+- {key: 天氣, value: 晴天, icon: clear}
+- {key: 專輯, value: 有吉他的流行歌曲, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

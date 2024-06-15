@@ -1,15 +1,17 @@
 ---
 id: 19
 title: Day19 玉里－寧埔
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-23}
-- {key: 起點, value: 玉里一齊一宿青旅}
-- {key: 終點, value: 寧埔某國小}
+- {key: 出發日期, date: 2019-07-23, icon: calendar}
+- {key: 出發點, value: 一齊一宿青旅, icon: location}
+- {key: 目的地, value: 台東寧埔, icon: flag}
+- {key: 落腳處, value: 寧埔國小, icon: tent}
 - {key: 主要路線, value: 台30 玉長公路}
-- {key: 里程, value: 22公里}
-- {key: 天氣, value: 天晴}
-- {key: 專輯, value: What a Folk!!!}
+- {key: 里程, value: "22", unit: km, icon: distance}
+- {key: 天氣, value: 晴天, icon: sunny}
+- {key: 專輯, value: What a Folk!!!, icon: album}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

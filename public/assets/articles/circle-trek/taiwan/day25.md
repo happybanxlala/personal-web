@@ -1,15 +1,16 @@
 ---
 id: 25
 title: Day25 尚武－大武
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-29}
-- {key: 起點, value: 尚武華園大旅社}
-- {key: 終點, value: 大武車站}
+- {key: 出發日期, date: 2019-07-29, icon: calendar}
+- {key: 出發點, value: 華園大旅社, icon: location}
+- {key: 目的地, value: 台東大武車站, icon: flag}
 - {key: 途經, value: 在離別的日出}
 - {key: 主要路線, value: 台9 南迴公路}
-- {key: 里程, value: 5.4公里}
-- {key: 天氣, value: 多雲}
+- {key: 里程, value: "5.4", unit: km, icon: distance}
+- {key: 天氣, value: 多雲, icon: cloudy}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]

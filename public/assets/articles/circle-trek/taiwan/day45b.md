@@ -1,20 +1,22 @@
 ---
 id: 46
 title: Day45 新竹－新竹交大（下）『完』
+subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-11-06}
-- {key: 起點, value: 新竹江山藝改所}
-- {key: 終點, value: 交大北大門}
-- {key: 里程, value: 6.4公里}
-- {key: 天氣, value: 沒有下雨}
+- {key: 出發日期, date: 2019-11-06, icon: calendar}
+- {key: 出發點, value: 江山藝改所, icon: location}
+- {key: 目的地, value: 交大北大門, icon: flag}
+- {key: 里程, value: "6.4", unit: km, icon: distance}
+- {key: 天氣, value: 沒有下雨, icon: cloudy}
 description: 
 meta_description: 
 tags: [徒步環島, 台灣]
 created_date: 2019-12-11
 modified_date: null
 order_index: 45
-slug: day45-2
+prequel: day45
+slug: day45b
 ---
 
 終於走路走回交大了，圓圈終於畫完。
@@ -47,7 +49,7 @@ slug: day45-2
 如果阿添嘉威阿榮俊康阿甘還在，門口一定會遇到你們﹐不需要證明，這是信念。
 但...原來...他們都不在了。
 
-徒步環島讓我了解最多的課題是「家」，同時最缺乏的也是「家」。我以為徒步環島結束後，我就能擁抱「家」的感覺。結果來到終點，我下一站不是回家，因為我在台灣沒有家，交大已經與我無關，我還能去那呢？
+徒步環島讓我了解最多的課題是「家」，同時最缺乏的也是「家」。我以為徒步環島結束後，我就能擁抱「家」的感覺。結果來到落腳處，我下一站不是回家，因為我在台灣沒有家，交大已經與我無關，我還能去那呢？
 旅行結束回到現實，我依然還是漂流著。
 
 講得有點複雜，簡單舉個例子：
