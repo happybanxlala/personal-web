@@ -18,7 +18,7 @@ description:
 meta_description: 
 tags: [徒步環島, 台灣]
 created_date: 2019-07-05
-modified_date: null
+modified_date: 2024-06-16
 order_index: 1
 slug: day1
 ---

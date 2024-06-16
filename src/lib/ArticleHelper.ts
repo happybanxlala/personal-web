@@ -37,6 +37,23 @@ module ArticleHelper {
 
     return params;
   }
+
+  export function contentWordCount(article: Article): number {
+    const text = article.content.raw;
+
+    const symbolRegex = /[\u3002\uFF1F\uFF01\uFF0C\u3001]/gu;
+    const chineseRegex = /[\u4e00-\u9fa5]/gu;
+    const numberRegex = /\b\d+(\.\d+)?\b/gu;
+    const englishRegex = /[^\s]+/gu;
+
+    const symbolCount = (text.match(symbolRegex) || []).length;
+    const chineseCount = (text.match(chineseRegex) || []).length;
+    const numberCount = (text.match(numberRegex) || []).length;
+    const englishCount = (text.match(englishRegex) || []).length;
+
+    //without symbol count
+    return chineseCount + numberCount + englishCount;
+  }
 }
 
 export default ArticleHelper;
