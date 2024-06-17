@@ -4,8 +4,8 @@ title: Day10 宜蘭 休息天
 subtitle: 
 author: happybanxlala
 attributes:
-- {key: 出發日期, date: 2019-07-14, icon: calendar}
-- {key: 休息天, value: 宜蘭 走走停停青年旅舍, icon: bedroom}
+- {key: 休息天, date: 2019-07-14, icon: calendar}
+- {key: 落腳處, value: 宜蘭 走走停停青年旅舍, icon: bedroom}
 - {key: 里程, value: "0", unit: km, icon: distance}
 - {key: 天氣, value: 快晴, icon: sunny}
 description: 

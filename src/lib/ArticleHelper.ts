@@ -14,7 +14,7 @@ module ArticleHelper {
     const attr = article.attributes.find((i) => i.key === key);
     return {
       key,
-      value: getText(attr),
+      text: getText(attr),
       icon: attr?.icon,
     };
   }
