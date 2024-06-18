@@ -4,7 +4,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: {
-    default: '用腳畫圓圈 | 徒步環島',
+    default: '用腳畫圓圈 | 徒步環台',
     template: '%s | 用腳畫圓圈'
   },
   description: "「用腳」代表走路，「畫圓圈」代表環繞，拼起來就是走圈圈。再灑點力量、勇敢與堅定，就成為「徒步環島」啦！！"

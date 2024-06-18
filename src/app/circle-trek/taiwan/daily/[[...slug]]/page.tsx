@@ -1,11 +1,9 @@
 
 import { Metadata } from "next";
-import { allArticles } from "contentlayer/generated";
 import TrekTwArticleView from "@/components/layout/trek-tw/TrekTwArticleView";
 import ArticleList from "@/types/ArticleList";
 import { TAGS_TREK_TW } from "@/lib/constants";
 import TrekTwNav from "@/components/layout/trek-tw/TrekTwNav";
-import { useTrekTwArticle } from "@/lib/hooks/TrekTwArticleHook";
 import ArticleHelper from "@/lib/ArticleHelper";
 
 export function generateMetadata({ params }: { params: { slug: string[] } }): Metadata {

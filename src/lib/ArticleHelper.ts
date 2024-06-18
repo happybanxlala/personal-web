@@ -54,9 +54,11 @@ module ArticleHelper {
       return article.meta_description;
     else{
       const restText = getAttrText(article, '休息日');
-      return `旅行日期： ${restText ?? getAttrText(article, '出發日期')} | 
-              里程： ${getAttrText(article, '里程')} | 
-              天氣： ${getAttrText(article, '天氣')}`;
+      const travelDateText = getAttrText(article, '出發日期');
+      const distanceText = getAttrText(article, '里程');
+      const weatherText = getAttrText(article, '天氣');
+
+      return `旅行日期： ${restText ?? travelDateText} | 里程： ${distanceText} | 天氣： ${weatherText} ...`;
     }
   }
 
