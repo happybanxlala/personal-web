@@ -1,7 +1,7 @@
 export const headerNavLinks = [
     { href: '/', title: 'Home' },
     { href: '/about', title: 'About' },
-    { href: '/circle-trek/taiwan', title: 'Circle Trek' }, 
+    { href: '/circle-trek/taiwan/daily', title: 'Circle Trek' }, 
 ];
 
 export const headerNavTitles = [
