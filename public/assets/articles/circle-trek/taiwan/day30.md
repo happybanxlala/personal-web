@@ -14,7 +14,7 @@ attributes:
 - {key: 天氣, value: 晴天, icon: clear}
 description: 
 meta_description: 
-tags: [徒步環島, 台灣]
+tags: [徒步環島, 台灣, 東屏篇]
 created_date: 2019-10-22
 modified_date: null
 order_index: 30

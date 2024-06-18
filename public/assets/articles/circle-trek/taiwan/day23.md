@@ -15,7 +15,7 @@ attributes:
 - {key: 專輯, value: "星之所向, 巴斯特耳朵", icon: album}
 description: 
 meta_description: 
-tags: [徒步環島, 台灣]
+tags: [徒步環島, 台灣, 東屏篇]
 created_date: 2019-07-28
 modified_date: null
 order_index: 23

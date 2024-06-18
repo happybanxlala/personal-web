@@ -1,6 +1,6 @@
 ---
 id: 45
-title: Day45 新竹－新竹交大（上）
+title: Day45 新竹－交大（上）
 subtitle: 
 author: happybanxlala
 attributes:
@@ -11,7 +11,7 @@ attributes:
 - {key: 天氣, value: 沒有下雨, icon: cloudy}
 description: 
 meta_description: 
-tags: [徒步環島, 台灣]
+tags: [徒步環島, 台灣, 南中篇]
 created_date: 2019-11-14
 modified_date: null
 order_index: 45

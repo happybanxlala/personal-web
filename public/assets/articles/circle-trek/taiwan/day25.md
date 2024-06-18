@@ -13,7 +13,7 @@ attributes:
 - {key: 天氣, value: 多雲, icon: cloudy}
 description: 
 meta_description: 
-tags: [徒步環島, 台灣]
+tags: [徒步環島, 台灣, 東屏篇]
 created_date: 2019-07-30
 modified_date: null
 order_index: 25

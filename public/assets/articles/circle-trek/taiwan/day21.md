@@ -15,7 +15,7 @@ attributes:
 - {key: 專輯, value: 不被瞭解的怪人, icon: album}
 description: 
 meta_description: 
-tags: [徒步環島, 台灣]
+tags: [徒步環島, 台灣, 花東篇]
 created_date: 2019-07-26
 modified_date: null
 order_index: 21

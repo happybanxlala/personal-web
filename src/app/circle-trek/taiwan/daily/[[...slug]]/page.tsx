@@ -7,7 +7,7 @@ import ArticleHelper from "@/lib/ArticleHelper";
 import { svgSourceDict } from "@/lib/svgSourceDict";
 import { formatDate } from "@/lib/dateFormat";
 import { useEffect } from "react";
-import { useRouter } from "next/navigation";
+import { DemoButton } from "@/components/layout/trek-tw/demo-ui";
 
 interface classNameProps {
   className?: string
@@ -85,7 +85,7 @@ export default function TrekTwDailySlug({params}: { params: { slug: string[] } }
         <div className="text-2xl px-2 text-gray-500">#{day}</div>
         <div className="text-4xl font-bold">{subtitle ?? title.replace(day, '')}</div>
 
-        <div className="mt-10 flex flex-wrap">
+        <div className="mt-2 md:mt-10 flex flex-wrap">
           <div className="flex-none flex flex-col justify-end">
             <div className="text-md font-normal text-gray-700 ">
               {rText ? `休息天: ` :`出發日期: `}
@@ -157,37 +157,3 @@ export default function TrekTwDailySlug({params}: { params: { slug: string[] } }
   )
 }
 
-const DemoButton = ({ className: outerCss = "" }: classNameProps) => {
-  const { index, setIndex, articles } = useTrekTwArticle();
-  const router = useRouter();
-
-  const handlePageChange = (action: string) => {
-    const newIndex = {
-      next: index + 1,
-      prev: index - 1,
-      first: 0,
-      last: articles.count - 1,
-    }[action] ?? (+action - 1); //dict
-
-    if (newIndex >= 0 && newIndex < articles.count)
-      // setIndex(newIndex);
-      router.push(`/circle-trek/taiwan/daily/${articles.get(newIndex).slug}`);
-  };
-
-  const inputCss = "px-2 w-15 border-2 rounded-md hover:border-gray-400"
-  const buttonCss = "px-2 w-15 border-2 rounded-md hover:border-gray-400 hover:bg-gray-400 hover:ring hover:outline-2 hover:ring-4";
-
-  return (
-
-    <div className={`${outerCss} flex gap-2 my-1 p-2 bg-gray-100 border rounded-md items-center justify-end`}>
-      <p>Demo: </p>
-      <button className={buttonCss} onClick={() => handlePageChange('first')}>First</button>
-      <button className={buttonCss} onClick={() => index > 0 && handlePageChange('prev')}>Prev</button>
-      <input className={inputCss} type="number" value={index + 1} min={1} max={articles.count}
-        onChange={(e) => handlePageChange(e.target.value)} />
-      <button className={buttonCss} onClick={() => index < articles.count - 1 && handlePageChange('next')}>Next</button>
-      <button className={buttonCss} onClick={() => handlePageChange('last')}>Last</button>
-
-    </div>
-  )
-}

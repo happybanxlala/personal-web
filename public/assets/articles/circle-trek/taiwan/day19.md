@@ -14,7 +14,7 @@ attributes:
 - {key: 專輯, value: What a Folk!!!, icon: album}
 description: 
 meta_description: 
-tags: [徒步環島, 台灣]
+tags: [徒步環島, 台灣, 花東篇]
 created_date: 2019-07-24
 modified_date: null
 order_index: 19

@@ -10,7 +10,7 @@ attributes:
 - {key: 天氣, value: 天晴，下午多雲，有時微雨, icon: partly_cloudy}
 description: 
 meta_description: 
-tags: [徒步環島, 台灣]
+tags: [徒步環島, 台灣, 花東篇]
 created_date: 2019-07-20
 modified_date: null
 order_index: 15

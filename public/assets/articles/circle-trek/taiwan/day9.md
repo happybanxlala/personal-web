@@ -15,7 +15,7 @@ attributes:
 - {key: 專輯, value: 巴斯特耳朵, icon: album}
 description: 
 meta_description: 
-tags: [徒步環島, 台灣]
+tags: [徒步環島, 台灣, 北宜篇]
 created_date: 2019-07-14
 modified_date: null
 order_index: 9
