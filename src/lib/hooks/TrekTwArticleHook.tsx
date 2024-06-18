@@ -1,4 +1,6 @@
 /* eslint-disable react-hooks/exhaustive-deps */
+'use client'
+
 import ArticleList from "@/types/ArticleList";
 import { TAGS_TREK_TW } from "../constants";
 import { Article, allArticles } from "contentlayer/generated";

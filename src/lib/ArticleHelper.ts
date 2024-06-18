@@ -24,7 +24,7 @@ module ArticleHelper {
     return getText(attr);
   }
 
-  export function ViewParams(article: Article) {
+  export function viewParams(article: Article) {
     const params: { [key: string]: { text?: string; icon?: string } } = {};
 
     article.attributes.forEach(
@@ -36,6 +36,28 @@ module ArticleHelper {
     );
 
     return params;
+  }
+
+  export function metaTitle(article?: Article) {
+    if (!article) 
+      return "找不到文章";
+    else if(article.subtitle)
+      return `${article.title} | ${article.subtitle}`;
+    else
+      return article.title;
+  }
+  
+  export function metaDescription(article?: Article) {
+    if (!article) 
+      return "Please return to the homepage";
+    else if(article.meta_description)
+      return article.meta_description;
+    else{
+      const restText = getAttrText(article, '休息日');
+      return `旅行日期： ${restText ?? getAttrText(article, '出發日期')} | 
+              里程： ${getAttrText(article, '里程')} | 
+              天氣： ${getAttrText(article, '天氣')}`;
+    }
   }
 
   export function contentWordCount(article: Article): number {
