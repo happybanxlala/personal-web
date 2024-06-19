@@ -9,6 +9,8 @@ import { svgSourceDict } from "@/lib/svgSourceDict";
 import { formatDate } from "@/lib/dateFormat";
 import { useEffect } from "react";
 import NotFound from "@/app/not-found";
+import Link from "next/link";
+import clsx from "clsx";
 
 interface classNameProps {
   className?: string
@@ -146,6 +148,52 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
     );
   }
 
+  const NextArticleFooter = ({ className: outerCss = "" }: classNameProps) => {
+    const prevArticle = articles.get(index - 1);
+    const nextArticle = articles.get(index + 1);
+
+    const prevTitle = prevArticle?.title ?? "這是第一篇了";
+    const nextTitle = nextArticle?.title ?? "己經是最後一篇了";
+
+    return (
+      <footer className={`${outerCss} pb-10`}>
+        <hr className="mx-auto py-1 border-gray-300" />
+        <div className="flex justify-between">
+
+          <Link href={`/circle-trek/taiwan/daily/${prevArticle?.slug}`}
+            className={clsx(
+              "group max-w-[50%] space-y-1 rounded-lg border border-transparent px-5 py-2 transition-colors hover:border-gray-300 hover:bg-gray-200",
+              { "pointer-events-none text-gray-500": !prevArticle },
+            )}
+          >
+            <p>
+              <span className="inline-block mr-2 transition-transform group-hover:-translate-x-2 motion-reduce:transform-none">
+                {"<-"}
+              </span>
+              {prevTitle}
+            </p>
+            {prevArticle &&<p className="italic text-sm text-gray-700">{prevArticle.subtitle}</p>}
+          </Link>
+
+          <Link href={`/circle-trek/taiwan/daily/${nextArticle?.slug}`}
+            className={clsx(
+              "group max-w-[50%] text-right space-y-1 rounded-lg border border-transparent px-5 py-2 transition-colors hover:border-gray-300 hover:bg-gray-200",
+              { "pointer-events-none": !nextArticle }
+            )}
+          >
+            <p>{nextTitle}
+              <span className="inline-block ml-2 transition-transform group-hover:translate-x-2 motion-reduce:transform-none">
+                {"->"}
+              </span>
+            </p>
+            {nextArticle && <p className="italic text-sm text-gray-700">{nextArticle.subtitle}</p>}
+          </Link>
+
+        </div>
+      </footer>
+    )
+  }
+
   return (
     <main className="mx-auto md:w-[740px]">
       {/* <DemoButton className="fixed bottom-5 right-24 z-10" /> */}
@@ -154,6 +202,7 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
         <hr className="mx-auto w-[80%]" />
         <HeaderBar className="sticky top-0 px-5 md:px-10 py-5 bg-gray-100 border-b" />
         <BobyView className="mx-5 md:mx-10 my-5" />
+        <NextArticleFooter className="mx-5 md:mx-10" />
       </div>
     </main>
   )
