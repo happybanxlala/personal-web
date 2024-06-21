@@ -1,17 +1,17 @@
 import { useTrekTwArticle } from "@/lib/hooks/TrekTwArticleHook";
 import SvgPath from "@/types/SvgPath";
+import { useRouter } from "next/navigation";
 import { useEffect } from "react";
 
 export default function TrekTwMapSvg() {
-    const { article, setIndex, articles } = useTrekTwArticle();
+    const { article, articles } = useTrekTwArticle();
     const { order_index } = article;
+    const router = useRouter();
 
     const checkPointClick = (slug: string) => {
-        const index = articles.findIndexBySlug(slug);
-        if (index)
-            setIndex(index);
+        router.push(`/circle-trek/taiwan/daily/${slug}`);
     }
-
+        
     const featuresPathClass = "hover:z-50 hover:stroke-yellow-400 hover:stroke-2 hover:fill-blue-300"
 
     useEffect(() => { }, [article]);

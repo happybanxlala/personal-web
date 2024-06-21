@@ -18,7 +18,7 @@ export default function Header() {
   };
 
   return (
-    <header className="flex px-40 py-3 mb-1 items-center justify-between shadow">
+    <header className="flex mb-1 px-4 py-3 items-center justify-between shadow">
       <div>
         <Link href="/">
           <div className="flex items-center justify-between">

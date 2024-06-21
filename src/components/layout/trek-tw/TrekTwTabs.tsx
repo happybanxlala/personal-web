@@ -1,5 +1,7 @@
+/* eslint-disable react-hooks/exhaustive-deps */
 'use client'
 
+import { useTrekTwArticle } from '@/lib/hooks/TrekTwArticleHook';
 import clsx from 'clsx'
 import { useRouter } from 'next/navigation';
 import React, { useEffect, useState } from 'react'
@@ -14,22 +16,28 @@ const trekTWTabs = [
 
 export default function TrekTwTabs() {
   const [activeTab, setActiveTab] = useState(trekTWTabs[0]);
+  const { article } = useTrekTwArticle();
   const router = useRouter();
 
   const handleTabClick = (selectedTab: string) => {
     setActiveTab(selectedTab);
-    router.push(`/circle-trek/taiwan/${selectedTab.toLowerCase()}`);
   };
 
-  useEffect(() => { }, [activeTab]);
+  useEffect(() => {
+    if (activeTab === 'Daily')
+      router.push(`/circle-trek/taiwan/daily/${article.slug}`);
+    else
+      router.push(`/circle-trek/taiwan/${activeTab.toLowerCase()}`);
+
+  }, [activeTab]);
 
   return (
     <div className="flex justify-center">
       {trekTWTabs.map(title => (
         <button key={title}
           className={clsx(
-            'mx-1 px-1 py-2 w-28 rounded-full',
-            (title === activeTab) ? 'bg-blue-600 text-white' : 'text-blue-600 border-blue-600 border-2 hover:bg-blue-400 hover:text-white'
+            'mx-1 px-2 py-1 rounded-lg text-base',
+            (title === activeTab) ? 'bg-gray-500 text-white' : 'text-gray-600 hover:bg-gray-300 hover:text-gray-700'
           )}
           onClick={() => title === activeTab || handleTabClick(title)}>
           {title}

@@ -16,7 +16,6 @@ export default function TrekTwLayout({ children }: Readonly<{ children: React.Re
       <TrekTwArticleProvider>
         <div className="w-full ">
           <TrekTwTabs />
-          <hr className='my-5 w-1/6 mx-auto'/>
           {children}
         </div>
       </TrekTwArticleProvider>

@@ -25,7 +25,7 @@ export default function TrekTwDailySlug({ params }: { params: { slug: string[] }
 
   return (
     <div>
-      <TrekTwNav className="hidden xl:block fixed h-[80%] overflow-y-auto"/>
+      <TrekTwNav className="hidden xl:block fixed h-[90vh] overflow-y-auto"/>
       <TrekTwArticleView params={params} />
     </div>
   )
