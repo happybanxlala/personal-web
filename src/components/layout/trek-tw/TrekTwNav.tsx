@@ -49,7 +49,7 @@ export default function TrekTwNav({ className: outerCss = "" }: classNameProps) 
                     clsx("block pl-4 -ml-px border-l-2 border-transparent hover:border-slate-400 text-slate-700 hover:text-slate-900",
                       isTarget && "border-slate-400 text-slate-900 font-bold bg-gray-300"
                     )}
-                    href={`/circle-trek/taiwan/daily/${slug}`} scroll={true}
+                    href={`/circle-trek/taiwan/daily/${slug}`} scroll={false}
                   >
                     {title}
                   </Link>

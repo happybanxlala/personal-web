@@ -17,8 +17,11 @@ export default function About() {
       title: 'Analyst Programmer',
       period: '2022/10 - 2023/10',
       description: [
-        'Constructed adjacency lists describing the music influence network topology of musicians, establishing relationships between influencers and followers through weighted directed paths. Computed the music influence value for each musician using DFS recursion',
-        'Combined graph networks with mathematical modeling to calculate musician similarity using cosine similarity and music feature influence using Pearson correlation coefficient',
+        'Developed the License Management System (LMS), an administrator system for customer service and license management. Involved in the development of data structure (code-first), business logic, and management operations. Developed using EF6 & ASP.NET Core.',
+        'Developed API authorization and audit logging in ASP.NET Core, including user operation recording (CRUD) and detailed content logging. Conducted unit tests.',
+        "Utilized a vector database to compare text vectorization training modules for evaluating the artistic conception similarity of local Chinese sentences. Integrated this capability into the web page's recommended article list. Developed primarily using Python.",
+        "Implemented keyword search functionality for the web page's search feature using Python.",
+        'Assisted with front-end UI changes, utilizing React and Tailwind CSS.'
       ],
     },
     {
@@ -26,11 +29,11 @@ export default function About() {
       title: 'Software Engineer',
       period: '2021/06 - 2022/05',
       description: [
-        'Central Monitoring Development includes developing for ESP32 with arduino, acquiring data through Sensor and broadcasting BLE, and developing mobile Apps and central monitoring applications with Flutter.',
-        'Developing an API with Visual C#, get data from the client through TCP/IP, and send requests to the machine. Convert JSON data format to HL7 data format.',
-        'Integrating android Apps for machines with three functions, including RFID, NFC, and ARM.',
-        'Developing IoT-device for ESP32 to provide functional additions to off-the-shelf products.',
-        'Dissecting BLE Signal'
+        'Developed Central Monitoring Applications for ESP32 using Arduino, involving data acquisition from sensors, BLE broadcasting, and creating mobile apps with Flutter.',
+        'Created an API using Visual C# to facilitate communication between clients and machines, handling TCP/IP data transfer and converting JSON to HL7 data format.',
+        'Integrated Android apps with machines, incorporating functionalities like RFID, NFC, and ARM.',
+        'Developed custom IoT devices for ESP32, enhancing off-the-shelf products with additional features.',
+        'Conducted BLE signal analysis to optimize its usage in various applications.'
       ],
     },
     {
@@ -38,7 +41,7 @@ export default function About() {
       title: 'Junior Programmer',
       period: '2020/07 - 2021/04',
       description: [
-        'Developing back-end development of E-Commerce System with C++ builder, and processing data through MSSQL.',
+        'Developed back-end development of E-Commerce System with C++ builder, and processing data through MSSQL.',
         'The modules that are mainly responsible are the management systems such as Product, Settings, Inventory and Shipping'
       ],
     }

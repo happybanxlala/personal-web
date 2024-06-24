@@ -11,6 +11,7 @@ import { useEffect } from "react";
 import NotFound from "@/app/not-found";
 import Link from "next/link";
 import clsx from "clsx";
+import MySwiper from "@/components/ui/MySwiper";
 
 interface classNameProps {
   className?: string
@@ -19,7 +20,6 @@ interface classNameProps {
 export default function TrekTwArticleView({ params }: { params: { slug: string[] } }) {
   const { setIndex, articles } = useTrekTwArticle();
   
-  console.log('view',params);
   const index = params.slug ? articles.findIndexBySlug(params.slug[0]) : 0;
   useEffect(() => setIndex(index), []);
 
@@ -28,6 +28,8 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
   const article = articles.get(index);
   const { title, subtitle, coverImg, content } = article;
   const viewParams = ArticleHelper.viewParams(article);
+
+  // TODO Params HashTag #
 
   const CoverImgView = () => {
     return (
@@ -162,7 +164,7 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
           <Link href={`/circle-trek/taiwan/daily/${prevArticle?.slug}`}
             className={clsx(
               "group max-w-[50%] space-y-1 rounded-lg px-5 py-2 transition-colors hover:bg-gray-200 text-gray-700",
-              { "pointer-events-none text-gray-400 bg-gray-200": !prevArticle },
+              { "pointer-events-none text-gray-400 bg-gray-100": !prevArticle },
             )}
           >
             <p>
@@ -179,7 +181,7 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
           <Link href={`/circle-trek/taiwan/daily/${nextArticle?.slug}`}
             className={clsx(
               "group max-w-[50%] text-right space-y-1 rounded-lg px-5 py-2 transition-colors hover:bg-gray-200 text-gray-700",
-              { "pointer-events-none text-gray-400 bg-gray-200": !nextArticle }
+              { "pointer-events-none text-gray-400 bg-gray-100": !nextArticle }
             )}
           >
             <p>{nextTitle}
@@ -252,13 +254,14 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
     <main className="mx-auto md:w-[740px]">
       {/* <DemoButton className="fixed bottom-5 right-24 z-10" /> */}
       <PageNavHeader className="mx-1" />
-      <CoverImgView />
+      {/* <CoverImgView /> */}
+      <MySwiper/>
       <div className="mx-auto bg-gray-100">
         {/* <hr className="mx-auto w-[80%]" /> */}
         <HeaderBar className="sticky z-10 top-0 px-5 md:px-10 py-5 bg-gray-100 border-b" />
         <BobyView className="mx-5 md:mx-10 my-5" />
         <PageNavFooter className="mx-5 md:mx-10" />
-      </div>z
+      </div>
     </main>
   )
 }
