@@ -278,7 +278,7 @@ export default function Resume() {
                         <p className='text-sm'>2019.3 - 2019.12</p> */}
 
                     </div>
-                    <Link href={'https://www.facebook.com/happybanxlala'} className='absolute bottom-2 right-3 flex items-baseline text-yellow-700'>
+                    <Link href={'https://www.facebook.com/happybanxlala'} className='absolute bottom-2 right-3 flex items-baseline text-yellow-700 hover:underline'>
                       <Image className="inline-block" src={'/facebook.svg'} alt='facebook' width={20} height={20} />
                       <p className='ml-1 mr-3'> {'Go->'}</p>
                     </Link>
