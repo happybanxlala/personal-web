@@ -124,9 +124,9 @@ export default function Resume() {
                   </p>
                 </div>
 
-                <Link className='my-2 px-3 py-1 rounded-lg bg-yellow-50 font-medium shadow-lg'
-                  href='https://happybanxlala.me/profolio'>
-                  {'Profolio ->'}
+                <Link className='my-2 px-3 py-1 rounded-lg bg-yellow-50 font-medium shadow-lg '
+                  href='https://happybanxlala.me/portfolio'>
+                  {'Portfolio ->'}
                 </Link>
               </div>
 
@@ -280,7 +280,7 @@ export default function Resume() {
                     </div>
                     <Link href={'https://www.facebook.com/happybanxlala'} className='absolute bottom-2 right-3 flex items-baseline text-yellow-700'>
                       <Image className="inline-block" src={'/facebook.svg'} alt='facebook' width={20} height={20} />
-                      <p className='mr-3 font-bold italic'> {'Link ->'}</p>
+                      <p className='ml-1 mr-3'> {'Go->'}</p>
                     </Link>
                   </div>
 
@@ -290,7 +290,7 @@ export default function Resume() {
                     <div className='p-5'>
                       <h6 className='font-bold'>Personal Website</h6>
                       <div className='flex flex-wrap'>
-                        {['Blogs', 'Profolio', 'Resume', 'About me']
+                        {['Blogs', 'Portfolio', 'Resume', 'About me']
                           .map((item) => (
                             <div key={item}
                               className='my-1 mr-1 px-2 rounded-lg bg-gray-200 font-medium text-xs text-gray-800'>
@@ -304,7 +304,7 @@ export default function Resume() {
                     </div>
 
                     <Link href={'https://happybanxlala.me'} className='absolute bottom-2 right-3 text-yellow-700'>
-                      <p className='mx-3 font-bold italic'> {'Link ->'}</p>
+                      <p className='mx-3'> {'Go->'}</p>
                     </Link>
 
                   </div>
