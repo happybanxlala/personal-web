@@ -149,7 +149,8 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
     );
   }
 
-  const PageNavHeader = ({ className: outerCss = "" }: classNameProps) => {
+
+  const PageNav = ({ className: outerCss = "", withSubtitle = true }: { className: string, withSubtitle?: boolean }) => {
     const prevArticle = articles.get(index - 1);
     const nextArticle = articles.get(index + 1);
 
@@ -157,14 +158,13 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
     const nextTitle = nextArticle?.title ?? "己經是最後一篇了UwU";
 
     return (
-      <footer className={`${outerCss}`}>
-
-        <div className="flex py-1 justify-between items-center">
-
+      <div className={`${outerCss}`}>
+<div className={`flex justify-between ${withSubtitle ? "items-start" : "items-center"}`}>
           <Link href={`/circle-trek/taiwan/daily/${prevArticle?.slug}`}
             className={clsx(
               "group max-w-[50%] space-y-1 rounded-lg px-5 py-2 transition-colors hover:bg-gray-200 text-gray-700",
-              { "pointer-events-none text-gray-400 bg-gray-100": !prevArticle },
+              // { "pointer-events-none text-gray-400 bg-gray-200": !prevArticle },
+              { "invisible": !prevArticle }
             )}
           >
             <p>
@@ -175,62 +175,14 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
               }
               {prevTitle}
             </p>
-
+            {withSubtitle && prevArticle && <p className="italic text-sm text-gray-500">{prevArticle.subtitle}</p>}
           </Link>
 
           <Link href={`/circle-trek/taiwan/daily/${nextArticle?.slug}`}
             className={clsx(
               "group max-w-[50%] text-right space-y-1 rounded-lg px-5 py-2 transition-colors hover:bg-gray-200 text-gray-700",
-              { "pointer-events-none text-gray-400 bg-gray-100": !nextArticle }
-            )}
-          >
-            <p>{nextTitle}
-              {nextArticle &&
-                <span className="inline-block ml-2 transition-transform group-hover:translate-x-2 motion-reduce:transform-none">
-                  {"->"}
-                </span>
-              }
-            </p>
-          </Link>
-
-        </div>
-      </footer>
-    )
-  }
-
-  const PageNavFooter = ({ className: outerCss = "" }: classNameProps) => {
-    const prevArticle = articles.get(index - 1);
-    const nextArticle = articles.get(index + 1);
-
-    const prevTitle = prevArticle?.title ?? "這是第一篇了";
-    const nextTitle = nextArticle?.title ?? "己經是最後一篇了UwU";
-
-    return (
-      <footer className={`${outerCss} pb-10`}>
-        <hr className="mx-auto py-1 border-gray-300" />
-        <div className="flex justify-between items-start">
-
-          <Link href={`/circle-trek/taiwan/daily/${prevArticle?.slug}`}
-            className={clsx(
-              "group max-w-[50%] space-y-1 rounded-lg px-5 py-2 transition-colors hover:bg-gray-200 text-gray-700",
-              { "pointer-events-none text-gray-400 bg-gray-200": !prevArticle },
-            )}
-          >
-            <p>
-              {prevArticle &&
-                <span className="inline-block mr-2 transition-transform group-hover:-translate-x-2 motion-reduce:transform-none">
-                  {"<-"}
-                </span>
-              }
-              {prevTitle}
-            </p>
-            {prevArticle && <p className="italic text-sm text-gray-500">{prevArticle.subtitle}</p>}
-          </Link>
-
-          <Link href={`/circle-trek/taiwan/daily/${nextArticle?.slug}`}
-            className={clsx(
-              "group max-w-[50%] text-right space-y-1 rounded-lg px-5 py-2 transition-colors hover:bg-gray-200 text-gray-700",
-              { "pointer-events-none text-gray-400 bg-gray-200": !nextArticle }
+              // { "pointer-events-none text-gray-400 bg-gray-200": !nextArticle }
+              { "invisible": !nextArticle }
             )}
           >
             <p>{nextTitle}
@@ -240,27 +192,27 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
                 </span>
               }
             </p>
-            {nextArticle && <p className="italic text-sm text-gray-500">{nextArticle.subtitle}</p>}
+            {withSubtitle && nextArticle && <p className="italic text-sm text-gray-500">{nextArticle.subtitle}</p>}
           </Link>
 
         </div>
-      </footer>
-    )
+      </div>
+      
+    );
   }
-
-
 
   return (
     <main className="mx-auto md:w-[740px]">
       {/* <DemoButton className="fixed bottom-5 right-24 z-10" /> */}
-      <PageNavHeader className="mx-1" />
+      <PageNav withSubtitle={false} className="mx-1" />
       {/* <CoverImgView /> */}
       <MySwiper/>
       <div className="mx-auto bg-gray-100">
         {/* <hr className="mx-auto w-[80%]" /> */}
         <HeaderBar className="sticky z-10 top-0 px-5 md:px-10 py-5 bg-gray-100 border-b" />
         <BobyView className="mx-5 md:mx-10 my-5" />
-        <PageNavFooter className="mx-5 md:mx-10" />
+        <hr className="mx-5 md:mx-10 py-1 border-gray-300" />
+        <PageNav withSubtitle={true} className="mx-5 md:mx-10 pb-10" />
       </div>
     </main>
   )
