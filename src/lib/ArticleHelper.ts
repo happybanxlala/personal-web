@@ -1,5 +1,5 @@
 import { Article, Attribute } from "contentlayer/generated";
-import { formatDate } from "./dateFormat";
+import { formatDate } from "./utils/dateFormat";
 
 // Helper functions
 module ArticleHelper {

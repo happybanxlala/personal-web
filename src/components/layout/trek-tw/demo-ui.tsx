@@ -1,9 +1,6 @@
 import { useTrekTwArticle } from "@/lib/hooks/TrekTwArticleHook";
+import { classNameProps } from "@/types/props";
 import { useRouter } from "next/navigation";
-
-interface classNameProps {
-  className?: string
-}
 
 export function DemoButton({ className: outerCss = "" }: classNameProps) {
   const { index, articles } = useTrekTwArticle();

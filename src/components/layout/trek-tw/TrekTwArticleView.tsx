@@ -6,20 +6,17 @@ import { ASSETS_PHOTO_NOT_FOUND } from '@/lib/constants';
 import { useTrekTwArticle } from "@/lib/hooks/TrekTwArticleHook";
 import ArticleHelper from "@/lib/ArticleHelper";
 import { svgSourceDict } from "@/lib/svgSourceDict";
-import { formatDate } from "@/lib/dateFormat";
+import { formatDate } from "@/lib/utils/dateFormat";
 import { useEffect } from "react";
 import NotFound from "@/app/not-found";
 import Link from "next/link";
 import clsx from "clsx";
 import MySwiper from "@/components/ui/MySwiper";
-
-interface classNameProps {
-  className?: string
-}
+import { classNameProps } from "@/types/props";
 
 export default function TrekTwArticleView({ params }: { params: { slug: string[] } }) {
   const { setIndex, articles } = useTrekTwArticle();
-  
+
   const index = params.slug ? articles.findIndexBySlug(params.slug[0]) : 0;
   useEffect(() => setIndex(index), []);
 
@@ -71,14 +68,17 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
 
     // TODO: remark alt
     return (
-      <div className={`${outerCss} flex ml-2 mt-5 space-x-6 justify-start sm:justify-end`}>
-        {viewList.map(attr => {
+      <div className={outerCss}>
+        <div className="flex ml-2 mt-5 space-x-6 justify-start sm:justify-end">
 
+        {viewList.map(attr => {
+          
           const { text, icon } = viewParams[attr] ?? {};
           return (
             text && <AttrHoriView key={attr} keyname={attr} text={text} icon={icon} />
           );
         })}
+        </div>
       </div>
     )
   }
@@ -92,7 +92,7 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
 
     const day = title.split(' ')[0];
     return (
-      <div className={`${outerCss}`}>
+      <div className={outerCss}>
         <div className="hidden sm:block sm:text-2xl px-2 text-gray-500">#{day}</div>
         <div className="text-2xl sm:text-4xl font-bold">
           {subtitle ?? title.replace(day, '')}
@@ -131,19 +131,21 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
   const BobyView = ({ className: outerCss = "" }: classNameProps) => {
     const wordCount = ArticleHelper.contentWordCount(article);
     return (
-      <article className={`${outerCss} p-5 rounded-lg`}>
-        <div className="mb-2 text-right text-sm italic text-gray-500">
-          發佈日期: {formatDate(article.created_date)}
-        </div>
-        <div className="prose" dangerouslySetInnerHTML={{ __html: content.html }} />
-
-        <br /><br />
-        <div className="mb-1 text-right text-sm italic text-gray-500"> 字數: {wordCount} </div>
-        {article.modified_date &&
-          <div className="mb-1 text-right text-sm italic text-gray-500">
-            {`(修改日期: ${formatDate(article.modified_date)})`}
+      <article className={outerCss}>
+        <div className="p-5 rounded-lg">
+          <div className="mb-2 text-right text-sm italic text-gray-500">
+            發佈日期: {formatDate(article.created_date)}
           </div>
-        }
+          <div className="prose" dangerouslySetInnerHTML={{ __html: content.html }} />
+
+          <br /><br />
+          <div className="mb-1 text-right text-sm italic text-gray-500"> 字數: {wordCount} </div>
+          {article.modified_date &&
+            <div className="mb-1 text-right text-sm italic text-gray-500">
+              {`(修改日期: ${formatDate(article.modified_date)})`}
+            </div>
+          }
+        </div>
       </article>
 
     );
@@ -158,8 +160,8 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
     const nextTitle = nextArticle?.title ?? "己經是最後一篇了UwU";
 
     return (
-      <div className={`${outerCss}`}>
-<div className={`flex justify-between ${withSubtitle ? "items-start" : "items-center"}`}>
+      <div className={outerCss}>
+        <div className={`flex justify-between ${withSubtitle ? "items-start" : "items-center"}`}>
           <Link href={`/circle-trek/taiwan/daily/${prevArticle?.slug}`}
             className={clsx(
               "group max-w-[50%] space-y-1 rounded-lg px-5 py-2 transition-colors hover:bg-gray-200 text-gray-700",
@@ -197,7 +199,7 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
 
         </div>
       </div>
-      
+
     );
   }
 
@@ -206,7 +208,7 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
       {/* <DemoButton className="fixed bottom-5 right-24 z-10" /> */}
       <PageNav withSubtitle={false} className="mx-1" />
       {/* <CoverImgView /> */}
-      <MySwiper/>
+      <MySwiper />
       <div className="mx-auto bg-gray-100">
         {/* <hr className="mx-auto w-[80%]" /> */}
         <HeaderBar className="sticky z-10 top-0 px-5 md:px-10 py-5 bg-gray-100 border-b" />

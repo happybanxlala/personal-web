@@ -93,7 +93,7 @@ export default function Resume() {
   }
 
   return (
-    <div className='mx-auto w-[794px] h-[1123px]'>
+    <main className='mx-auto w-[794px] h-[1123px]'>
       <div className='bg-cover w-full h-full bg-black'
         style={{ backgroundImage: 'url(/wallpapar-01.png)' }}>
 
@@ -314,6 +314,6 @@ export default function Resume() {
           </div>
         </div>
       </div>
-    </div>
+    </main>
   )
 }
