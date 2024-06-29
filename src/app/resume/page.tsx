@@ -70,7 +70,7 @@ export default function Resume() {
       { name: 'C#', level: 4 },
       { name: 'Python', level: 3 },
       { name: 'TypeScript', level: 3 },
-      { name: 'DML', level: 2 },
+      { name: 'DML', level: 3 },
       { name: 'C++', level: 4 },
     ],
     'Framework': [
