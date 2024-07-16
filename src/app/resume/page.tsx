@@ -263,10 +263,10 @@ export default function Resume() {
                 <div>
                   {certs.map(cert =>
                     <div key={cert.title} className='flex mb-1 items-center'>
-                      <div className='w-1/4 pr-3 text-right text-xs text-gray-600'>
+                      <div className='w-1/5 pr-3 text-right text-xs text-gray-600'>
                         <p className='font-bold'>{cert.date}</p>
                       </div>
-                      <div className='w-3/4 pl-5'>
+                      <div className='w-4/5 pl-5'>
                         <h5 className="text-base font-bold">
                           {cert.title}
                           <span className='text-right text-xs font-normal text-gray-600'> {`(HKUSPACE ${cert.period})`} </span>
