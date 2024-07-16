@@ -9,6 +9,9 @@ const config: Config = {
   darkMode: 'class',
   theme: {
     extend: {
+      height: {
+        'vh-body': 'calc(100vh - 74px)',
+      },
       typography: (theme: any) => ({
         DEFAULT: {
           css: {
