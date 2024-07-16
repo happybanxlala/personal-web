@@ -14,7 +14,7 @@ export default function Portfolio() {
   return (
     <main>
       <div className="relative h-vh-body">
-        <div className="absolute h-full overflow-hidden bg-gray-300 ">
+        <div className="absolute h-full overflow-hidden bg-white ">
           <Image src="/bg2.JPG" alt="bg2"
             width={1980} height={1980}
             className="object-cover h-full rotate-[15deg] scale-150 translate-y-20 opacity-20"
