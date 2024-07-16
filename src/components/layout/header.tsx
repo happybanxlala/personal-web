@@ -12,7 +12,7 @@ export default function Header() {
   const pathname = usePathname();
 
   const getTitle = () => {
-    if (pathname === "/") return "Home";
+    if (pathname === "/") return "";
 
     return headerNavTitles.find((item) => pathname.includes(item.href))?.title ?? "";
   };
@@ -23,8 +23,11 @@ export default function Header() {
       <div>
         <Link href="/">
           <div className="flex items-center justify-between">
-            <div className="mx-5 w-[50px] h-[50px] relative">
+            {/* <div className="mx-5 w-[50px] h-[50px] relative">
               <Image src={ASSETS_META_LOGO} alt={"logo"} fill className="object-contain"/>
+            </div> */}
+            <div className="tracking-widest text-lg font-semibold">
+              happybanxlala.me
             </div>
             <div className="hidden h-6 text-xl font-semibold sm:block">
               {getTitle()}

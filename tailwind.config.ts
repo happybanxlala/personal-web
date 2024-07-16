@@ -10,7 +10,7 @@ const config: Config = {
   theme: {
     extend: {
       height: {
-        'vh-body': 'calc(100vh - 74px)',
+        'vh-body': 'calc(100vh - 56px)',
       },
       typography: (theme: any) => ({
         DEFAULT: {

@@ -1,9 +1,9 @@
 export const headerNavLinks = [
     { href: '/', title: 'Home' },
     // { href: '/about', title: 'About' },
-    { href: '/portfolio', title: 'Portfolio' },
-    { href: '/resume', title: 'Resume' },
-    { href: '/circle-trek/taiwan/daily', title: 'Circle Trek' }, 
+    { href: '/portfolio', title: '作品集' },
+    { href: '/resume', title: '履歷' },
+    { href: '/circle-trek/taiwan/daily', title: '用腳畫圓圈' }, 
 ];
 
 export const headerNavTitles = [
