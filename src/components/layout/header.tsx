@@ -29,7 +29,7 @@ export default function Header() {
             <div className="tracking-widest text-lg font-semibold">
               happybanxlala.me
             </div>
-            <div className="hidden h-6 text-xl font-semibold sm:block">
+            <div className="hidden h-6 text-xl font-semibold">
               {getTitle()}
             </div>
           </div>

@@ -24,8 +24,13 @@ export default function Portfolio() {
         <div className="absolute z-10 mx-auto pb-20 w-full h-full flex flex-col justify-end items-center">
           <div className="text-4xl font-bold m-5 underline decoration-white decoration-8 underline-offset-1">作品集</div>
           {Catelogy.map(({ name, href }) =>
-            <button key={name} className='my-2 px-4 py-2 bg-gray-100 rounded-lg'
-              onClick={() => router.push(`/portfolio/${href}`)}>{name + ' ->'}</button>
+            <button key={name} className='group my-2 px-4 py-2 bg-gray-100 rounded-lg'
+              onClick={() => router.push(`/portfolio/${href}`)}>
+                {name}
+                <span className="inline-block ml-2 transition-transform group-hover:translate-x-1 motion-reduce:transform-none">
+                  {"->"}
+                </span>
+              </button>
           )}
         </div>
       </div>
