@@ -1,7 +1,7 @@
 import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ASSETS_META_LOGO } from '@/lib/constants'
+import { svgSourceDict } from "@/lib/svgSourceDict";
 
 export default function Resume() {
 
@@ -129,7 +129,7 @@ export default function Resume() {
                     <Image className="inline-block mr-1" src={'/svg/mail.svg'} alt='mail-svg' width={16} height={16} />
                     kennylai2375@gmail.com
                   </p>
-                  
+
                 </div>
 
                 {/* <Link className='my-2 px-3 py-1 rounded-lg bg-yellow-50 font-medium shadow-lg '
@@ -142,19 +142,30 @@ export default function Resume() {
 
               {/* Side Project */}
               <div className='py-4 pl-5 pr-3 bg-white/40'>
-                <h4 className='font-bold text-lg'>Side Project</h4>
+                <div className="flex items-center" >
+                  <Image src={svgSourceDict['project']} alt={'project'} width={20} height={20} />
+                  <div className='pl-2 font-bold text-lg'>Side Project</div>
+                </div>
                 {/* <p className='text-xs tracking-wide leading-5 font-medium'>個人網站: 使網站成為我其中一塊畫布，讓對方能靠網站內容更了解自己，主要內容為旅行計劃、作品集、日誌、和個人經歷等。</p> */}
                 <p className='mt-1 text-xs tracking-wide leading-5 font-medium'>Personal Website: Transforming my website into a canvas, allowing others to get to know me better through its content, which primarily includes travel plans, portfolio, journal, and personal experiences ...</p>
                 <p className='text-xs italic text-transparent/60'>Making from 2024/6</p>
                 <div className='flex justify-end'>
-                  <Link className='my-2 px-3 py-1 rounded-lg bg-yellow-50 text-sm font-medium' href={'https://happybanxlala.me/'}> {'Preview ->'}</Link>
+                  <Link className='my-2 px-3 py-1 rounded-lg bg-yellow-50 text-sm font-medium' href={'https://happybanxlala.me/'}>
+                    <div className='flex items-center hover:underline'>
+                      <Image className="mr-1" src={svgSourceDict['link']} alt='link' width={23} height={23} />
+                      {'Preview ->'}
+                    </div>
+                  </Link>
                 </div>
               </div>
 
 
               {/* skill */}
               <div className='my-4 px-5'>
-                <h4 className='font-bold text-lg'>Skill</h4>
+                <div className="flex items-center" >
+                  <Image src={svgSourceDict['skill']} alt={'skill'} width={20} height={20} />
+                  <div className='pl-1 font-bold text-lg'>Skill</div>
+                </div>
                 <div className='p-4 border border-gray-700 rounded-lg bg-yellow-50'>
                   {['Language', 'Framework', 'Tool'].map(category => {
                     return (
@@ -183,7 +194,10 @@ export default function Resume() {
             <div className='w-[70%] pt-10 px-8 '>
               {/* education */}
               <div className='mb-5'>
-                <h4 className='font-extrabold text-lg'>Education</h4>
+                <div className="flex items-center" >
+                  <Image src={svgSourceDict['edu']} alt={'edu'} width={20} height={20} />
+                  <div className='pl-2 font-extrabold text-lg'>Education</div>
+                </div>
                 <hr className='mb-2 border-2 border-yellow-500' />
 
                 <div className='flex mb-5 items-start'>
@@ -213,7 +227,10 @@ export default function Resume() {
 
               {/* work experience */}
               <div className='mb-5'>
-                <h4 className='font-extrabold text-lg'>Work Experience</h4>
+                <div className="flex items-center" >
+                  <Image src={svgSourceDict['work']} alt={'work'} width={20} height={20} />
+                  <div className='pl-2 font-extrabold text-lg'>Work Experience</div>
+                </div>
                 <hr className='mb-2 border-2 border-yellow-500' />
                 <div>
                   {jobExps.map(job =>
@@ -257,7 +274,10 @@ export default function Resume() {
 
               {/* certification */}
               <div className='mb-5'>
-                <h4 className='font-extrabold text-lg'>Certificates</h4>
+                <div className="flex items-center" >
+                  <Image src={svgSourceDict['cert']} alt={'cert'} width={20} height={20} />
+                  <div className='pl-2 font-extrabold text-lg'>Certificates</div>
+                </div>
                 <hr className='mb-2 border-2 border-yellow-500' />
 
                 <div>
