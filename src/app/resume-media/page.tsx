@@ -1,7 +1,8 @@
+/* eslint-disable react/no-unescaped-entities */
 import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ASSETS_META_LOGO } from '@/lib/constants'
+import { svgSourceDict } from "@/lib/svgSourceDict";
 
 export default function Resume() {
 
@@ -124,27 +125,40 @@ export default function Resume() {
                   </p>
                 </div>
 
-                <Link className='my-2 px-3 py-1 rounded-lg bg-yellow-50 font-medium'
+                <Link className='my-2 px-3 py-1 rounded-lg bg-yellow-50 font-medium hover:underline'
                   href='https://happybanxlala.me/portfolio'>
-                  {'Portfolio ->'}
+                  <div className='flex'>
+                    <Image className="mr-1" src={svgSourceDict['link']} alt='link' width={23} height={23} />
+                    {'Portfolio ->'}
+                  </div>
                 </Link>
               </div>
 
               {/* about me */}
               <div className='py-4 pl-5 pr-3 bg-white/40'>
-                <h4 className='font-bold text-lg'>About me</h4>
-                <p className='text-xs tracking-wide leading-5 font-medium'>I have been working in the IT industry for nearly 3 years. Despite majoring in Engineering during my university years, I have always had a strong interest in the field of art. I made sure to take elective courses in art throughout my studies, and even after graduation, I continued to pursue art-related studies in my spare time, with the hope of transitioning into this field.</p>
+                <div className="flex items-center" >
+                  <Image src={svgSourceDict['aboutme']} alt={'aboutme'} width={20} height={20} />
+                  <div className='pl-1 font-bold text-lg'>About me</div>
+                </div>
+                <p className='text-xs tracking-wide leading-5 font-medium'>I have been working in the IT industry for nearly 3 years. Despite majoring in Engineering during my university years, I have always had a strong interest in the field of creation. I made sure to take elective courses in art throughout my studies, and even after graduation, I continued to pursue art-related studies in my spare time, with the hope of transitioning into this field.</p>
               </div>
 
 
               {/* skill */}
               <div className='my-4 px-5'>
-                <h4 className='font-bold text-lg'>Skill</h4>
+                <div className="flex items-center" >
+                  <Image src={svgSourceDict['skill']} alt={'skill'} width={20} height={20} />
+                  <div className='pl-1 font-bold text-lg'>Skill</div>
+                </div>
+                <h4 className='font-bold text-lg'></h4>
                 <div className='p-4 border border-gray-700 rounded-lg bg-yellow-50'>
                   {['Adobe', 'Office', ''].map(category => {
                     return (
                       <div key={category} className='mb-5'>
-                        <div className='font-bold mb-1'>{category}</div>
+                        {category && <div className="flex font-bold mb-1" >
+                          <Image src={svgSourceDict[category]} alt={category} width={20} height={20} />
+                          <div className='pl-1 '>{category}</div>
+                        </div>}
                         <div className={'mx-3'}>
                           {skillLevelDict[category].map((item) => (
                             <div key={item.name} className='mb-1 text-sm'>
@@ -168,11 +182,15 @@ export default function Resume() {
             <div className='w-[70%] pt-10 px-8 '>
               {/* education */}
               <div className='mb-5'>
-                <h4 className='font-extrabold text-lg'>Education</h4>
+
+                <div className="flex items-center" >
+                  <Image src={svgSourceDict['edu']} alt={'edu'} width={20} height={20} />
+                  <div className='pl-2 font-extrabold text-lg'>Education</div>
+                </div>
                 <hr className='mb-2 border-2 border-yellow-500' />
 
                 <div className='flex mb-5 items-start'>
-                  <div className='w-1/4 pr-3 pt-1 text-right text-xs text-gray-600 font-bold '>
+                  <div className='w-1/4 pr-3 pt-1 text-right text-xs text-gray-600 font-bold'>
                     <p> 2015 - 2019</p>
                     <p> Bachelor</p>
                   </div>
@@ -185,7 +203,7 @@ export default function Resume() {
                 </div>
 
                 <div className='flex mb-5 items-start'>
-                  <div className='w-1/4 pr-3 text-right text-xs text-gray-600 font-bold '>
+                  <div className='w-1/4 pr-3 text-right text-xs text-gray-600 font-bold'>
                     <p> 2006 - 2012</p>
                   </div>
                   <div className='w-3/4 pl-5'>
@@ -198,7 +216,11 @@ export default function Resume() {
 
               {/* certification */}
               <div className='mb-5'>
-                <h4 className='font-extrabold text-lg'>Certificates</h4>
+
+                <div className="flex items-center" >
+                  <Image src={svgSourceDict['cert']} alt={'cert'} width={20} height={20} />
+                  <div className='pl-2 font-extrabold text-lg'>Certificates</div>
+                </div>
                 <hr className='mb-2 border-2 border-yellow-500' />
 
                 <div>
@@ -232,8 +254,13 @@ export default function Resume() {
 
               {/* work experience */}
               <div className='mb-5'>
-                <h4 className='font-extrabold text-lg'>Work Experience</h4>
+
+                <div className="flex items-center" >
+                  <Image src={svgSourceDict['work']} alt={'work'} width={20} height={20} />
+                  <div className='pl-2 font-extrabold text-lg'>Work Experience</div>
+                </div>
                 <hr className='mb-2 border-2 border-yellow-500' />
+
                 <div>
                   {jobExps.map(job =>
                     <div key={job.title} className='flex mb-5 items-start'>
@@ -260,53 +287,94 @@ export default function Resume() {
 
               {/* Side Project */}
               <div className='mb-5'>
-                <h4 className='font-extrabold text-lg'>Side Project</h4>
-                <hr className='mb-2 border-2 border-yellow-500' />
-
                 <div className='flex justify-between'>
-                  <div className='relative w-[48%] rounded-lg bg-gray-100 overflow-hidden'>
-                    <div className='w-full h-[90px] bg-white bg-cover'
-                      style={{ backgroundImage: 'url(/blogs.jpg)' }} />
-                    <div className='relative p-5'>
-                      <div className="absolute -top-5 right-5 w-[50px] h-[50px] bg-white rounded-full">
-                        <Image src={ASSETS_META_LOGO} alt={"logo"} fill className="object-full" />
-                      </div>
-                      <h6 className='font-bold'>Blogs for Travel</h6>
-                      <li className='text-sm'>Published over 60 articles</li>
-                      <li className='text-sm'>300 followers</li>
-                      {/* <p className='mt-2 text-xs'>Operating Period</p>
-                  <p className='text-sm'>2019.3 - 2019.12</p> */}
 
+                  <div className='relative w-[48%]  overflow-hidden'>
+                    <div className="flex items-center" >
+                      <Image src={svgSourceDict['project']} alt={'project'} width={20} height={20} />
+                      <div className='pl-2 font-extrabold text-lg'>Side Project</div>
                     </div>
-                    <Link href={'https://www.facebook.com/happybanxlala'} className='absolute bottom-2 right-3 flex items-baseline text-yellow-700'>
-                      <Image className="inline-block" src={'/facebook.svg'} alt='facebook' width={20} height={20} />
-                      <p className='ml-1 mr-3'> {'Go->'}</p>
-                    </Link>
+                    <hr className='mb-2 border-2 border-yellow-500' />
+
+                    <div className='pl-2'>
+                      <div className='pt-3'>
+
+                        <Link href={'https://www.facebook.com/happybanxlala'}>
+                          <div className="flex items-start font-bold" >
+                            <Image src={svgSourceDict['facebook']} alt={'facebook'} width={20} height={20} />
+                            <div className='flex items-baseline pl-1'>
+                              <p className='hover:underline'>Travel Log Page</p>
+                              <span className='pl-2 text-xs text-gray-600'>2019</span>
+                            </div>
+                          </div>
+                        </Link>
+
+                        <p className='pt-1 font-medium text-xs text-gray-800'>Wrote up to 60 articles from pre-trip prep to post-travel</p>
+
+
+                      </div>
+
+                      <div className='pt-10 '>
+                        <Link href={'https://happybanxlala.me'}>
+                          <div className="flex items-start font-bold" >
+                            <Image src={svgSourceDict['website']} alt={'website'} width={20} height={20} />
+                            <div className='flex items-baseline pl-1'>
+                              <p className='hover:underline'>Personal Website</p>
+                              <span className='pl-2 text-xs text-gray-600'>2024~</span>
+                            </div>
+                          </div>
+                        </Link>
+
+
+                        <div className='pl-2 flex flex-wrap'>
+                          {['Blogs', 'Portfolio', 'About me']
+                            .map((item) => (
+                              <div key={item}
+                                className='my-1 mr-1 px-2 rounded-lg bg-gray-100 font-medium text-xs text-gray-800'>
+                                {item}
+                              </div>
+                            )
+                            )}
+                        </div>
+                        <p className='font-medium text-xs text-gray-800'>Improved website development skills by starting with
+                          <span className='font-bold'> "Sharing Oneself"</span>
+                        </p>
+
+
+                      </div>
+                    </div>
                   </div>
 
-                  <div className='relative w-[48%] rounded-lg bg-gray-100 overflow-hidden'>
-                    <div className='w-full h-[90px] bg-white bg-cover'
-                      style={{ backgroundImage: 'url(/personal-web.png)' }} />
-                    <div className='p-5'>
-                      <h6 className='font-bold'>Personal Website</h6>
-                      <div className='flex flex-wrap'>
-                        {['Blogs', 'Portfolio', 'Resume', 'About me']
-                          .map((item) => (
-                            <div key={item}
-                              className='my-1 mr-1 px-2 rounded-lg bg-gray-200 font-medium text-xs text-gray-800'>
-                              {item}
-                            </div>
-                          )
-                          )}
+                  <div className='relative w-[48%] overflow-hidden'>
+                    <div className="flex items-center" >
+                      <Image src={svgSourceDict['otherexp']} alt={'otherexp'} width={20} height={20} />
+                      <div className='pl-2 font-extrabold text-lg'>Others</div>
+                    </div>
+                    <hr className='mb-2 border-2 border-yellow-500' />
+
+                    <div className='pl-2'>
+                      <div className='pt-3'>
+                        <div className="flex items-start font-bold" >
+                          <Image src={svgSourceDict['group']} alt={'group'} width={20} height={20} />
+                          <div className='pl-1 text-sm'>
+                            NCTU-OCAS President
+                            <span className='pl-2 text-xs text-gray-600'>2018</span>
+                          </div>
+                        </div>
+                        <p className='pt-1 leading-4 font-medium text-xs text-gray-800'>Led 20 executives in organizing at least 5 major events for a 400-member association</p>
                       </div>
 
-                      <p className='text-sm font-normal'>On going ...</p>
+                      <div className='pt-8'>
+                        <div className="flex items-start font-bold" >
+                          <Image src={svgSourceDict['box']} alt={'box'} width={20} height={20} />
+                          <div className='pl-1 text-sm'>
+                            Part-time Job
+                            <span className='pl-2 text-xs text-gray-600'>2 years</span>
+                          </div>
+                        </div>
+                        <p className='pt-1 font-medium leading-4 text-xs text-gray-800'>Worked part-time as a market stocker and delivery assistant</p>
+                      </div>
                     </div>
-
-                    <Link href={'https://happybanxlala.me'} className='absolute bottom-2 right-3 text-yellow-700'>
-                      <p className='mx-3'> {'Go->'}</p>
-                    </Link>
-
                   </div>
                 </div>
               </div>
