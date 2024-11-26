@@ -1,6 +1,6 @@
 export default function MainContainer({ children }: { children?: React.ReactNode }) {
     return (
-        <div className="pt-[56px] mx-auto bg-white bg-opacity-70">
+        <div className="mx-auto bg-white">
             {children}
         </div>
     );
