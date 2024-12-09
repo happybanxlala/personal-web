@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/exhaustive-deps */
 /* https://swiperjs.com/demos */
 
 import React, { useEffect, useState } from 'react'
@@ -10,7 +11,6 @@ import 'swiper/css/pagination';
 import { Autoplay, EffectFade, Keyboard, Pagination} from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import Image from 'next/image';
-import AlbumsSingleton from '@/lib/imgDict';
 
 // const imgs = [
 //   '/assets/image/c-1.JPG',
