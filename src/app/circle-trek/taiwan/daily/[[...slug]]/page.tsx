@@ -1,5 +1,5 @@
-
 import { Metadata } from "next";
+
 import TrekTwArticleView from "@/components/layout/trek-tw/TrekTwArticleView";
 import ArticleList from "@/types/ArticleList";
 import { TAGS_TREK_TW } from "@/lib/constants";
@@ -15,13 +15,14 @@ export function generateMetadata({ params }: { params: { slug: string[] } }): Me
 
   const title = ArticleHelper.metaTitle(article);
   const description = ArticleHelper.metaDescription(article);
+
   return {
     title,
     description
   };
 }
 
-export default function TrekTwDailySlug({ params }: { params: { slug: string[] } }) {
+export default async function TrekTwDailySlug({ params }: { params: { slug: string[] } }) {
 
   return (
     <div>
