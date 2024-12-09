@@ -25,7 +25,8 @@ const MySwiper = ({slug}: {slug:string}) => {
 
   useEffect(() => {
     // 請求 API 獲取圖片列表
-    fetch(`/api/albums/circle-trek/taiwan/${slug}`)
+    // fetch(`/api/albums/circle-trek/taiwan/${slug}`) //API
+    fetch(`/assets/albums/circle-trek/taiwan/${slug}/paths.json`) //read JSON
       .then((res) => res.json())
       .then((data) => setAlbums(data));
   }, []);
