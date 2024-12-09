@@ -14,7 +14,7 @@ export default function Header() {
   const getTitle = () => {
     if (pathname === "/") return "";
 
-    return headerNavTitles.find((item) => pathname.includes(item.href))?.title ?? "";
+    return headerNavTitles.find((item) => pathname?.includes(item.href))?.title ?? "";
   };
 
   return (
