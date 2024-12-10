@@ -8,29 +8,27 @@ const src_path = "/assets/albums";
 const imageExtensions = /\.(jpg|jpeg|png|gif)$/i;
 const folderExtensions = /^[^.]+$/;
 
-const generateAlbumsJson = (filenames: string[], curr_path: string, is_deep: boolean) => {
-  const jsonAlbums = filenames
-    .filter((name) => imageExtensions.test(name))
-    .map((name) => `${curr_path.replace(root_path, src_path)}/${name}`);
+const generateAlbums = (fileNames: string[], folderPath: string, isLeafFolder: boolean) => {
+  const albumImagePaths = fileNames
+    .filter((filename) => imageExtensions.test(filename))
+    .map((filename) => path.join(folderPath.replace(root_path, src_path), filename));
 
-  if (is_deep || jsonAlbums.length > 0) {
-    const outputPath = path.join(process.cwd(), curr_path + "/" + "albums.json");
-    fs.writeFileSync(outputPath, JSON.stringify(jsonAlbums, null, 2));
+  if (isLeafFolder || albumImagePaths.length > 0) {
+    const outputPath = path.join(process.cwd(), folderPath, "albums.json");
+    fs.writeFileSync(outputPath, JSON.stringify(albumImagePaths, null, 2));
   }
 };
-const traverseFolder = (curr_path: string, action: Function) => {
-  const imagesDir = path.join(process.cwd(), curr_path);
-  const filenames = fs.readdirSync(imagesDir);
+const traverseFolder = (currentPath: string, executeAction: Function) => {
+  const directoryPath = path.join(process.cwd(), currentPath);
+  const fileNames = fs.readdirSync(directoryPath);
 
-  // deep folder
-  const folders = filenames.filter((name: string) => folderExtensions.test(name));
-  folders.forEach((name: string) => traverseFolder(`${curr_path}/${name}`, action));
-  
-  const is_deep = folders.length === 0;
-  action(filenames, curr_path, folders.length === 0);
+  const subFolders = fileNames.filter((fileName: string) => folderExtensions.test(fileName));
+  subFolders.forEach((subFolderName: string) => traverseFolder(`${currentPath}/${subFolderName}`, executeAction));
 
+  const isLeafFolder = subFolders.length === 0;
+  executeAction(fileNames, currentPath, isLeafFolder);
 };
 
-traverseFolder(root_path, generateAlbumsJson);
+traverseFolder(root_path, generateAlbums);
 
 console.log("Generated albums.json");
