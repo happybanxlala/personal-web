@@ -1,4 +1,4 @@
-import fs from "fs";
+import fs from "fs/promises"; // 使用 promises 版本
 import path from "path";
 import { NextApiRequest, NextApiResponse } from "next";
 
@@ -13,7 +13,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   const imagesDir = path.join(process.cwd(), `public/assets/albums/${subPath}`);
   
   try {
-    const filenames = await fs.readdirSync(imagesDir); // 使用異步讀取
+    const filenames = await fs.readdir(imagesDir); // 使用異步讀取
     const images = filenames.map((filename: string) => `/assets/albums/${subPath}/${filename}`);
     res.status(200).json(images);
   } catch {
