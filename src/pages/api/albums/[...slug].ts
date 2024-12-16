@@ -9,18 +9,12 @@ export default async function handler(
   const { slug } = req.query;
   const subPath = Array.isArray(slug) ? slug.join("/") : slug;
 
-  if (!subPath || subPath === "") {
+  if (!subPath) {
     return res.status(404).json({ error: "Not Found" });
   }
 
-  // res.status(200).json([]);
-
-  /*    
-    The Serverless Function is large which exceeds the maximum size limit of 300mb.
-    please use other api (CDN)
-  */
-
-  const imagesDir = `public/assets/albums/${subPath}`;//path.join(process.cwd(), `public/assets/albums/${subPath}`);
+  //path.join(process.cwd(), `public/assets/albums/${subPath}`);
+  const imagesDir = `public/assets/albums/${subPath}`;
 
   try {
     const filenames = await fs.readdir(imagesDir);
