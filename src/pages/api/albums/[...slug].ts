@@ -20,7 +20,7 @@ export default async function handler(
     please use other api (CDN)
   */
 
-  const imagesDir = path.join(process.cwd(), `public/assets/albums/${subPath}`);
+  const imagesDir = `public/assets/albums/${subPath}`;//path.join(process.cwd(), `public/assets/albums/${subPath}`);
 
   try {
     const filenames = await fs.readdir(imagesDir);
