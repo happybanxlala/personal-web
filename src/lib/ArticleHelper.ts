@@ -2,7 +2,7 @@ import { Article, Attribute } from "contentlayer/generated";
 import { formatDate } from "./utils/dateFormat";
 
 // Helper functions
-module ArticleHelper {
+namespace ArticleHelper {
   export function getText(attr?: Attribute) {
     if (!attr) return undefined;
 
