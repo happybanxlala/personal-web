@@ -9,6 +9,9 @@ const config: Config = {
   darkMode: 'class',
   theme: {
     extend: {
+      spacing: {
+        'header':'56px',
+      },
       height: {
         'vh-body': 'calc(100vh - 56px)',
       },

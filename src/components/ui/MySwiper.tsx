@@ -1,5 +1,7 @@
+/* eslint-disable react-hooks/exhaustive-deps */
 /* https://swiperjs.com/demos */
-import React, { useState } from 'react'
+
+import React, { useEffect, useState } from 'react'
 
 // Import Swiper styles
 import 'swiper/css';
@@ -10,14 +12,23 @@ import { Autoplay, EffectFade, Keyboard, Pagination} from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import Image from 'next/image';
 
-const imgs = [
-  '/assets/image/c-1.JPG',
-  '/assets/image/c-2.JPG',
-  '/assets/image/c-3.JPG',
-  '/assets/image/c-4.JPG'
-]
+// const imgs = [
+//   '/assets/image/c-1.JPG',
+//   '/assets/image/c-2.JPG',
+//   '/assets/image/c-3.JPG',
+//   '/assets/image/c-4.JPG'
+// ]
 
-const MySwiper = () => {
+const MySwiper = ({slug}: {slug:string}) => {
+
+  const [albums, setAlbums] = useState([]);
+
+  useEffect(() => {
+    // fetch(`/api/albums/circle-trek/taiwan/${slug}`) //請求 API 獲取圖片列表
+    fetch(`/assets/albums/circle-trek/taiwan/${slug}/albums.json`) //read JSON 
+      .then((res) => res.json())
+      .then((data) => setAlbums(data));
+  }, []);
 
   return (
     <Swiper
@@ -37,7 +48,7 @@ const MySwiper = () => {
       }}
     >
       {
-        imgs.map((img) => {
+        albums && albums.map((img) => {
           return (
             <SwiperSlide key={img}>
               <div className='bg-gray-900'>

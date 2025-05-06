@@ -13,7 +13,7 @@ const BreadCrumbs = ({ className: outerCss = "" }: classNameProps) => {
     <div className={outerCss}>
       <button className='px-2 py-1 rounded-md text-sm hover:bg-gray-300'
         onClick={() => router.push('/')}>Home</button>
-      {pathnameArray.map((path, index) => {
+      {pathnameArray?.map((path, index) => {
         const isLast = index === pathnameArray.length - 1;
         const herf = `/${pathnameArray.slice(0, index + 1).join('/')}`
         

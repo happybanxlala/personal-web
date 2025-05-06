@@ -14,12 +14,12 @@ export default function Header() {
   const getTitle = () => {
     if (pathname === "/") return "";
 
-    return headerNavTitles.find((item) => pathname.includes(item.href))?.title ?? "";
+    return headerNavTitles.find((item) => pathname?.includes(item.href))?.title ?? "";
   };
 
   return (
     //TODO: scroll effect
-    <header className="fixed w-full top-0 z-50 flex mb-1 px-4 py-3 items-center justify-between shadow bg-white">
+    <header className="fixed z-50 w-full top-0 flex mb-1 px-4 py-3 items-center justify-between shadow bg-white">
       <div>
         <Link href="/">
           <div className="flex items-center justify-between">

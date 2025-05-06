@@ -208,7 +208,7 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
       {/* <DemoButton className="fixed bottom-5 right-24 z-10" /> */}
       <PageNav withSubtitle={false} className="mx-1" />
       {/* <CoverImgView /> */}
-      <MySwiper />
+      <MySwiper slug={article.slug} />
       <div className="mx-auto bg-gray-100">
         {/* <hr className="mx-auto w-[80%]" /> */}
         <HeaderBar className="sticky z-10 top-0 px-5 md:px-10 py-5 bg-gray-100 border-b" />

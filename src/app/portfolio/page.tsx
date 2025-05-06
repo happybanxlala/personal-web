@@ -13,7 +13,7 @@ export default function Portfolio() {
 
   return (
     <main>
-      <div className="relative h-vh-body">
+      <div className="relative h-screen pt-header">
         <div className="absolute h-full overflow-hidden">
           <Image src="/bg2.JPG" alt="bg2"
             width={1980} height={1980}
