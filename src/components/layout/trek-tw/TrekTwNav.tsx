@@ -2,20 +2,19 @@
 
 import { TAGS_TREK_TW_C1, TAGS_TREK_TW_C2, TAGS_TREK_TW_C3, TAGS_TREK_TW_C4 } from '@/lib/constants';
 import { useTrekTwArticle } from '@/lib/hooks/TrekTwArticleHook'
-import ArticleList from '@/types/ArticleList';
 import clsx from 'clsx';
 import Link from 'next/link';
 import React, { useState } from 'react'
+import ArticleList from '@/types/articleList';
 import TrekTwMapSvg from '../svg/trek-tw-map-svg';
-import { classNameProps } from "@/types/props";
 
-export default function TrekTwNav({ className: outerCss = "" }: classNameProps) {
-  const { article: currArticle } = useTrekTwArticle();
+export default function TrekTwNav({ className: outerCss = "" }: {className: string}) {
+  const { article: currArticle, articles } = useTrekTwArticle();
   const articleChapters = [
-    { articles: new ArticleList(TAGS_TREK_TW_C1), title: '初心躍動－北宜篇' },
-    { articles: new ArticleList(TAGS_TREK_TW_C2), title: '獨處尋路－花東篇' },
-    { articles: new ArticleList(TAGS_TREK_TW_C3), title: '甜苦共味－東屏篇' },
-    { articles: new ArticleList(TAGS_TREK_TW_C4), title: '歸心似箭－南中篇' },
+    { chapter: articles.filterByTags(TAGS_TREK_TW_C1), title: '初心躍動－北宜篇' },
+    { chapter: articles.filterByTags(TAGS_TREK_TW_C2), title: '獨處尋路－花東篇' },
+    { chapter: articles.filterByTags(TAGS_TREK_TW_C3), title: '甜苦共味－東屏篇' },
+    { chapter: articles.filterByTags(TAGS_TREK_TW_C4), title: '歸心似箭－南中篇' },
   ]
 
   // const [isDisplaySvg, setIsDisplaySvg] = useState(false)
@@ -36,11 +35,11 @@ export default function TrekTwNav({ className: outerCss = "" }: classNameProps) 
         } */}
 
         <ul className="pl-4 pt-4">
-          {articleChapters.map(({ articles, title }) => (
+          {articleChapters.map(({ chapter, title }) => (
             <li key={title} className="mb-8">
               <h5 className="mb-3 font-semibold text-slate-900">{title}</h5>
               <ul className="space-y-2 border-l border-slate-100">
-                {articles.toArray().map(({ title, slug }) => {
+                {chapter.articles.map(({ title, slug }) => {
                   const isTarget = slug === currArticle?.slug;
                   return (<li key={slug} data-active={isTarget}>
                     <Link className={

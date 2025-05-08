@@ -1,31 +1,9 @@
-// src/app/circle-trek/taiwan/daily/layout.tsx
-import { Metadata } from "next";
-import ArticleList from "@/types/ArticleList";
-import { TAGS_TREK_TW } from "@/lib/constants";
-import ArticleHelper from "@/lib/ArticleHelper";
-
 import TrekTwNav from "@/components/layout/trek-tw/TrekTwNav";
-import { InfoCard } from "@/components/layout/trek-tw/InfoCard";
-import { AlbumCarousel } from "@/components/layout/trek-tw/AlbumCarousel";
-import { PrevNextNav } from "@/components/layout/trek-tw/PrevNextNav";
-
-export async function generateMetadata({ params }: { params: { slug: string[] } }): Promise<Metadata> {
-  const articles = new ArticleList(TAGS_TREK_TW);
-  const article = params.slug 
-    ? articles.findBySlug(params.slug[0]) 
-    : articles.first();
-  return {
-    title: ArticleHelper.metaTitle(article),
-    description: ArticleHelper.metaDescription(article),
-  };
-}
 
 export default function DailyLayout({
-  children,
-  params
+  children
 }: {
-  children: React.ReactNode;
-  params: { slug: string[] };
+  children: React.ReactNode
 }) {
   return (
     <div className="max-w-6xl mx-auto px-6 py-8 grid grid-cols-1 lg:grid-cols-3 gap-8">

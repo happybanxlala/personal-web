@@ -1,47 +1,30 @@
-import { Article, allArticles } from "contentlayer/generated";
+import { Article} from './article'
 
 export default class ArticleList {
-    private articles: Article[];
-    readonly count: number;
-    readonly tags: string[];
+  articles: Article[];
+  count: number;
+  tags: string[];
 
-    constructor(tags: string[] = []) {
-        this.articles = ArticleList.getArticles(tags) || [];
-        this.count = this.articles.length;
-        this.tags = tags;
-    }
+  constructor(tags: string[] = [], articles: Article[] = []) {
+    this.tags = tags;
+    this.articles = articles;
+    this.count = this.articles.length;
+  }
 
-    getAtIndex = (index: number) => this.articles[index];
-    first = () => this.articles[0];
-    last = () => this.articles[this.count - 1];
-    toArray = () => [...this.articles];
+  get = (idx: number) => this.articles[idx];
+  first = () => this.articles[0];
+  last = () => this.articles[this.count - 1];
 
-    findBySlug(slug: string) {
-        return this.articles.find((article) => article.slug === slug);
-    }
+  findBySlug = (slug: string) =>
+    this.articles.find((a) => a.slug === slug);
 
-    findIndexBySlug(slug: string) {
-        return this.articles.findIndex((article) => article.slug === slug);
-    }
+  findIndexBySlug = (slug: string) =>
+    this.articles.findIndex((a) => a.slug === slug)
 
-    static getArticles(
-        tags: string[],
-        sortInfunc?: (a: Article, b: Article) => number
-    ): Article[] {
-        // Filter articles based on tags and sort them
-        const articles = allArticles
-            .filter((article) => tags.length === 0 || tags.every((tag) =>article.tags.includes(tag)))
-            .sort(sortInfunc || this.defaultSortInfunc);
-
-        return articles;
-    }
-
-    private static defaultSortInfunc(a: Article, b: Article): number {
-        // FIXME
-        if (a.order_index && b.order_index) return a.order_index - b.order_index;
-
-        if (a.order_index) return 1;
-
-        return a.created_date > b.created_date ? 1 : -1;
-    }
+  filterByTags = (tags: string[]): ArticleList => {
+    const filteredArticles = this.articles.filter((article) =>
+      tags.every((tag) => article.tags.includes(tag))  
+  );
+    return new ArticleList(tags, filteredArticles);
+  }
 }

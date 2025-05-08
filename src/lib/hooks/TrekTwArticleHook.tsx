@@ -1,10 +1,10 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 'use client'
 
-import ArticleList from "@/types/ArticleList";
+import { Article } from "@/types/article";
 import { TAGS_TREK_TW } from "../constants";
-import { Article, allArticles } from "contentlayer/generated";
-import { Dispatch, SetStateAction, createContext, useContext, useEffect, useMemo, useState } from "react";
+import { Dispatch, SetStateAction, createContext, useContext, useMemo, useState } from "react";
+import ArticleList from "@/types/articleList";
 
 const TrekTwArticleContext = createContext(
   {} as {
@@ -15,12 +15,15 @@ const TrekTwArticleContext = createContext(
   }
 );
 
-export const TrekTwArticleProvider = ({ children }: { children: React.ReactNode}) => {
-  const articles = useMemo(() => new ArticleList(TAGS_TREK_TW), [allArticles]);
+export const TrekTwArticleProvider = ({ articles, children }: { 
+  articles: Article[],
+  children: React.ReactNode
+}) => {
+  const articleList = new ArticleList(TAGS_TREK_TW, articles);
   const [index, setIndex] = useState(0);
-  const article = useMemo(() => articles.getAtIndex(index), [index]);
+  const article = useMemo(() => articleList.get(index), [index]);
   return (
-    <TrekTwArticleContext.Provider value={{ article, index, setIndex, articles }}>
+    <TrekTwArticleContext.Provider value={{ article, index, setIndex, articles: articleList }}>
       {children}
     </TrekTwArticleContext.Provider>
   );
