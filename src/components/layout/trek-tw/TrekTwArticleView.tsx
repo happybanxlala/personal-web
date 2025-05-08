@@ -23,6 +23,9 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
   const viewParams = ArticleHelper.viewParams(article);
   const wordCount = ArticleHelper.contentWordCount(article);
 
+  const prevArticle = articles.getAtIndex(index - 1);
+  const nextArticle = articles.getAtIndex(index + 1);
+
   // TODO Params HashTag #
 
   return (
@@ -46,12 +49,12 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
           }} />
         <hr className="mx-5 md:mx-10 py-1 border-gray-300" />
         <PrevNextNav className="mx-5 md:mx-10 pb-10" props={{
-          prev: undefined,
-          next: undefined,
-          withSubtitle: undefined
+          prev: { slug: prevArticle.slug, title: prevArticle.title, subtitle: prevArticle.subtitle },
+          next: { slug: nextArticle.slug, title: nextArticle.title, subtitle: nextArticle.subtitle },
+          withSubtitle: true
         }} />
       </div>
     </main>
   )
-}
+} 
 

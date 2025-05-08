@@ -11,10 +11,10 @@
   "dependencies": {
     "@tailwindcss/typography": "^0.5.13",
     "clsx": "^2.1.1",
-    "contentlayer": "^0.3.4",
+    "contentlayer2": "^0.5.8",
     "moment-timezone": "^0.5.45",
     "next": "^14.2.17",
-    "next-contentlayer": "^0.3.4",
+    "next-contentlayer2": "^0.5.8",
     "next-themes": "^0.3.0",
     "react": "^18",
     "react-dom": "^18",
@@ -31,7 +31,7 @@
     "typescript": "^5"
   },
   "overrides": {
-    "next-contentlayer": {
+    "next-contentlayer2": {
       "next": "$next"
     }
   }

@@ -2,8 +2,8 @@ import clsx from "clsx";
 import Link from "next/link";
 
 type PrevNextNavProps = {
-    prev? : { slug: string, title: string, subtitle: string },
-    next? : { slug: string, title: string, subtitle: string },
+    prev? : { slug: string, title: string, subtitle?: string },
+    next? : { slug: string, title: string, subtitle?: string },
     withSubtitle?: boolean
 }
 
