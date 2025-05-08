@@ -16,7 +16,7 @@ export function DemoButton({ className: outerCss = "" }: classNameProps) {
 
     if (newIndex >= 0 && newIndex < articles.count)
       // setIndex(newIndex);
-      router.push(`/circle-trek/taiwan/daily/${articles.get(newIndex).slug}`);
+      router.push(`/circle-trek/taiwan/daily/${articles.getAtIndex(newIndex).slug}`);
   };
 
   const inputCss = "px-2 w-15 border-2 rounded-md hover:border-gray-400"

@@ -3,7 +3,6 @@ id: 2
 title: Day2 湖口－中壢
 subtitle: 
 author: happybanxlala
-coverImg: c-2.JPG
 attributes: 
 - {key: 出發日期, date: 2019-07-06, icon: calendar}
 - {key: 出發點, value: 湖口國小, icon: location}

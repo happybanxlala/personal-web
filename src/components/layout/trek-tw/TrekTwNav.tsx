@@ -40,7 +40,7 @@ export default function TrekTwNav({ className: outerCss = "" }: classNameProps) 
             <li key={title} className="mb-8">
               <h5 className="mb-3 font-semibold text-slate-900">{title}</h5>
               <ul className="space-y-2 border-l border-slate-100">
-                {articles.all().map(({ title, slug }) => {
+                {articles.toArray().map(({ title, slug }) => {
                   const isTarget = slug === currArticle?.slug;
                   return (<li key={slug} data-active={isTarget}>
                     <Link className={

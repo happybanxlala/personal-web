@@ -1,9 +1,9 @@
 import { Article, allArticles } from "contentlayer/generated";
 
 export default class ArticleList {
-    articles: Article[];
-    count: number;
-    tags: string[];
+    private articles: Article[];
+    readonly count: number;
+    readonly tags: string[];
 
     constructor(tags: string[] = []) {
         this.articles = ArticleList.getArticles(tags) || [];
@@ -11,10 +11,10 @@ export default class ArticleList {
         this.tags = tags;
     }
 
-    get = (index: number) => this.articles[index];
+    getAtIndex = (index: number) => this.articles[index];
     first = () => this.articles[0];
     last = () => this.articles[this.count - 1];
-    all = () => this.articles;
+    toArray = () => [...this.articles];
 
     findBySlug(slug: string) {
         return this.articles.find((article) => article.slug === slug);
@@ -28,16 +28,16 @@ export default class ArticleList {
         tags: string[],
         sortInfunc?: (a: Article, b: Article) => number
     ): Article[] {
-        if (tags.length === 0) return allArticles;
-
+        // Filter articles based on tags and sort them
         const articles = allArticles
-            .filter((article) => tags.every((tag) => article.tags.includes(tag)))
+            .filter((article) => tags.length === 0 || tags.every((tag) =>article.tags.includes(tag)))
             .sort(sortInfunc || this.defaultSortInfunc);
 
         return articles;
     }
 
     private static defaultSortInfunc(a: Article, b: Article): number {
+        // FIXME
         if (a.order_index && b.order_index) return a.order_index - b.order_index;
 
         if (a.order_index) return 1;

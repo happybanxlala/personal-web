@@ -22,23 +22,11 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
 
   if (index < 0)
     return NotFound();
-  const article = articles.get(index);
-  const { title, subtitle, coverImg, content } = article;
+  const article = articles.getAtIndex(index);
+  const { title, subtitle, content } = article;
   const viewParams = ArticleHelper.viewParams(article);
 
   // TODO Params HashTag #
-
-  const CoverImgView = () => {
-    return (
-      <div className="mx-auto">
-        <Image
-          src={coverImg || ASSETS_PHOTO_NOT_FOUND}
-          alt={`Cover Image`}
-          width={1280} height={960}
-        />
-      </div>
-    );
-  }
 
   const AttrVertView = ({ keyname, text, icon }: {
     keyname: string, text?: string, icon?: string
@@ -153,8 +141,8 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
 
 
   const PageNav = ({ className: outerCss = "", withSubtitle = true }: { className: string, withSubtitle?: boolean }) => {
-    const prevArticle = articles.get(index - 1);
-    const nextArticle = articles.get(index + 1);
+    const prevArticle = articles.getAtIndex(index - 1);
+    const nextArticle = articles.getAtIndex(index + 1);
 
     const prevTitle = prevArticle?.title ?? "這是第一篇了";
     const nextTitle = nextArticle?.title ?? "己經是最後一篇了UwU";
@@ -207,7 +195,6 @@ export default function TrekTwArticleView({ params }: { params: { slug: string[]
     <main className="mx-auto md:w-[740px]">
       {/* <DemoButton className="fixed bottom-5 right-24 z-10" /> */}
       <PageNav withSubtitle={false} className="mx-1" />
-      {/* <CoverImgView /> */}
       <MySwiper slug={article.slug} />
       <div className="mx-auto bg-gray-100">
         {/* <hr className="mx-auto w-[80%]" /> */}

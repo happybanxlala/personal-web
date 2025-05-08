@@ -18,7 +18,7 @@ const TrekTwArticleContext = createContext(
 export const TrekTwArticleProvider = ({ children }: { children: React.ReactNode}) => {
   const articles = useMemo(() => new ArticleList(TAGS_TREK_TW), [allArticles]);
   const [index, setIndex] = useState(0);
-  const article = useMemo(() => articles.get(index), [index]);
+  const article = useMemo(() => articles.getAtIndex(index), [index]);
   return (
     <TrekTwArticleContext.Provider value={{ article, index, setIndex, articles }}>
       {children}

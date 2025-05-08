@@ -18,21 +18,26 @@ export const Article = defineDocumentType(() => ({
     fields: {
         id: { type: 'number', required: true },
         title: { type: 'string', required: true },
-        subtitle: { type: 'string'},
+        subtitle: { type: 'string' },
         author: { type: 'string' },
+        category: { type: 'string' }, // TODO
+        status: { type: 'string', default: 'published' },
         attributes: { type: 'list', of: Attribute, default: [] },
-        coverImg: { type: 'string' },
+        og_image: { type: 'string' },
         description: { type: 'string', default: '-- To be written --' },
+        meta_title: { type: 'string' },
         meta_description: { type: 'string', default: '' },
         tags: { type: 'list', of: { type: 'string' }, default: [] },
         created_date: { type: 'date', required: true },
         modified_date: { type: 'date' },
-        order_index: { type: 'number'},
-        prequel: { type: 'string'},
+        order_index: { type: 'number' },
+        series: { type: 'string' }, // TODO
         slug: { type: 'string', required: true },
+        prequel: { type: 'string', description: 'slug of previous article'}, // TODO
+        sequel: { type: 'string', description: 'slug of next article' }, // TODO
+        is_featured: { type: 'boolean', default: false },
     },
     computedFields: {
-        coverImg: { type: 'string', resolve: i => i.coverImg ? '/assets/image/' + i.coverImg : null },
         url: { type: 'string', resolve: (article) => `/articles/${article._raw.flattenedPath}` },
     },
 }));

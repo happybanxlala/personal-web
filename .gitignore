@@ -38,7 +38,5 @@ next-env.d.ts
 # contentlayer
 .contentlayer
 
-# useless-folder
-/useless-folder
-/TODOLIST.md
-/REMARK.md
+# TODOLIST
+TODOLIST.md
