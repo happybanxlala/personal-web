@@ -1,8 +1,11 @@
 import { Article, Attribute } from "contentlayer/generated";
 import { formatDate } from "./utils/dateFormat";
 
+export type AttributeViewDict = {[key: string]: { text?: string; icon?: string }};
+
 // Helper functions
 namespace ArticleHelper {
+  
   export function getText(attr?: Attribute) {
     if (!attr) return undefined;
 
@@ -25,7 +28,7 @@ namespace ArticleHelper {
   }
 
   export function viewParams(article: Article) {
-    const params: { [key: string]: { text?: string; icon?: string } } = {};
+    const params:  AttributeViewDict = {};
 
     article.attributes.forEach(
       (attr) =>
