@@ -7,9 +7,7 @@ import { Metadata } from "next";
 
 export async function generateMetadata({ params }: { params: { slug: string[] } }): Promise<Metadata> {
 
-  const article = params.slug 
-    ? getArticleBySlug(params.slug[0])
-    : getAllArticles(TAGS_TREK_TW)[0];
+  const article = getArticleBySlug(params.slug[0] ?? 'day1');
   return {
     title: ArticleHelper.metaTitle(article),
     description: ArticleHelper.metaDescription(article),

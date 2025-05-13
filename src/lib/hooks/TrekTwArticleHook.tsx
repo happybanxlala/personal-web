@@ -4,7 +4,7 @@
 import { Article } from "@/types/article";
 import { TAGS_TREK_TW } from "../constants";
 import { Dispatch, SetStateAction, createContext, useContext, useMemo, useState } from "react";
-import ArticleList from "@/types/articleList";
+import ArticleList from "@/types/article_list";
 
 const TrekTwArticleContext = createContext(
   {} as {

@@ -5,7 +5,7 @@ import { useTrekTwArticle } from '@/lib/hooks/TrekTwArticleHook'
 import clsx from 'clsx';
 import Link from 'next/link';
 import React, { useState } from 'react'
-import ArticleList from '@/types/articleList';
+import ArticleList from '@/types/article_list';
 import TrekTwMapSvg from '../svg/trek-tw-map-svg';
 
 export default function TrekTwNav({ className: outerCss = "" }: {className: string}) {
