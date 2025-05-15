@@ -1,3 +1,4 @@
+import { classNameProps } from "@/types/props";
 import clsx from "clsx";
 import Link from "next/link";
 
@@ -7,8 +8,7 @@ type PrevNextNavProps = {
     withSubtitle?: boolean
 }
 
-type Props = {
-    className : string,
+interface Props extends classNameProps {
     props : PrevNextNavProps,
 }
 

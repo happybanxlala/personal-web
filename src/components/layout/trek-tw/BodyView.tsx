@@ -1,5 +1,5 @@
-import ArticleHelper from "@/lib/ArticleHelper";
 import { formatDate } from "@/lib/utils/dateFormat";
+import { classNameProps } from "@/types/props";
 
 type BodyViewProps = {
   created_date: Date,
@@ -7,8 +7,7 @@ type BodyViewProps = {
   content: { html: string },
   wordCount: number
 }
-type Props = {
-  className: string,
+interface Props extends classNameProps {
   props: BodyViewProps
 }
 

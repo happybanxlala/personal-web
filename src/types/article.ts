@@ -96,7 +96,6 @@ export function getAllArticles(
     tags: string[] = [],
     sortInfunc?: (a: Article, b: Article) => number
 ): Article[] {
-  console.log("getAllArticles", tags);
   const slugs = getArticleSlugs();
   let articles = slugs.map((s) => getArticleBySlug(s));
   if (tags.length) {

@@ -5,10 +5,9 @@ import { useTrekTwArticle } from '@/lib/hooks/TrekTwArticleHook'
 import clsx from 'clsx';
 import Link from 'next/link';
 import React, { useState } from 'react'
-import ArticleList from '@/types/article_list';
-import TrekTwMapSvg from '../svg/trek-tw-map-svg';
+import { classNameProps } from '@/types/props';
 
-export default function TrekTwNav({ className: outerCss = "" }: {className: string}) {
+export default function TrekTwNav({ className: outerCss = "" }: classNameProps) {
   const { article: currArticle, articles } = useTrekTwArticle();
   const articleChapters = [
     { chapter: articles.filterByTags(TAGS_TREK_TW_C1), title: '初心躍動－北宜篇' },

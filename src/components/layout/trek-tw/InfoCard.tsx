@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { AttributeViewDict } from "@/lib/ArticleHelper";
 import { svgSourceDict } from "@/lib/svgSourceDict";
+import { classNameProps } from "@/types/props";
 
 type InfoCardProps = {
   title: string,
@@ -8,7 +9,9 @@ type InfoCardProps = {
   viewParams: AttributeViewDict,
 }
 
-type Props = { className?: string, props: InfoCardProps }
+interface Props extends classNameProps { 
+  props: InfoCardProps
+}
 
 export function InfoCard({
   className: outerCss,

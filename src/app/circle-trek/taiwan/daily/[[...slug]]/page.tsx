@@ -5,9 +5,11 @@ import { TAGS_TREK_TW } from "@/lib/constants";
 import { getAllArticles, getArticleBySlug } from "@/types/article";
 import { Metadata } from "next";
 
+const FIRST_SLUG = 'day1';
+
 export async function generateMetadata({ params }: { params: { slug: string[] } }): Promise<Metadata> {
 
-  const article = getArticleBySlug(params.slug[0] ?? 'day1');
+  const article = getArticleBySlug(params.slug?.at(0) ?? FIRST_SLUG);
   return {
     title: ArticleHelper.metaTitle(article),
     description: ArticleHelper.metaDescription(article),
