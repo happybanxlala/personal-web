@@ -1,4 +1,4 @@
-import { useTrekTwArticle } from "@/lib/hooks/TrekTwArticleHook";
+import { useTrekTwArticle } from "@/lib/hooks/provider/TrekTwArticleHook";
 import SvgPath from "@/types/SvgPath";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";

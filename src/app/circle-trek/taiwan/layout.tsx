@@ -1,8 +1,6 @@
-import TrekTwTabs from '@/components/layout/trek-tw/TrekTwTabs';
 import { TAGS_TREK_TW } from '@/lib/constants';
-import { TrekTwArticleProvider } from '@/lib/hooks/TrekTwArticleHook';
+import { TrekTwArticleProvider } from '@/lib/hooks/provider/TrekTwArticleHook';
 import { getAllArticles } from '@/types/article';
-import { get } from 'http';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -19,7 +17,6 @@ export default function TrekTwLayout({children}: {children: React.ReactNode}) {
   return (
     <TrekTwArticleProvider articles={articles}>
       <div className="w-full ">
-        {/* <TrekTwTabs /> */}
         {children}
       </div>
     </TrekTwArticleProvider>

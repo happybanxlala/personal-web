@@ -1,4 +1,4 @@
-import { useTrekTwArticle } from "@/lib/hooks/TrekTwArticleHook";
+import { useTrekTwArticle } from "@/lib/hooks/provider/TrekTwArticleHook";
 import { classNameProps } from "@/types/props";
 import { useRouter } from "next/navigation";
 
