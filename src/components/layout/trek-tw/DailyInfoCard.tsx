@@ -2,7 +2,6 @@ import Image from "next/image";
 import { AttributeViewDict } from "@/lib/ArticleHelper";
 import { svgSourceDict } from "@/lib/svgSourceDict";
 import { classNameProps } from "@/types/props";
-import { forwardRef } from "react";
 
 type InfoCardProps = {
   title: string,
@@ -10,19 +9,13 @@ type InfoCardProps = {
   viewParams: AttributeViewDict,
 }
 
-interface Props extends classNameProps { 
+interface Props extends classNameProps {
   props: InfoCardProps
 }
 
-function DailyInfoCardImpl(
-  {
-    className: outerCss, 
-    props: { title, subtitle, viewParams }
-  }: Props,
-  ref: React.Ref<HTMLDivElement>
-) {
-  
-// { title, subtitle, restDay, stayPoint, startPoint, endPoint, travelDate }
+export default function DailyInfoCardImpl({ className: outerCss, props: { title, subtitle, viewParams } }: Props) {
+
+  // { title, subtitle, restDay, stayPoint, startPoint, endPoint, travelDate }
   const { text: rText } = viewParams['休息天'] ?? {};
   const { text: sText, icon: sIcon } = viewParams['落腳處'] ?? {};
   const { text: spText, icon: spIcon } = viewParams['出發點'] ?? {};
@@ -40,7 +33,7 @@ function DailyInfoCardImpl(
       </div> */}
 
       {/* <div className="mt-2 md:mt-10"> */}
-        {/* <div className="flex-none flex flex-col justify-end">
+      {/* <div className="flex-none flex flex-col justify-end">
           <div className="font-normal text-gray-700 ">
             {rText ? `休息天: ` : `出發日期: `}
             <span className="font-medium">{rText ?? travelDate ?? '無資料'}</span>
@@ -59,15 +52,13 @@ function DailyInfoCardImpl(
           </div>
         </div> */}
 
-        <AttrsHoriBar className="mt-2 bg-green-300" viewParams={viewParams} />
+      <AttrsHoriBar className="mt-2 bg-gray-300" viewParams={viewParams} />
 
       {/* </div> */}
     </div>
 
   );
 }
-const DailyInfoCard = forwardRef<HTMLDivElement, Props>(DailyInfoCardImpl);
-export default DailyInfoCard;
 
 const AttrVertView = ({ keyname, text, icon }: {
   keyname: string, text?: string, icon?: string
@@ -82,8 +73,8 @@ const AttrVertView = ({ keyname, text, icon }: {
 
 
 
-const AttrsHoriBar = ({ className: outerCss, viewParams }: { 
-  className: string, viewParams: AttributeViewDict 
+const AttrsHoriBar = ({ className: outerCss, viewParams }: {
+  className: string, viewParams: AttributeViewDict
 }) => {
   const viewList = viewParams['休息天'] ? ['里程', '天氣', '專輯'] : ['里程', '天氣', '落腳處', '專輯'];
 
@@ -108,7 +99,7 @@ const AttrHoriView = ({ keyname, text, icon }: {
   keyname: string, text?: string, icon?: string
 }) => {
   return (
-    <div className="flex items-center bg-green-400">
+    <div className="flex items-center bg-gray-400">
       <Image src={svgSourceDict[icon ?? '']} alt={keyname} width={35} height={35} />
       <div className="mx-2 text-sm">{text}</div>
     </div>

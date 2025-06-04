@@ -3,12 +3,9 @@ import { useTrekTwArticle } from '@/lib/hooks/provider/TrekTwArticleHook'
 import clsx from 'clsx';
 import Link from 'next/link';
 import { classNameProps } from '@/types/props';
-import { forwardRef } from 'react';
 
-function DaliyNavImpl(
-  { className: outerCss }: classNameProps,
-  ref: React.Ref<HTMLDivElement>
-) {const { article: currArticle, articles } = useTrekTwArticle();
+export default function DaliyNav( { className: outerCss }: classNameProps) {
+  const { article: currArticle, articles } = useTrekTwArticle();
   const articleChapters = [
     { chapter: articles.filterByTags(TAGS_TREK_TW_C1), title: '初心躍動－北宜篇' },
     { chapter: articles.filterByTags(TAGS_TREK_TW_C2), title: '獨處尋路－花東篇' },
@@ -19,7 +16,7 @@ function DaliyNavImpl(
   // const [isDisplaySvg, setIsDisplaySvg] = useState(false)
 
   return (
-    <nav className={outerCss} ref={ref}>
+    <nav className={outerCss}>
       <div className='bg-gray-100 border rounded-md'>
 
         {/* TODO: svg map */}
@@ -62,5 +59,3 @@ function DaliyNavImpl(
     </nav>
   )
 }
-const DailyNav = forwardRef<HTMLDivElement, classNameProps>(DaliyNavImpl);
-export default DailyNav;

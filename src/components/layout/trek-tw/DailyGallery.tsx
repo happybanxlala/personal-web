@@ -14,7 +14,7 @@ export const DailyGallery = ({ className: outerCss, slug }: Props) => {
     fetch(`/assets/albums/circle-trek/taiwan/${slug}/albums.json`) //read JSON 
       .then((res) => res.json())
       .then((data) => setAlbums(data));
-  }, []);
+  }, [slug]);
 
   return (
     <aside className={outerCss}>
