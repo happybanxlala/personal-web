@@ -22,6 +22,9 @@
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
     "swiper": "^11.1.4",
+    "embla-carousel": "^8.0.0",
+    "embla-carousel-react": "^8.0.0",
+    "embla-carousel-auto-scroll": "^3.0.0",
     "tailwind-scrollbar-hide": "^2.0.0",
     "unified": "^11.0.5"
   },

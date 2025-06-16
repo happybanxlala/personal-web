@@ -1,73 +1,86 @@
 import { classNameProps } from "@/types/props";
-import { useEffect, useState, useRef } from "react";
+import { useCallback, useEffect, useState } from "react";
+import useEmblaCarousel, { EmblaCarouselType } from "embla-carousel-react";
+import AutoScroll from "embla-carousel-auto-scroll";
+import {
+  PrevButton,
+  NextButton,
+  usePrevNextButtons,
+} from "./EmblaCarouselArrowButtons";
 
 interface Props extends classNameProps {
   slug: string;
-  speed?: number; // 可選：滾動速度 (px per interval)
-  interval?: number; // 可選：間隔 (ms)
 }
 
-// DailyCarousel: 自訂走馬燈，支援滑入暫停與 hover 放大效果
-export default function DailyCarousel({ className: outerCss, slug, speed = 1, interval = 16 }: Props) {
+// DailyCarousel: 使用 Embla Carousel 並以 Tailwind CSS 取代自訂樣式
+export default function DailyCarousel({ className: outerCss, slug }: Props) {
   const [albums, setAlbums] = useState<string[]>([]);
-  const containerRef = useRef<HTMLDivElement>(null);
-  const pausedRef = useRef(false);
 
-  // 載入圖片清單
   useEffect(() => {
     fetch(`/assets/albums/circle-trek/taiwan/${slug}/albums.json`)
-      .then(res => res.json())
+      .then((res) => res.json())
       .then((data: string[]) => setAlbums(data));
   }, [slug]);
 
-  // 走馬燈自動滾動
-  useEffect(() => {
-    const el = containerRef.current;
-    if (!el) return;
-    let rafId: number;
-    let lastTime = performance.now();
+  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [
+    AutoScroll({ playOnInit: false }),
+  ]);
 
-    const step = (time: number) => {
-      if (!pausedRef.current) {
-        const delta = time - lastTime;
-        el.scrollLeft += speed * (delta / interval);
-        if (el.scrollLeft >= el.scrollWidth - el.clientWidth) {
-          el.scrollLeft = 0;
-        }
-      }
-      lastTime = time;
-      rafId = requestAnimationFrame(step);
-    };
+  const {
+    prevBtnDisabled,
+    nextBtnDisabled,
+    onPrevButtonClick,
+    onNextButtonClick,
+  } = usePrevNextButtons(emblaApi as EmblaCarouselType | undefined);
 
-    rafId = requestAnimationFrame(step);
-    return () => cancelAnimationFrame(rafId);
-  }, [albums, speed, interval]);
+  const [isPlaying, setIsPlaying] = useState(false);
 
-  // 鼠標進入/離開控制暫停
-  const handleMouseEnter = () => { pausedRef.current = true; };
-  const handleMouseLeave = () => { pausedRef.current = false; };
+  const toggleAutoplay = useCallback(() => {
+    const autoScroll = emblaApi?.plugins()?.autoScroll;
+    if (!autoScroll) return;
+
+    if (autoScroll.isPlaying()) {
+      autoScroll.stop();
+      setIsPlaying(false);
+    } else {
+      autoScroll.play();
+      setIsPlaying(true);
+    }
+  }, [emblaApi]);
 
   return (
     <div className={outerCss}>
-      {/* <h2 className="px-5 text-lg font-medium">日誌相集</h2> */}
-      <div
-        ref={containerRef}
-        onMouseEnter={handleMouseEnter}
-        onMouseLeave={handleMouseLeave}
-        className="flex overflow-hidden whitespace-nowrap space-x-2 px-5"
-      >
-        {albums.map((src) => (
-          <div
-            key={src}
-            className="flex-shrink-0 transform transition-transform duration-300 hover:scale-105"
-          >
-            <img
-              src={src}
-              alt="Cover Image"
-              className="h-40 w-auto object-cover rounded"
-            />
-          </div>
-        ))}
+      <div className="overflow-hidden" ref={emblaRef}>
+        <div className="flex gap-2">
+          {albums.map((src) => (
+            <div className="flex-none basis-[45%]" key={src}>
+              <img
+                src={src}
+                alt="Cover Image"
+                className="h-40 w-full rounded object-cover"
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+      <div className="mt-4 flex items-center justify-between">
+        <div className="flex gap-2">
+          <PrevButton
+            onClick={onPrevButtonClick}
+            disabled={prevBtnDisabled}
+          />
+          <NextButton
+            onClick={onNextButtonClick}
+            disabled={nextBtnDisabled}
+          />
+        </div>
+        <button
+          onClick={toggleAutoplay}
+          className="rounded-full border px-4 py-1"
+          type="button"
+        >
+          {isPlaying ? "Stop" : "Start"}
+        </button>
       </div>
     </div>
   );
