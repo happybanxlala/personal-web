@@ -4,7 +4,8 @@ import Image from 'next/image';
 
 import useEmblaCarousel, { UseEmblaCarouselType } from "embla-carousel-react";
 import AutoScroll from "embla-carousel-auto-scroll";
-import { PrevButton, NextButton, usePrevNextButtons, } from "./EmblaCarouselArrowButtons";
+import { PrevButton, NextButton, usePrevNextButtons } from "./EmblaCarouselArrowButtons";
+import { useLightbox } from "@/lib/hooks/provider/LightboxHook";
 
 interface Props extends classNameProps {
   slug: string;
@@ -14,6 +15,7 @@ interface Props extends classNameProps {
 
 export default function DailyCarousel({ className: outerCss, slug }: Props) {
   const [albums, setAlbums] = useState<string[]>([]);
+  const { open } = useLightbox();
 
   useEffect(() => {
     fetch(`/assets/albums/circle-trek/taiwan/${slug}/albums.json`)
@@ -25,7 +27,6 @@ export default function DailyCarousel({ className: outerCss, slug }: Props) {
     AutoScroll({ playOnInit: true, speed: 0.5 }),
   ]);
 
-  // Embla Carousel 的狀態和控制
   const [isPlaying, setIsPlaying] = useState(true);
 
   const {
@@ -48,20 +49,40 @@ export default function DailyCarousel({ className: outerCss, slug }: Props) {
     }
   }, [emblaApi]);
 
+  const handlePause = () => {
+    const autoScroll = emblaApi?.plugins()?.autoScroll;
+    if (autoScroll?.isPlaying()) {
+      autoScroll.stop();
+    }
+  };
+
+  const handleResume = () => {
+    const autoScroll = emblaApi?.plugins()?.autoScroll;
+    if (autoScroll && isPlaying) {
+      autoScroll.play();
+    }
+  };
+
   return (
-    <div className={outerCss}>
+    <div
+      className={outerCss}
+      onMouseEnter={handlePause}
+      onMouseLeave={handleResume}
+      onTouchStart={handlePause}
+      onTouchEnd={handleResume}
+    >
       <div className="overflow-hidden" ref={emblaRef}>
-        <div className="flex">
-          <div className="text-white" > 1 </div>
-          {albums.map((src) => (
-            <div className="flex-none px-1" key={src}>
-              <div className="relative h-40 w-auto">
+        <div className="flex h-44 items-center">
+          {albums.map((src, index) => (
+            <div className="flex-none mx-2" key={src}>
+              <div className="relative h-40 w-auto transition-transform duration-300 ease-in-out hover:scale-105 hover:shadow-carousel-outline rounded"
+                onClick={() => open(index, albums)}>
                 <Image
                   src={src}
                   alt="Cover Image"
                   height={160} // 約等於 h-40
                   width={0}    // 寬度設為 0 → 讓比例由圖片原始尺寸決定
-                  className="h-40 w-auto rounded object-cover"
+                  className="h-40 w-auto rounded object-cover cursor-zoom-in"
                   unoptimized // 可選，用來略過圖片優化階段
                 />
               </div>

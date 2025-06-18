@@ -14,5 +14,8 @@ export async function generateMetadata({ params }: { params: { slug: string[] } 
   };
 }
 export default function DailyPage({ params }: { params: { slug: string[] } }) {
-  return <DailyView params={params} />
+  const slug = params.slug?.at(0) ?? FIRST_SLUG;
+  return (
+    <DailyView params={{ slug: [slug] }} />
+  )
 }

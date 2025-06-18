@@ -10,6 +10,7 @@ import DailyNav from "./DailyNav";
 import DailyCarousel from "./DailyCarousel";
 
 export default function DailyView({ params }: { params: { slug: string[] } }) {
+
   // 三個區塊的 DOM refs
   const mainRef = useRef<HTMLDivElement>(null);
   const leftRef = useRef<HTMLDivElement>(null);
@@ -33,7 +34,7 @@ export default function DailyView({ params }: { params: { slug: string[] } }) {
     <main className="relative pt-header h-[100vh] overflow-hidden">
       {/* 主文章置中、固定寬度 768px */}
       <div ref={mainRef}
-        className="absolute inset-y-0 left-1/2 w-[768px] transform -translate-x-1/2 overflow-y-auto scrollbar-hide p-5 mt-header mb-60 bg-gray-50 "
+        className="absolute inset-y-0 left-1/2 w-[768px] transform -translate-x-1/2 overflow-y-auto scrollbar-hide p-5 mt-header mb-[194px] bg-gray-50 "
       >
         <DailyBody
           className="h-full"
@@ -43,20 +44,20 @@ export default function DailyView({ params }: { params: { slug: string[] } }) {
 
       {/* 左側欄：固定在主文章左邊，不影響主區置中 */}
       <aside ref={leftRef}
-        className="absolute inset-y-0 left-[calc(50%-768px/2-250px)] w-[250px] overflow-y-auto scrollbar-hide mt-header mb-60 bg-white"
+        className="absolute inset-y-0 left-[calc(50%-768px/2-250px)] w-[250px] overflow-y-auto scrollbar-hide mt-header mb-[194px] bg-white"
       >
         <DailyNav />
       </aside>
 
       {/* 右側欄：固定在主文章右邊 */}
       <aside ref={rightRef}
-        className="absolute inset-y-0 left-[calc(50%+768px/2)] w-[300px] overflow-y-auto scrollbar-hide mt-header mb-60 bg-white"
+        className="absolute inset-y-0 left-[calc(50%+768px/2)] w-[300px] overflow-y-auto scrollbar-hide mt-header mb-[194px] bg-white"
       >
         <DailyInfoCard props={{ title, subtitle, viewParams }} />
       </aside>
 
       {/* 底部固定相集區 */}
-      <div className="absolute bottom-0 inset-x-0 max-w-screen-2xl mx-auto p-4 rounded-t-lg bg-black">
+      <div className="absolute bottom-0 inset-x-0 max-w-screen-2xl mx-auto p-4 rounded-t-lg bg-gray-100">
         <DailyCarousel slug={params.slug[0]} />
       </div>
     </main>

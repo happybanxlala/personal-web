@@ -15,6 +15,12 @@ const config: Config = {
       height: {
         'vh-body': 'calc(100vh - 56px)',
       },
+      boxShadow: {
+        'carousel-outline': '0 0 0 4px rgba(59, 130, 246, 0.7)', // blue-500
+      },
+      scale: {
+        '105': '1.05',
+      },
       typography: (theme: any) => ({
         DEFAULT: {
           css: {
