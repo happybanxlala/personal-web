@@ -1,34 +1,21 @@
+import DailyView from "@/components/layout/trek-tw/DailyView";
+import ArticleHelper from "@/lib/ArticleHelper";
+import { getArticleBySlug } from "@/types/article";
 import { Metadata } from "next";
 
-import TrekTwArticleView from "@/components/layout/trek-tw/TrekTwArticleView";
-import ArticleList from "@/types/ArticleList";
-import { TAGS_TREK_TW } from "@/lib/constants";
-import TrekTwNav from "@/components/layout/trek-tw/TrekTwNav";
-import ArticleHelper from "@/lib/ArticleHelper";
+const FIRST_SLUG = 'day1';
 
-export function generateMetadata({ params }: { params: { slug: string[] } }): Metadata {
-  const articles = new ArticleList(TAGS_TREK_TW);
+export async function generateMetadata({ params }: { params: { slug: string[] } }): Promise<Metadata> {
 
-  const article = params.slug? 
-    articles.findBySlug(params.slug[0]):
-    articles.first();
-
-  const title = ArticleHelper.metaTitle(article);
-  const description = ArticleHelper.metaDescription(article);
-
+  const article = getArticleBySlug(params.slug?.at(0) ?? FIRST_SLUG);
   return {
-    title,
-    description
+    title: ArticleHelper.metaTitle(article),
+    description: ArticleHelper.metaDescription(article),
   };
 }
-
-export default async function TrekTwDailySlug({ params }: { params: { slug: string[] } }) {
-
+export default function DailyPage({ params }: { params: { slug: string[] } }) {
+  const slug = params.slug?.at(0) ?? FIRST_SLUG;
   return (
-    <div>
-      <TrekTwNav className="hidden xl:block fixed w-[250px] h-[90vh] overflow-y-auto"/>
-      <TrekTwArticleView params={params} />
-    </div>
+    <DailyView params={{ slug: [slug] }} />
   )
 }
-

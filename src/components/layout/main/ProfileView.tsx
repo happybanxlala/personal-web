@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 
 const aboutMeDict: { [key: string]: string } = {
   哥哥: "家中的哥哥，有一個妹妹。家庭氣氛良好，定期進行家庭活動，但長期受晚飯的問題吵鬧著。",
@@ -29,8 +29,6 @@ export default function ProfileView() {
   const selectTagClick = (key: string) => {
     setAboutMeTag(key);
   }
-
-  useEffect(() => { }, [aboutMeTag, isEmptyTag]);
 
   return (
     <div className="h-screen pt-header bg-gray-50 flex flex-col justify-center">
