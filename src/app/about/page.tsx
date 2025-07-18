@@ -14,7 +14,7 @@ export default function About() {
   const jobExps = [
     {
       company: 'CoolTech Solution Limited',
-      title: 'Analyst Programmer',
+      title: 'Senior Programmer',
       period: '2022/10 - 2023/10',
       description: [
         'Developed the License Management System (LMS), an administrator system for customer service and license management. Involved in the development of data structure (code-first), business logic, and management operations. Developed using EF6 & ASP.NET Core.',
@@ -39,7 +39,7 @@ export default function About() {
     {
       company: 'CoolTech Solution Limited',
       title: 'Junior Programmer',
-      period: '2020/07 - 2021/04',
+      period: '2020/08 - 2021/04',
       description: [
         'Developed back-end development of E-Commerce System with C++ builder, and processing data through MSSQL.',
         'The modules that are mainly responsible are the management systems such as Product, Settings, Inventory and Shipping'

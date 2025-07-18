@@ -1,6 +1,7 @@
 import React, { CSSProperties, useState } from 'react'
 import { FreeMode, Navigation, Thumbs } from 'swiper/modules';
 import { Swiper, SwiperClass, SwiperSlide } from 'swiper/react';
+import { classNameProps } from '@/types/props';
 import Image from 'next/image';
 
 // Import Swiper styles
@@ -8,9 +9,9 @@ import 'swiper/css';
 import 'swiper/css/free-mode';
 import 'swiper/css/navigation';
 import 'swiper/css/thumbs';
-interface Props {
+
+interface Props extends classNameProps{
   images: { filename: string, description?: string, info?: Object }[],
-  className?: string,
 }
 
 const ThumbsGallery = ({ images, className: outerCss = "" }: Props) => {

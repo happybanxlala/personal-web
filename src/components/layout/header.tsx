@@ -19,7 +19,7 @@ export default function Header() {
 
   return (
     //TODO: scroll effect
-    <header className="fixed z-50 w-full top-0 flex mb-1 px-4 py-3 items-center justify-between shadow bg-white">
+    <header className="fixed z-30 w-full top-0 flex mb-1 px-4 py-3 items-center justify-between shadow bg-white">
       <div>
         <Link href="/">
           <div className="flex items-center justify-between">

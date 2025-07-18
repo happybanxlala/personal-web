@@ -1,13 +1,16 @@
-import { Article, Attribute } from "contentlayer/generated";
+import { Article, Attribute } from "@/types/article";
 import { formatDate } from "./utils/dateFormat";
+
+export type AttributeViewDict = {[key: string]: { text?: string; icon?: string }};
 
 // Helper functions
 namespace ArticleHelper {
+  
   export function getText(attr?: Attribute) {
     if (!attr) return undefined;
 
     const { value, date, unit } = attr;
-    return formatDate(date) || `${value} ${unit || ""}`;
+    return formatDate(date?.toISOString()) || `${value} ${unit || ""}`;
   }
 
   export function getAttr(article: Article, key: string) {
@@ -25,7 +28,7 @@ namespace ArticleHelper {
   }
 
   export function viewParams(article: Article) {
-    const params: { [key: string]: { text?: string; icon?: string } } = {};
+    const params:  AttributeViewDict = {};
 
     article.attributes.forEach(
       (attr) =>
@@ -63,7 +66,7 @@ namespace ArticleHelper {
   }
 
   export function contentWordCount(article: Article): number {
-    const text = article.content.raw;
+    const text = article.content;
 
     const symbolRegex = /[\u3002\uFF1F\uFF01\uFF0C\u3001]/gu;
     const chineseRegex = /[\u4e00-\u9fa5]/gu;

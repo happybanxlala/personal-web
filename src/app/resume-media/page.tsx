@@ -9,7 +9,7 @@ export default function Resume() {
   const jobExps = [
     {
       company: 'CoolTech Solution Limited',
-      title: 'Analyst Programmer',
+      title: 'Senior Programmer',
       period: '2022/10 - 2023/10',
       lauguage: 'C#, Python, DML, TypeScript',
       frameworks: 'EF6, ASP.NET Core, MySQL, Sanic, React, TailwindCSS',
@@ -37,7 +37,7 @@ export default function Resume() {
     {
       company: 'CoolTech Solution Limited',
       title: 'Junior Programmer',
-      period: '2020/07 - 2021/04',
+      period: '2020/08 - 2021/04',
       lauguage: 'C++, DML',
       frameworks: 'C++ bulider, MSSQL',
       hotTasks: [

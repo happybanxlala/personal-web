@@ -3,7 +3,6 @@ id: 3
 title: Day3 中壢－板橋
 subtitle: 
 author: gigi
-coverImg: c-3.JPG
 attributes: 
 - {key: 出發日期, date: 2019-07-07, icon: calendar}
 - {key: 出發點, value: 中壢 HeRE backpacker青旅, icon: location}

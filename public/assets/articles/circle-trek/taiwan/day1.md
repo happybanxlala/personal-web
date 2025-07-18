@@ -3,7 +3,6 @@ id: 1
 title: Day1 交大－湖口
 subtitle: 匆匆出發！！感激陪伴成長的師友們
 author: happybanxlala
-coverImg: c-1.JPG
 attributes: 
 - {key: 出發日期, date: 2019-07-05, icon: calendar}
 - {key: 出發點, value: 交大北大門, icon: location}
