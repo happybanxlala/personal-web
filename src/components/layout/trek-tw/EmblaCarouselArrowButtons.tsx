@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { EmblaCarouselType } from 'embla-carousel-react'
+import { EmblaCarouselType } from 'embla-carousel'
 import clsx from 'clsx'
 
 type ButtonProps = {
