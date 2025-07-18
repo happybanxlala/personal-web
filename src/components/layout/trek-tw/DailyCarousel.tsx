@@ -2,7 +2,7 @@ import { classNameProps } from "@/types/props";
 import { useCallback, useEffect, useState } from "react";
 import Image from 'next/image';
 
-import useEmblaCarousel, { UseEmblaCarouselType } from "embla-carousel-react";
+import useEmblaCarousel from "embla-carousel-react";
 import AutoScroll from "embla-carousel-auto-scroll";
 import { PrevButton, NextButton, usePrevNextButtons } from "./EmblaCarouselArrowButtons";
 import { useLightbox } from "@/lib/hooks/provider/LightboxHook";
@@ -34,7 +34,7 @@ export default function DailyCarousel({ className: outerCss, slug }: Props) {
     nextBtnDisabled,
     onPrevButtonClick,
     onNextButtonClick,
-  } = usePrevNextButtons(emblaApi as UseEmblaCarouselType | undefined);
+  } = usePrevNextButtons(emblaApi);
 
   const toggleAutoplay = useCallback(() => {
     const autoScroll = emblaApi?.plugins()?.autoScroll;
