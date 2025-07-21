@@ -12,6 +12,7 @@ interface Props extends classNameProps {
 }
 
 // DailyCarousel: 使用 Embla Carousel
+// TODO: Fix Lightbox
 
 export default function DailyCarousel({ className: outerCss, slug }: Props) {
   const [albums, setAlbums] = useState<string[]>([]);
